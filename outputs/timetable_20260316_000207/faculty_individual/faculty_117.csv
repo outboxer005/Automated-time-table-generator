@@ -1,0 +1,9 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Faculty: Dr F1,,,,,,,,,
+Monday,,P&S (Sec 2A19) [lecture] @N406,BREAK,P&S (Sec 2A22) [lab] @N414,P&S (Sec 2A22) [lab] @N414,,BREAK,,
+Tuesday,,P&S (Sec 2A10) [lecture] @N403,BREAK,,,,BREAK,,P&S (Sec 2A19) [lecture] @N406
+Wednesday,P&S (Sec 2A19) [lecture] @N406,,BREAK,,,P&S (Sec 2A22) [lecture] @N414,BREAK,,
+Thursday,P&S (Sec 2A22) [lecture] @N414,,BREAK,P&S (Sec 2A10) [lecture] @N403,,,BREAK,,
+Friday,P&S (Sec 2A10) [lab] @N425,P&S (Sec 2A10) [lab] @N425,BREAK,,P&S (Sec 2A19) [lab] @N406,P&S (Sec 2A19) [lab] @N406,BREAK,,
+Saturday,,,BREAK,P&S (Sec 2A22) [lecture] @N414,,P&S (Sec 2A10) [lecture] @N403,BREAK,,
+SUMMARY,,,,,,,,,Total Hours/Week: 15

@@ -149,6 +149,52 @@ def _build_assignment_specs(problem: ProblemData) -> Tuple[List[LectureAssignmen
             lab_idx += 1
 
     return lecture_specs, tutorial_specs, lab_specs
+
+
+def _assign_home_rooms(sections, rooms):
+    """Assign a dedicated home room to each section.
+
+    Sections are sorted and assigned rooms in order:
+      1. Non-lab (classroom) rooms first — those sections stay in their classroom
+         for lectures/tutorials and travel to a lab only for lab sessions.
+      2. Lab rooms for remaining sections — those sections stay in their lab room
+         for BOTH lectures and lab sessions (no movement needed for labs).
+
+    Returns:
+        home_room_by_section : Dict[section_id, room_id]
+        home_is_lab_by_section : Dict[section_id, bool]  True when home is a lab
+    """
+    non_lab = sorted([r for r in rooms if not r.is_lab], key=lambda r: r.room_id)
+    lab_rooms = sorted([r for r in rooms if r.is_lab], key=lambda r: r.room_id)
+    sorted_sections = sorted(sections, key=lambda s: s.section_id)
+
+    home_room: Dict[str, str] = {}
+    home_is_lab: Dict[str, bool] = {}
+    nl_idx = 0
+    l_idx = 0
+
+    for s_obj in sorted_sections:
+        s = s_obj.section_id
+        # Skip rooms that have insufficient capacity
+        while nl_idx < len(non_lab) and non_lab[nl_idx].capacity < s_obj.num_students:
+            nl_idx += 1
+        if nl_idx < len(non_lab):
+            home_room[s] = non_lab[nl_idx].room_id
+            home_is_lab[s] = False
+            nl_idx += 1
+            continue
+        while l_idx < len(lab_rooms) and lab_rooms[l_idx].capacity < s_obj.num_students:
+            l_idx += 1
+        if l_idx < len(lab_rooms):
+            home_room[s] = lab_rooms[l_idx].room_id
+            home_is_lab[s] = True
+            l_idx += 1
+        # If no room found for a section, it simply won't appear in home_room dict
+        # and will fall back to the flexible candidate-based assignment.
+
+    return home_room, home_is_lab
+
+
 def _identify_continuous_blocks(timeslots: List[Timeslot]) -> Dict[int, List[Tuple[int, List[int]]]]:
     """Identify continuous blocks of non-break periods separated by breaks, per day.
     Returns: day_index -> [(block_id, [timeslot_ids])]"""
@@ -270,25 +316,27 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
             candidate_lecture_rooms_by_section[s] = lecture_rooms
             # All rooms (for backward compatibility)
             candidate_rooms_by_section[s] = lab_rooms + lecture_rooms
+
+    # ── Home Room Assignment ──────────────────────────────────────────────────
+    # Each section is given a dedicated "home" room.
+    # • Sections with a classroom home: lectures/tutorials held there; labs travel
+    #   to any available lab room.
+    # • Sections with a lab home: all sessions (lectures + labs) held in that room.
+    home_room_by_section: Dict[str, str] = {}
+    home_is_lab_by_section: Dict[str, bool] = {}
+    if have_rooms:
+        home_room_by_section, home_is_lab_by_section = _assign_home_rooms(problem.sections, rooms)
+        if progress_callback:
+            progress_callback(f"Home rooms assigned to {len(home_room_by_section)}/{len(problem.sections)} sections")
+            for s_id, rm in sorted(home_room_by_section.items()):
+                kind = "lab" if home_is_lab_by_section.get(s_id, False) else "classroom"
+                progress_callback(f"  {s_id} → {rm} ({kind})")
+
     R_lec: Dict[Tuple[int, int, str], cp_model.IntVar] = {}  # (lec_idx, t, room_id) -> Room assignments for lectures
     R_tut: Dict[Tuple[int, int, str], cp_model.IntVar] = {}  # (tut_idx, t, room_id) -> Room assignments for tutorials
     R_lab_start: Dict[Tuple[int, int, str], cp_model.IntVar] = {}  # (lab_idx, start_t, room_id) -> Room assignments for labs
     
-    # Block-level room assignment for stickiness (ONE room per section per block)
-    # Section stays in same room for ALL classes (lectures and labs) within block
-    SectionBlockRoom: Dict[Tuple[str, int, str], cp_model.IntVar] = {}  # (section_id, block_id, room_id)
-    if have_rooms:
-        for s in section_ids:
-            for day_idx, blocks in blocks_by_day.items():
-                for block_id, block_tids in blocks:
-                    # Section can be assigned to ONE room per block (for both lectures and labs)
-                    for room_id in candidate_rooms_by_section.get(s, []):
-                        SectionBlockRoom[(s, block_id, room_id)] = model.NewBoolVar(f"secblkroom_s{s}_b{block_id}_r{room_id}")
-                    # At most one room per section per block (optional - section can have no room)
-                    # This allows sections to be scheduled without rooms when rooms are insufficient
-                    if candidate_rooms_by_section.get(s):
-                        model.Add(sum(SectionBlockRoom[(s, block_id, rid)] for rid in candidate_rooms_by_section[s]) <= 1)
-
+    # Block-level room assignment for stickiness removed to allow separate lecture/lab rooms
     valid_starts_cache: Dict[int, List[int]] = {}
     needed_block_sizes = sorted({lab.block_size for lab in lab_specs})
     for block_size in needed_block_sizes:
@@ -302,11 +350,15 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
         for t in available_timeslots:
             X_lec[(lec.idx, t)] = model.NewBoolVar(f"lec_assign{lec.idx}_t{t}")
             if have_rooms:
-                course_obj = course_by_id.get(lec.course_id)
-                if course_obj and course_obj.is_lab:
-                    room_candidates = candidate_rooms_by_section.get(lec.section_id, [])
+                if lec.section_id in home_room_by_section:
+                    # Lectures are always held in the section's dedicated home room.
+                    room_candidates = [home_room_by_section[lec.section_id]]
                 else:
-                    room_candidates = candidate_lecture_rooms_by_section.get(lec.section_id, [])
+                    course_obj = course_by_id.get(lec.course_id)
+                    if course_obj and course_obj.is_lab:
+                        room_candidates = candidate_rooms_by_section.get(lec.section_id, [])
+                    else:
+                        room_candidates = candidate_lecture_rooms_by_section.get(lec.section_id, [])
                 if room_candidates:
                     for room_id in room_candidates:
                         R_lec[(lec.idx, t, room_id)] = model.NewBoolVar(f"rlec_assign{lec.idx}_t{t}_r{room_id}")
@@ -332,7 +384,10 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
             for start_t in available_starts:
                 Y_tut_start[(tut.idx, start_t)] = model.NewBoolVar(f"tut_start{tut.idx}_t{start_t}")
                 if have_rooms:
-                    room_candidates = candidate_lecture_rooms_by_section.get(tut.section_id, [])
+                    if tut.section_id in home_room_by_section:
+                        room_candidates = [home_room_by_section[tut.section_id]]
+                    else:
+                        room_candidates = candidate_lecture_rooms_by_section.get(tut.section_id, [])
                     if room_candidates:
                         for room_id in room_candidates:
                             R_tut[(tut.idx, start_t, room_id)] = model.NewBoolVar(f"rtut_start{tut.idx}_t{start_t}_r{room_id}")
@@ -342,7 +397,10 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
             for t in available_timeslots:
                 X_tut[(tut.idx, t)] = model.NewBoolVar(f"tut_assign{tut.idx}_t{t}")
                 if have_rooms:
-                    room_candidates = candidate_lecture_rooms_by_section.get(tut.section_id, [])
+                    if tut.section_id in home_room_by_section:
+                        room_candidates = [home_room_by_section[tut.section_id]]
+                    else:
+                        room_candidates = candidate_lecture_rooms_by_section.get(tut.section_id, [])
                     if room_candidates:
                         for room_id in room_candidates:
                             R_tut[(tut.idx, t, room_id)] = model.NewBoolVar(f"rtut_assign{tut.idx}_t{t}_r{room_id}")
@@ -360,7 +418,15 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
         for start_t in available_starts:
             Y_lab_start[(lab.idx, start_t)] = model.NewBoolVar(f"lab_assign{lab.idx}_t{start_t}")
             if have_rooms:
-                lab_room_candidates = candidate_lab_rooms_by_section.get(lab.section_id, [])
+                if lab.section_id in home_room_by_section:
+                    if home_is_lab_by_section.get(lab.section_id, False):
+                        # Home is a lab: section stays in home room for lab sessions too.
+                        lab_room_candidates = [home_room_by_section[lab.section_id]]
+                    else:
+                        # Home is a classroom: section travels to any available lab room.
+                        lab_room_candidates = candidate_lab_rooms_by_section.get(lab.section_id, [])
+                else:
+                    lab_room_candidates = candidate_lab_rooms_by_section.get(lab.section_id, [])
                 if lab_room_candidates:
                     for room_id in lab_room_candidates:
                         R_lab_start[(lab.idx, start_t, room_id)] = model.NewBoolVar(f"rlab_assign{lab.idx}_t{start_t}_r{room_id}")
@@ -1153,88 +1219,82 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
                                             # If lab ends at current period, next period must be free
                                             model.Add(sum(activities_at_next) <= M * (1 - var))
 
-    # Room linking and occupancy with STICKINESS constraint
+    # Room occupancy constraints
     if have_rooms:
-        # Link lecture room assignments to block-level room
-        timeslot_to_block: Dict[int, int] = {}
-        for day_idx, blocks in blocks_by_day.items():
-            for block_id, block_tids in blocks:
-                for tid in block_tids:
-                    timeslot_to_block[tid] = block_id
-        
-        # L: Lectures room linking (use appropriate room type based on course)
+
+        # L: Lectures — sessions with a home room MUST use it (hard); others soft
         for (lec_idx, t), x in X_lec.items():
             lec_spec = lecture_spec_by_idx[lec_idx]
-            course_obj = course_by_id.get(lec_spec.course_id)
-            if course_obj and course_obj.is_lab:
-                candidates = candidate_rooms_by_section.get(lec_spec.section_id, [])
+            if lec_spec.section_id in home_room_by_section:
+                candidates = [home_room_by_section[lec_spec.section_id]]
             else:
-                candidates = candidate_lecture_rooms_by_section.get(lec_spec.section_id, [])
-            
+                course_obj = course_by_id.get(lec_spec.course_id)
+                if course_obj and course_obj.is_lab:
+                    candidates = candidate_rooms_by_section.get(lec_spec.section_id, [])
+                else:
+                    candidates = candidate_lecture_rooms_by_section.get(lec_spec.section_id, [])
+
             if candidates:
                 room_vars = [R_lec[(lec_idx, t, r_id)] for r_id in candidates if (lec_idx, t, r_id) in R_lec]
                 if room_vars:
-                    # Room assignment is optional: sum(room_vars) <= x (not ==)
-                    # This allows scheduling without rooms when rooms are insufficient
-                    model.Add(sum(room_vars) <= x)
-                    # If a room is assigned, it must match the block-level room
-                    block_id = timeslot_to_block.get(t)
-                    if block_id is not None:
-                        for r_id in candidates:
-                            if (lec_idx, t, r_id) in R_lec and (lec_spec.section_id, block_id, r_id) in SectionBlockRoom:
-                                model.Add(R_lec[(lec_idx, t, r_id)] <= SectionBlockRoom[(lec_spec.section_id, block_id, r_id)])
-            # If no candidates, lecture can still be scheduled (no room assignment)
-        
+                    if lec_spec.section_id in home_room_by_section:
+                        # Hard: must be in home room when scheduled
+                        model.Add(sum(room_vars) == x)
+                    else:
+                        # Soft fallback for sections without a home room
+                        model.Add(sum(room_vars) <= x)
+
         # Room constraints for 1-period tutorials
         for (tut_idx, t), x in X_tut.items():
             tut_spec = tutorial_spec_by_idx[tut_idx]
-            candidates = candidate_lecture_rooms_by_section.get(tut_spec.section_id, [])
+            if tut_spec.section_id in home_room_by_section:
+                candidates = [home_room_by_section[tut_spec.section_id]]
+            else:
+                candidates = candidate_lecture_rooms_by_section.get(tut_spec.section_id, [])
             if candidates:
                 room_vars = [R_tut[(tut_idx, t, r_id)] for r_id in candidates if (tut_idx, t, r_id) in R_tut]
                 if room_vars:
-                    # Room assignment is optional: sum(room_vars) <= x (not ==)
-                    # This allows scheduling without rooms when rooms are insufficient
-                    model.Add(sum(room_vars) <= x)
-                    # If a room is assigned, it must match the block-level room
-                    block_id = timeslot_to_block.get(t)
-                    if block_id is not None:
-                        for r_id in candidates:
-                            if (tut_idx, t, r_id) in R_tut and (tut_spec.section_id, block_id, r_id) in SectionBlockRoom:
-                                model.Add(R_tut[(tut_idx, t, r_id)] <= SectionBlockRoom[(tut_spec.section_id, block_id, r_id)])
-            # If no candidates, tutorial can still be scheduled (no room assignment)
-        
+                    if tut_spec.section_id in home_room_by_section:
+                        model.Add(sum(room_vars) == x)
+                    else:
+                        model.Add(sum(room_vars) <= x)
+
         # Room constraints for 2-period tutorials (like labs)
         for (tut_idx, start_t), y in Y_tut_start.items():
             tut_spec = tutorial_spec_by_idx[tut_idx]
-            candidates = candidate_lecture_rooms_by_section.get(tut_spec.section_id, [])
+            if tut_spec.section_id in home_room_by_section:
+                candidates = [home_room_by_section[tut_spec.section_id]]
+            else:
+                candidates = candidate_lecture_rooms_by_section.get(tut_spec.section_id, [])
             if candidates:
                 room_vars = [R_tut[(tut_idx, start_t, r_id)] for r_id in candidates if (tut_idx, start_t, r_id) in R_tut]
                 if room_vars:
-                    # Room assignment is optional: sum(room_vars) <= y (not ==)
-                    # This allows scheduling without rooms when rooms are insufficient
-                    model.Add(sum(room_vars) <= y)
-                block_id = timeslot_to_block.get(start_t)
-                if block_id is not None:
-                    for r_id in candidates:
-                        if (tut_idx, start_t, r_id) in R_tut and (tut_spec.section_id, block_id, r_id) in SectionBlockRoom:
-                            model.Add(R_tut[(tut_idx, start_t, r_id)] <= SectionBlockRoom[(tut_spec.section_id, block_id, r_id)])
-            # If no candidates, tutorial can still be scheduled (no room assignment)
-        
+                    if tut_spec.section_id in home_room_by_section:
+                        model.Add(sum(room_vars) == y)
+                    else:
+                        model.Add(sum(room_vars) <= y)
+
         for (lab_idx, start_t), y in Y_lab_start.items():
             lab_spec = lab_spec_by_idx[lab_idx]
-            candidates = candidate_lab_rooms_by_section.get(lab_spec.section_id, [])
+            if lab_spec.section_id in home_room_by_section:
+                if home_is_lab_by_section.get(lab_spec.section_id, False):
+                    # Home is a lab: lab sessions must be in home room (hard)
+                    candidates = [home_room_by_section[lab_spec.section_id]]
+                else:
+                    # Home is a classroom: use any available lab room (soft)
+                    candidates = candidate_lab_rooms_by_section.get(lab_spec.section_id, [])
+            else:
+                candidates = candidate_lab_rooms_by_section.get(lab_spec.section_id, [])
             if candidates:
                 room_vars = [R_lab_start[(lab_idx, start_t, r_id)] for r_id in candidates if (lab_idx, start_t, r_id) in R_lab_start]
                 if room_vars:
-                    # Room assignment is optional: sum(room_vars) <= y (not ==)
-                    # This allows scheduling without rooms when rooms are insufficient
-                    model.Add(sum(room_vars) <= y)
-                block_id = timeslot_to_block.get(start_t)
-                if block_id is not None:
-                    for r_id in candidates:
-                        if (lab_idx, start_t, r_id) in R_lab_start and (lab_spec.section_id, block_id, r_id) in SectionBlockRoom:
-                            model.Add(R_lab_start[(lab_idx, start_t, r_id)] <= SectionBlockRoom[(lab_spec.section_id, block_id, r_id)])
-            # If no candidates, lab can still be scheduled (no room assignment)
+                    # Hard constraint when home is a lab (section stays in home lab).
+                    # Soft constraint when section must travel to a lab room.
+                    if (lab_spec.section_id in home_room_by_section
+                            and home_is_lab_by_section.get(lab_spec.section_id, False)):
+                        model.Add(sum(room_vars) == y)
+                    else:
+                        model.Add(sum(room_vars) <= y)
         for r in rooms:
             r_id = r.room_id
             for t in T_non_break:
@@ -1597,6 +1657,34 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
     if two_period_tutorials_count > 0 and progress_callback:
         progress_callback(f"2-period tutorials ({two_period_tutorials_count}) are modeled as continuous blocks (hard constraint) - no soft constraint needed")
     
+    # Priority 5: Maximize room assignments
+    if have_rooms:
+        # Create a single variable to count total room assignments
+        room_assignment_count = model.NewIntVar(0, 10000, "total_room_assignments")
+        
+        # Count all room assignments
+        all_room_vars = []
+        
+        # Add lecture room variables
+        for room_var in R_lec.values():
+            all_room_vars.append(room_var)
+            
+        # Add tutorial room variables  
+        for room_var in R_tut.values():
+            all_room_vars.append(room_var)
+            
+        # Add lab room variables
+        for room_var in R_lab_start.values():
+            all_room_vars.append(room_var)
+        
+        if all_room_vars:
+            # Constraint: room_assignment_count = sum of all room assignments
+            model.Add(room_assignment_count == sum(all_room_vars))
+            # Since we minimize, we add negative to maximize room assignments
+            objective_terms.append(room_assignment_count * -10)
+            if progress_callback:
+                progress_callback(f"Added room assignment objective (maximize {len(all_room_vars)} potential assignments)")
+    
     if objective_terms:
         model.Minimize(sum(objective_terms))
 
@@ -1733,11 +1821,14 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
                     f = lec_spec.faculty_id
                     room_id = ""
                     if have_rooms:
-                        course_obj = course_by_id.get(c)
-                        if course_obj and course_obj.is_lab:
-                            room_candidates = candidate_rooms_by_section.get(s, [])
+                        if s in home_room_by_section:
+                            room_candidates = [home_room_by_section[s]]
                         else:
-                            room_candidates = candidate_lecture_rooms_by_section.get(s, [])
+                            course_obj = course_by_id.get(c)
+                            if course_obj and course_obj.is_lab:
+                                room_candidates = candidate_rooms_by_section.get(s, [])
+                            else:
+                                room_candidates = candidate_lecture_rooms_by_section.get(s, [])
                         for rid in room_candidates:
                             v = R_lec.get((lec_idx, t, rid))
                             if v is not None and solver.Value(v) == 1:
@@ -1748,7 +1839,7 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
             except Exception as e:
                 print(f"Error extracting lecture {lec_idx} at time {t}: {e}")
                 continue
-    
+
         # Extract 1-period tutorials
         for (tut_idx, t), var in X_tut.items():
             try:
@@ -1759,7 +1850,10 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
                     f = tut_spec.faculty_id
                     room_id = ""
                     if have_rooms:
-                        room_candidates = candidate_lecture_rooms_by_section.get(s, [])
+                        if s in home_room_by_section:
+                            room_candidates = [home_room_by_section[s]]
+                        else:
+                            room_candidates = candidate_lecture_rooms_by_section.get(s, [])
                         for rid in room_candidates:
                             v = R_tut.get((tut_idx, t, rid))
                             if v is not None and solver.Value(v) == 1:
@@ -1770,7 +1864,7 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
             except Exception as e:
                 print(f"Error extracting tutorial {tut_idx} at time {t}: {e}")
                 continue
-        
+
         # Extract 2-period tutorials (like labs)
         for (tut_idx, start_t), var in Y_tut_start.items():
             try:
@@ -1782,7 +1876,10 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
                     start_ts = timeslot_by_id[start_t]
                     room_id = ""
                     if have_rooms:
-                        room_candidates = candidate_lecture_rooms_by_section.get(s, [])
+                        if s in home_room_by_section:
+                            room_candidates = [home_room_by_section[s]]
+                        else:
+                            room_candidates = candidate_lecture_rooms_by_section.get(s, [])
                         for rid in room_candidates:
                             v = R_tut.get((tut_idx, start_t, rid))
                             if v is not None and solver.Value(v) == 1:
@@ -1811,7 +1908,13 @@ def solve(problem: ProblemData, time_limit_sec: int = 60, optimize_gaps: bool = 
                     start_ts = timeslot_by_id[start_t]
                     room_id = ""
                     if have_rooms:
-                        room_candidates = candidate_lab_rooms_by_section.get(s, [])
+                        if s in home_room_by_section:
+                            if home_is_lab_by_section.get(s, False):
+                                room_candidates = [home_room_by_section[s]]
+                            else:
+                                room_candidates = candidate_lab_rooms_by_section.get(s, [])
+                        else:
+                            room_candidates = candidate_lab_rooms_by_section.get(s, [])
                         for rid in room_candidates:
                             v = R_lab_start.get((lab_idx, start_t, rid))
                             if v is not None and solver.Value(v) == 1:

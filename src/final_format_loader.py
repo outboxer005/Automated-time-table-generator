@@ -96,11 +96,22 @@ def load_final_format_data(directory_path: str, faculty_file: str = None, day_fi
             rooms = None
         else:
             rooms = []
+            seen_room_ids: set = set()
             for _, row in df_rooms.iterrows():
                 try:
+                    room_id = str(row["room_id"]).strip()
+                    room_name = str(row["room_name"]).strip()
+                    # Fix duplicate room IDs: e.g. both floor-4 (401) and floor-3 (301)
+                    # may share the same ID "N401". Use "N" + room_name for duplicates.
+                    if room_id in seen_room_ids:
+                        room_id = "N" + room_name
+                    if room_id in seen_room_ids:
+                        print(f"⚠️  Warning: Skipping duplicate room entry (ID: {room_id}, name: {room_name})")
+                        continue
+                    seen_room_ids.add(room_id)
                     rooms.append(Room(
-                        room_id=str(row["room_id"]).strip(),
-                        room_name=str(row["room_name"]).strip(),
+                        room_id=room_id,
+                        room_name=room_name,
                         capacity=int(row["capacity"]),
                         is_lab=bool(int(row["is_lab"])) if str(row["is_lab"]).strip() != "" else False
                     ))
@@ -109,7 +120,7 @@ def load_final_format_data(directory_path: str, faculty_file: str = None, day_fi
                     print(f"   Row data: {dict(row)}")
                     continue
             if rooms:
-                print(f"✅ Loaded {len(rooms)} rooms for assignment")
+                print(f"✅ Loaded {len(rooms)} rooms for assignment (after deduplication)")
             else:
                 print("⚠️  Warning: No valid rooms loaded - skipping room assignment")
                 rooms = None

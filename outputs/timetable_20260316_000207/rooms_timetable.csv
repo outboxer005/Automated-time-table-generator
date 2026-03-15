@@ -1,0 +1,157 @@
+Day,Room_ID,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,N401,,,BREAK,,,,BREAK,,
+Tuesday,N401,COA (Sec 2A1) (118) [lecture],P&S (Sec 2A1) (108) [lecture],BREAK,,,DW (Sec 2A1) (26) [lecture],BREAK,,
+Wednesday,N401,OS (Sec 2A1) (11) [lecture],DW (Sec 2A1) (26) [lecture],BREAK,,,DAA (Sec 2A1) (3) [lecture],BREAK,,
+Thursday,N401,DAA (Sec 2A1) (3) [lecture],COA (Sec 2A1) (118) [lecture],BREAK,,,P&S (Sec 2A1) (108) [lecture],BREAK,,
+Friday,N401,P&S (Sec 2A1) (108) [lecture],OS (Sec 2A1) (11) [lecture],BREAK,DAA (Sec 2A1) (3) [lecture],COA (Sec 2A1) (118) [lecture],DAA (Sec 2A1) (3) [lecture],BREAK,,
+Saturday,N401,DW (Sec 2A1) (26) [tutorial],DW (Sec 2A1) (26) [tutorial],BREAK,FSD (Sec 2A1) (75) [tutorial],FSD (Sec 2A1) (75) [tutorial],OS (Sec 2A1) (11) [lecture],BREAK,,
+Monday,N402,,,BREAK,,,,BREAK,FP (Sec 2A11) (135) [lab],FP (Sec 2A11) (135) [lab]
+Tuesday,N402,COA (Sec 2A16) (120) [lecture],UI/UX (Sec 2A16) (87) [lecture],BREAK,FP (Sec 2A16) (133) [lab],FP (Sec 2A16) (133) [lab],P&S (Sec 2A16) (113) [lecture],BREAK,DAA (Sec 2A16) (25) [lecture],OS (Sec 2A16) (28) [lecture]
+Wednesday,N402,OS (Sec 2A16) (28) [lab],OS (Sec 2A16) (28) [lab],BREAK,P&S (Sec 2A16) (113) [lecture],COA (Sec 2A16) (120) [lab],COA (Sec 2A16) (120) [lab],BREAK,DAA (Sec 2A16) (25) [lecture],UI/UX (Sec 2A16) (87) [lecture]
+Thursday,N402,P&S (Sec 2A16) (113) [lecture],DAA (Sec 2A16) (25) [lecture],BREAK,FSD (Sec 2A16) (92) [lab],FSD (Sec 2A16) (92) [lab],COA (Sec 2A16) (120) [lecture],BREAK,UI/UX (Sec 2A16) (87) [lab],UI/UX (Sec 2A16) (87) [lab]
+Friday,N402,DAA (Sec 2A16) (25) [lab],DAA (Sec 2A16) (25) [lab],BREAK,OS (Sec 2A16) (28) [lecture],P&S (Sec 2A16) (113) [lab],P&S (Sec 2A16) (113) [lab],BREAK,UI/UX (Sec 2A16) (87) [tutorial],UI/UX (Sec 2A16) (87) [tutorial]
+Saturday,N402,FSD (Sec 2A16) (92) [tutorial],FSD (Sec 2A16) (92) [tutorial],BREAK,COA (Sec 2A16) (120) [lecture],UHV (Sec 2A16) (143) [lab],UHV (Sec 2A16) (143) [lab],BREAK,OS (Sec 2A16) (28) [lecture],DAA (Sec 2A16) (25) [lecture]
+Monday,N403,,,BREAK,,,,BREAK,,
+Tuesday,N403,COA (Sec 2A10) (127) [lecture],P&S (Sec 2A10) (117) [lecture],BREAK,DAA (Sec 2A10) (51) [lecture],OS (Sec 2A10) (84) [lecture],DAA (Sec 2A10) (51) [lecture],BREAK,,
+Wednesday,N403,DW (Sec 2A10) (32) [tutorial],DW (Sec 2A10) (32) [tutorial],BREAK,,,DAA (Sec 2A10) (51) [lecture],BREAK,,
+Thursday,N403,OS (Sec 2A10) (84) [lecture],COA (Sec 2A10) (127) [lecture],BREAK,P&S (Sec 2A10) (117) [lecture],DAA (Sec 2A10) (51) [lecture],DW (Sec 2A10) (32) [lecture],BREAK,FSD (Sec 2A10) (105) [tutorial],FSD (Sec 2A10) (105) [tutorial]
+Friday,N403,,,BREAK,OS (Sec 2A10) (84) [lecture],,,BREAK,,
+Saturday,N403,,,BREAK,COA (Sec 2A10) (127) [lecture],DW (Sec 2A10) (32) [lecture],P&S (Sec 2A10) (117) [lecture],BREAK,,
+Monday,N404,OS (Sec 2A17) (46) [lecture],COA (Sec 2A17) (121) [lecture],BREAK,P&S (Sec 2A17) (114) [lecture],UHV (Sec 2A17) (144) [lab],UHV (Sec 2A17) (144) [lab],BREAK,UI/UX (Sec 2A17) (91) [lecture],DAA (Sec 2A17) (40) [lecture]
+Tuesday,N404,,,BREAK,FP (Sec 2A12) (136) [lab],FP (Sec 2A12) (136) [lab],,BREAK,FSD (Sec 2A12) (60) [lab],FSD (Sec 2A12) (60) [lab]
+Wednesday,N404,P&S (Sec 2A17) (114) [lecture],COA (Sec 2A17) (121) [lecture],BREAK,OS (Sec 2A17) (46) [lab],OS (Sec 2A17) (46) [lab],DAA (Sec 2A17) (40) [lecture],BREAK,UI/UX (Sec 2A17) (91) [lab],UI/UX (Sec 2A17) (91) [lab]
+Thursday,N404,DAA (Sec 2A17) (40) [lecture],OS (Sec 2A17) (46) [lecture],BREAK,P&S (Sec 2A17) (114) [lecture],COA (Sec 2A17) (121) [lab],COA (Sec 2A17) (121) [lab],BREAK,FSD (Sec 2A17) (95) [tutorial],FSD (Sec 2A17) (95) [tutorial]
+Friday,N404,COA (Sec 2A17) (121) [lecture],UI/UX (Sec 2A17) (91) [lecture],BREAK,OS (Sec 2A17) (46) [lecture],DAA (Sec 2A17) (40) [lab],DAA (Sec 2A17) (40) [lab],BREAK,P&S (Sec 2A17) (114) [lab],P&S (Sec 2A17) (114) [lab]
+Saturday,N404,UI/UX (Sec 2A17) (91) [tutorial],UI/UX (Sec 2A17) (91) [tutorial],BREAK,DAA (Sec 2A17) (40) [lecture],FSD (Sec 2A17) (95) [lab],FSD (Sec 2A17) (95) [lab],BREAK,FP (Sec 2A17) (134) [lab],FP (Sec 2A17) (134) [lab]
+Monday,N405,,,BREAK,,,,BREAK,FP (Sec 2A15) (132) [lab],FP (Sec 2A15) (132) [lab]
+Tuesday,N405,DAA (Sec 2A18) (47) [lecture],COA (Sec 2A18) (122) [lecture],BREAK,FSD (Sec 2A18) (100) [lab],FSD (Sec 2A18) (100) [lab],P&S (Sec 2A18) (116) [lecture],BREAK,OS (Sec 2A18) (71) [lab],OS (Sec 2A18) (71) [lab]
+Wednesday,N405,UI/UX (Sec 2A18) (93) [tutorial],UI/UX (Sec 2A18) (93) [tutorial],BREAK,P&S (Sec 2A18) (116) [lab],P&S (Sec 2A18) (116) [lab],DAA (Sec 2A18) (47) [lecture],BREAK,COA (Sec 2A18) (122) [lab],COA (Sec 2A18) (122) [lab]
+Thursday,N405,OS (Sec 2A18) (71) [lecture],P&S (Sec 2A18) (116) [lecture],BREAK,DAA (Sec 2A18) (47) [lecture],UI/UX (Sec 2A18) (93) [lab],UI/UX (Sec 2A18) (93) [lab],BREAK,FP (Sec 2A18) (135) [lab],FP (Sec 2A18) (135) [lab]
+Friday,N405,P&S (Sec 2A18) (116) [lecture],COA (Sec 2A18) (122) [lecture],BREAK,UI/UX (Sec 2A18) (93) [lecture],OS (Sec 2A18) (71) [lecture],DAA (Sec 2A18) (47) [lecture],BREAK,FSD (Sec 2A18) (100) [tutorial],FSD (Sec 2A18) (100) [tutorial]
+Saturday,N405,COA (Sec 2A18) (122) [lecture],OS (Sec 2A18) (71) [lecture],BREAK,UHV (Sec 2A18) (145) [lab],UHV (Sec 2A18) (145) [lab],UI/UX (Sec 2A18) (93) [lecture],BREAK,DAA (Sec 2A18) (47) [lab],DAA (Sec 2A18) (47) [lab]
+Monday,N406,COA (Sec 2A19) (123) [lecture],P&S (Sec 2A19) (117) [lecture],BREAK,,DAA (Sec 2A19) (80) [lecture],OS (Sec 2A19) (65) [lecture],BREAK,FSD (Sec 2A19) (102) [lab],FSD (Sec 2A19) (102) [lab]
+Tuesday,N406,DAA (Sec 2A19) (80) [lab],DAA (Sec 2A19) (80) [lab],BREAK,OS (Sec 2A19) (65) [lab],OS (Sec 2A19) (65) [lab],,BREAK,COA (Sec 2A19) (123) [lecture],P&S (Sec 2A19) (117) [lecture]
+Wednesday,N406,P&S (Sec 2A19) (117) [lecture],,BREAK,DAA (Sec 2A19) (80) [lecture],FSD (Sec 2A19) (102) [tutorial],FSD (Sec 2A19) (102) [tutorial],BREAK,COA (Sec 2A19) (123) [lab],COA (Sec 2A19) (123) [lab]
+Thursday,N406,OS (Sec 2A19) (65) [lecture],DAA (Sec 2A19) (80) [lecture],BREAK,,UHV (Sec 2A19) (146) [lab],UHV (Sec 2A19) (146) [lab],BREAK,UI/UX (Sec 2A13) (91) [lab],UI/UX (Sec 2A13) (91) [lab]
+Friday,N406,FP (Sec 2A19) (136) [lab],FP (Sec 2A19) (136) [lab],BREAK,COA (Sec 2A19) (123) [lecture],P&S (Sec 2A19) (117) [lab],P&S (Sec 2A19) (117) [lab],BREAK,DAA (Sec 2A19) (80) [lecture],OS (Sec 2A19) (65) [lecture]
+Saturday,N406,OS (Sec 2A12) (11) [lab],OS (Sec 2A12) (11) [lab],BREAK,,DW (Sec 2A11) (82) [lab],DW (Sec 2A11) (82) [lab],BREAK,OS (Sec 2A10) (84) [lab],OS (Sec 2A10) (84) [lab]
+Monday,N407,P&S (Sec 2A11) (108) [lecture],DAA (Sec 2A11) (80) [lecture],BREAK,COA (Sec 2A11) (128) [lecture],OS (Sec 2A11) (84) [lecture],DW (Sec 2A11) (82) [lecture],BREAK,,
+Tuesday,N407,,,BREAK,,,,BREAK,,
+Wednesday,N407,DW (Sec 2A11) (82) [lecture],P&S (Sec 2A11) (108) [lecture],BREAK,,,DAA (Sec 2A11) (80) [lecture],BREAK,FSD (Sec 2A11) (107) [tutorial],FSD (Sec 2A11) (107) [tutorial]
+Thursday,N407,,,BREAK,P&S (Sec 2A11) (108) [lecture],,,BREAK,,
+Friday,N407,OS (Sec 2A11) (84) [lecture],DAA (Sec 2A11) (80) [lecture],BREAK,COA (Sec 2A11) (128) [lecture],,,BREAK,DW (Sec 2A11) (82) [tutorial],DW (Sec 2A11) (82) [tutorial]
+Saturday,N407,DAA (Sec 2A11) (80) [lecture],COA (Sec 2A11) (128) [lecture],BREAK,OS (Sec 2A11) (84) [lecture],,,BREAK,,
+Monday,N408,,,BREAK,OS (Sec 2A12) (11) [lecture],,,BREAK,,
+Tuesday,N408,,,BREAK,,,DAA (Sec 2A12) (3) [lecture],BREAK,,
+Wednesday,N408,UI/UX (Sec 2A12) (87) [lecture],P&S (Sec 2A12) (109) [lecture],BREAK,OS (Sec 2A12) (11) [lecture],,,BREAK,COA (Sec 2A12) (129) [lecture],DAA (Sec 2A12) (3) [lecture]
+Thursday,N408,,,BREAK,,,,BREAK,,
+Friday,N408,P&S (Sec 2A12) (109) [lecture],COA (Sec 2A12) (129) [lecture],BREAK,FSD (Sec 2A12) (60) [tutorial],FSD (Sec 2A12) (60) [tutorial],UI/UX (Sec 2A12) (87) [lecture],BREAK,OS (Sec 2A12) (11) [lecture],DAA (Sec 2A12) (3) [lecture]
+Saturday,N408,,,BREAK,UI/UX (Sec 2A12) (87) [tutorial],UI/UX (Sec 2A12) (87) [tutorial],DAA (Sec 2A12) (3) [lecture],BREAK,COA (Sec 2A12) (129) [lecture],P&S (Sec 2A12) (109) [lecture]
+Monday,N409,P&S (Sec 2A2) (109) [lecture],OS (Sec 2A2) (16) [lecture],BREAK,COA (Sec 2A2) (119) [lab],COA (Sec 2A2) (119) [lab],DAA (Sec 2A2) (6) [lecture],BREAK,DW (Sec 2A2) (27) [lab],DW (Sec 2A2) (27) [lab]
+Tuesday,N409,,,BREAK,,,,BREAK,,
+Wednesday,N409,UHV (Sec 2A2) (140) [lab],UHV (Sec 2A2) (140) [lab],BREAK,COA (Sec 2A2) (119) [lecture],P&S (Sec 2A2) (109) [lab],P&S (Sec 2A2) (109) [lab],BREAK,DW (Sec 2A2) (27) [lecture],DAA (Sec 2A2) (6) [lecture]
+Thursday,N409,DAA (Sec 2A2) (6) [lecture],P&S (Sec 2A2) (109) [lecture],BREAK,DW (Sec 2A2) (27) [lecture],COA (Sec 2A2) (119) [lecture],OS (Sec 2A2) (16) [lecture],BREAK,FSD (Sec 2A2) (76) [lab],FSD (Sec 2A2) (76) [lab]
+Friday,N409,OS (Sec 2A2) (16) [lab],OS (Sec 2A2) (16) [lab],BREAK,FSD (Sec 2A2) (76) [tutorial],FSD (Sec 2A2) (76) [tutorial],P&S (Sec 2A2) (109) [lecture],BREAK,DAA (Sec 2A2) (6) [lab],DAA (Sec 2A2) (6) [lab]
+Saturday,N409,COA (Sec 2A2) (119) [lecture],OS (Sec 2A2) (16) [lecture],BREAK,FP (Sec 2A2) (133) [lab],FP (Sec 2A2) (133) [lab],DAA (Sec 2A2) (6) [lecture],BREAK,DW (Sec 2A2) (27) [tutorial],DW (Sec 2A2) (27) [tutorial]
+Monday,N410,DAA (Sec 2A20) (50) [lab],DAA (Sec 2A20) (50) [lab],BREAK,COA (Sec 2A20) (124) [lab],COA (Sec 2A20) (124) [lab],OS (Sec 2A20) (58) [lecture],BREAK,P&S (Sec 2A20) (108) [lab],P&S (Sec 2A20) (108) [lab]
+Tuesday,N410,,,BREAK,,,,BREAK,,
+Wednesday,N410,UI/UX (Sec 2A20) (94) [lab],UI/UX (Sec 2A20) (94) [lab],BREAK,COA (Sec 2A20) (124) [lecture],P&S (Sec 2A20) (108) [lecture],DAA (Sec 2A20) (50) [lecture],BREAK,FSD (Sec 2A20) (104) [lab],FSD (Sec 2A20) (104) [lab]
+Thursday,N410,OS (Sec 2A20) (58) [lecture],UI/UX (Sec 2A20) (94) [lecture],BREAK,DAA (Sec 2A20) (50) [lecture],UHV (Sec 2A20) (147) [lab],UHV (Sec 2A20) (147) [lab],BREAK,FSD (Sec 2A20) (104) [tutorial],FSD (Sec 2A20) (104) [tutorial]
+Friday,N410,COA (Sec 2A20) (124) [lecture],UI/UX (Sec 2A20) (94) [lecture],BREAK,DAA (Sec 2A20) (50) [lecture],FP (Sec 2A20) (137) [lab],FP (Sec 2A20) (137) [lab],BREAK,P&S (Sec 2A20) (108) [lecture],OS (Sec 2A20) (58) [lecture]
+Saturday,N410,P&S (Sec 2A20) (108) [lecture],COA (Sec 2A20) (124) [lecture],BREAK,OS (Sec 2A20) (58) [lab],OS (Sec 2A20) (58) [lab],DAA (Sec 2A20) (50) [lecture],BREAK,UI/UX (Sec 2A20) (94) [tutorial],UI/UX (Sec 2A20) (94) [tutorial]
+Monday,N411,,,BREAK,,,,BREAK,,
+Tuesday,N411,P&S (Sec 2A13) (110) [lecture],COA (Sec 2A13) (130) [lecture],BREAK,FSD (Sec 2A13) (71) [tutorial],FSD (Sec 2A13) (71) [tutorial],DAA (Sec 2A13) (6) [lecture],BREAK,UI/UX (Sec 2A13) (91) [tutorial],UI/UX (Sec 2A13) (91) [tutorial]
+Wednesday,N411,UI/UX (Sec 2A13) (91) [lecture],OS (Sec 2A13) (16) [lecture],BREAK,,,DAA (Sec 2A13) (6) [lecture],BREAK,,
+Thursday,N411,OS (Sec 2A13) (16) [lecture],COA (Sec 2A13) (130) [lecture],BREAK,,,DAA (Sec 2A13) (6) [lecture],BREAK,,
+Friday,N411,,,BREAK,P&S (Sec 2A13) (110) [lecture],,,BREAK,,
+Saturday,N411,COA (Sec 2A13) (130) [lecture],P&S (Sec 2A13) (110) [lecture],BREAK,OS (Sec 2A13) (16) [lecture],,,BREAK,UI/UX (Sec 2A13) (91) [lecture],DAA (Sec 2A13) (6) [lecture]
+Monday,N412,,,BREAK,,,,BREAK,,
+Tuesday,N412,OS (Sec 2A21) (54) [lab],OS (Sec 2A21) (54) [lab],BREAK,DAA (Sec 2A21) (155) [lecture],P&S (Sec 2A21) (109) [lecture],COA (Sec 2A21) (125) [lecture],BREAK,FSD (Sec 2A21) (105) [lab],FSD (Sec 2A21) (105) [lab]
+Wednesday,N412,DAA (Sec 2A21) (155) [lecture],COA (Sec 2A21) (125) [lecture],BREAK,UHV (Sec 2A21) (148) [lab],UHV (Sec 2A21) (148) [lab],OS (Sec 2A21) (54) [lecture],BREAK,UI/UX (Sec 2A21) (151) [tutorial],UI/UX (Sec 2A21) (151) [tutorial]
+Thursday,N412,COA (Sec 2A21) (125) [lab],COA (Sec 2A21) (125) [lab],BREAK,UI/UX (Sec 2A21) (151) [lab],UI/UX (Sec 2A21) (151) [lab],DAA (Sec 2A21) (155) [lecture],BREAK,P&S (Sec 2A21) (109) [lecture],OS (Sec 2A21) (54) [lecture]
+Friday,N412,FSD (Sec 2A21) (105) [tutorial],FSD (Sec 2A21) (105) [tutorial],BREAK,DAA (Sec 2A21) (155) [lab],DAA (Sec 2A21) (155) [lab],COA (Sec 2A21) (125) [lecture],BREAK,UI/UX (Sec 2A21) (151) [lecture],P&S (Sec 2A21) (109) [lecture]
+Saturday,N412,P&S (Sec 2A21) (109) [lab],P&S (Sec 2A21) (109) [lab],BREAK,DAA (Sec 2A21) (155) [lecture],OS (Sec 2A21) (54) [lecture],UI/UX (Sec 2A21) (151) [lecture],BREAK,FP (Sec 2A21) (138) [lab],FP (Sec 2A21) (138) [lab]
+Monday,N413,P&S (Sec 2A14) (111) [lecture],COA (Sec 2A14) (118) [lecture],BREAK,DAA (Sec 2A14) (10) [lecture],UI/UX (Sec 2A14) (93) [lecture],OS (Sec 2A14) (22) [lecture],BREAK,,
+Tuesday,N413,,,BREAK,,,,BREAK,,
+Wednesday,N413,,,BREAK,FSD (Sec 2A14) (60) [tutorial],FSD (Sec 2A14) (60) [tutorial],P&S (Sec 2A14) (111) [lecture],BREAK,COA (Sec 2A14) (118) [lecture],UI/UX (Sec 2A14) (93) [lecture]
+Thursday,N413,,,BREAK,P&S (Sec 2A14) (111) [lecture],OS (Sec 2A14) (22) [lecture],DAA (Sec 2A14) (10) [lecture],BREAK,UI/UX (Sec 2A14) (93) [tutorial],UI/UX (Sec 2A14) (93) [tutorial]
+Friday,N413,OS (Sec 2A14) (22) [lecture],COA (Sec 2A14) (118) [lecture],BREAK,DAA (Sec 2A14) (10) [lecture],,,BREAK,,
+Saturday,N413,,,BREAK,,,DAA (Sec 2A14) (10) [lecture],BREAK,,
+Monday,N414,OS (Sec 2A22) (45) [lab],OS (Sec 2A22) (45) [lab],BREAK,P&S (Sec 2A22) (117) [lab],P&S (Sec 2A22) (117) [lab],DAA (Sec 2A22) (51) [lecture],BREAK,UI/UX (Sec 2A22) (151) [tutorial],UI/UX (Sec 2A22) (151) [tutorial]
+Tuesday,N414,,,BREAK,,,,BREAK,,
+Wednesday,N414,COA (Sec 2A22) (126) [lecture],UI/UX (Sec 2A22) (151) [lecture],BREAK,UHV (Sec 2A22) (149) [lab],UHV (Sec 2A22) (149) [lab],P&S (Sec 2A22) (117) [lecture],BREAK,DAA (Sec 2A22) (51) [lecture],OS (Sec 2A22) (45) [lecture]
+Thursday,N414,P&S (Sec 2A22) (117) [lecture],OS (Sec 2A22) (45) [lecture],BREAK,COA (Sec 2A22) (126) [lecture],FSD (Sec 2A22) (107) [lab],FSD (Sec 2A22) (107) [lab],BREAK,DAA (Sec 2A22) (51) [lab],DAA (Sec 2A22) (51) [lab]
+Friday,N414,DAA (Sec 2A22) (51) [lecture],UI/UX (Sec 2A22) (151) [lecture],BREAK,FSD (Sec 2A22) (107) [tutorial],FSD (Sec 2A22) (107) [tutorial],OS (Sec 2A22) (45) [lecture],BREAK,COA (Sec 2A22) (126) [lab],COA (Sec 2A22) (126) [lab]
+Saturday,N414,UI/UX (Sec 2A22) (151) [lab],UI/UX (Sec 2A22) (151) [lab],BREAK,P&S (Sec 2A22) (117) [lecture],DAA (Sec 2A22) (51) [lecture],COA (Sec 2A22) (126) [lecture],BREAK,FP (Sec 2A22) (132) [lab],FP (Sec 2A22) (132) [lab]
+Monday,N415,COA (Sec 2A3) (120) [lecture],P&S (Sec 2A3) (110) [lecture],BREAK,OS (Sec 2A3) (22) [lecture],DW (Sec 2A3) (31) [tutorial],DW (Sec 2A3) (31) [tutorial],BREAK,DAA (Sec 2A3) (8) [lab],DAA (Sec 2A3) (8) [lab]
+Tuesday,N415,OS (Sec 2A3) (22) [lab],OS (Sec 2A3) (22) [lab],BREAK,P&S (Sec 2A3) (110) [lab],P&S (Sec 2A3) (110) [lab],DAA (Sec 2A3) (8) [lecture],BREAK,FP (Sec 2A3) (134) [lab],FP (Sec 2A3) (134) [lab]
+Wednesday,N415,,,BREAK,,UHV (Sec 2A12) (139) [lab],UHV (Sec 2A12) (139) [lab],BREAK,P&S (Sec 2A13) (110) [lab],P&S (Sec 2A13) (110) [lab]
+Thursday,N415,P&S (Sec 2A3) (110) [lecture],OS (Sec 2A3) (22) [lecture],BREAK,FSD (Sec 2A3) (79) [tutorial],FSD (Sec 2A3) (79) [tutorial],DW (Sec 2A3) (31) [lecture],BREAK,COA (Sec 2A3) (120) [lecture],DAA (Sec 2A3) (8) [lecture]
+Friday,N415,DAA (Sec 2A3) (8) [lecture],DW (Sec 2A3) (31) [lecture],BREAK,OS (Sec 2A3) (22) [lecture],COA (Sec 2A3) (120) [lab],COA (Sec 2A3) (120) [lab],BREAK,FSD (Sec 2A3) (79) [lab],FSD (Sec 2A3) (79) [lab]
+Saturday,N415,DW (Sec 2A3) (31) [lab],DW (Sec 2A3) (31) [lab],BREAK,UHV (Sec 2A3) (141) [lab],UHV (Sec 2A3) (141) [lab],COA (Sec 2A3) (120) [lecture],BREAK,P&S (Sec 2A3) (110) [lecture],DAA (Sec 2A3) (8) [lecture]
+Monday,N416,DW (Sec 2A4) (32) [lab],DW (Sec 2A4) (32) [lab],BREAK,P&S (Sec 2A4) (111) [lab],P&S (Sec 2A4) (111) [lab],COA (Sec 2A4) (121) [lecture],BREAK,OS (Sec 2A4) (24) [lecture],DAA (Sec 2A4) (10) [lecture]
+Tuesday,N416,COA (Sec 2A4) (121) [lecture],OS (Sec 2A4) (24) [lecture],BREAK,DAA (Sec 2A4) (10) [lecture],P&S (Sec 2A4) (111) [lecture],DW (Sec 2A4) (32) [lecture],BREAK,FSD (Sec 2A4) (86) [lab],FSD (Sec 2A4) (86) [lab]
+Wednesday,N416,OS (Sec 2A4) (24) [lab],OS (Sec 2A4) (24) [lab],BREAK,DAA (Sec 2A4) (10) [lecture],COA (Sec 2A4) (121) [lab],COA (Sec 2A4) (121) [lab],BREAK,DW (Sec 2A4) (32) [tutorial],DW (Sec 2A4) (32) [tutorial]
+Thursday,N416,,,BREAK,,,,BREAK,,
+Friday,N416,P&S (Sec 2A4) (111) [lecture],DAA (Sec 2A4) (10) [lecture],BREAK,COA (Sec 2A4) (121) [lecture],OS (Sec 2A4) (24) [lecture],DW (Sec 2A4) (32) [lecture],BREAK,FP (Sec 2A4) (135) [lab],FP (Sec 2A4) (135) [lab]
+Saturday,N416,DAA (Sec 2A4) (10) [lab],DAA (Sec 2A4) (10) [lab],BREAK,UHV (Sec 2A4) (142) [lab],UHV (Sec 2A4) (142) [lab],P&S (Sec 2A4) (111) [lecture],BREAK,FSD (Sec 2A4) (86) [tutorial],FSD (Sec 2A4) (86) [tutorial]
+Monday,N417,COA (Sec 2A5) (122) [lecture],OS (Sec 2A5) (28) [lecture],BREAK,DAA (Sec 2A5) (14) [lecture],FSD (Sec 2A5) (92) [lab],FSD (Sec 2A5) (92) [lab],BREAK,DW (Sec 2A5) (26) [tutorial],DW (Sec 2A5) (26) [tutorial]
+Tuesday,N417,OS (Sec 2A5) (28) [lecture],P&S (Sec 2A5) (112) [lecture],BREAK,DAA (Sec 2A5) (14) [lecture],UHV (Sec 2A5) (143) [lab],UHV (Sec 2A5) (143) [lab],BREAK,COA (Sec 2A5) (122) [lab],COA (Sec 2A5) (122) [lab]
+Wednesday,N417,P&S (Sec 2A5) (112) [lab],P&S (Sec 2A5) (112) [lab],BREAK,DAA (Sec 2A5) (14) [lecture],DW (Sec 2A5) (26) [lab],DW (Sec 2A5) (26) [lab],BREAK,FP (Sec 2A5) (136) [lab],FP (Sec 2A5) (136) [lab]
+Thursday,N417,DW (Sec 2A5) (26) [lecture],OS (Sec 2A5) (28) [lecture],BREAK,DAA (Sec 2A5) (14) [lecture],P&S (Sec 2A5) (112) [lecture],COA (Sec 2A5) (122) [lecture],BREAK,FSD (Sec 2A5) (92) [tutorial],FSD (Sec 2A5) (92) [tutorial]
+Friday,N417,,,BREAK,,P&S (Sec 2A14) (111) [lab],P&S (Sec 2A14) (111) [lab],BREAK,DW (Sec 2A1) (26) [lab],DW (Sec 2A1) (26) [lab]
+Saturday,N417,DAA (Sec 2A5) (14) [lab],DAA (Sec 2A5) (14) [lab],BREAK,OS (Sec 2A5) (28) [lab],OS (Sec 2A5) (28) [lab],COA (Sec 2A5) (122) [lecture],BREAK,P&S (Sec 2A5) (112) [lecture],DW (Sec 2A5) (26) [lecture]
+Monday,N418,,,BREAK,,,,BREAK,,
+Tuesday,N418,DAA (Sec 2A6) (25) [lab],DAA (Sec 2A6) (25) [lab],BREAK,COA (Sec 2A6) (123) [lecture],DW (Sec 2A6) (27) [tutorial],DW (Sec 2A6) (27) [tutorial],BREAK,P&S (Sec 2A6) (113) [lecture],OS (Sec 2A6) (45) [lecture]
+Wednesday,N418,OS (Sec 2A6) (45) [lecture],P&S (Sec 2A6) (113) [lecture],BREAK,DW (Sec 2A6) (27) [lecture],COA (Sec 2A6) (123) [lecture],DAA (Sec 2A6) (25) [lecture],BREAK,FSD (Sec 2A6) (95) [lab],FSD (Sec 2A6) (95) [lab]
+Thursday,N418,COA (Sec 2A6) (123) [lab],COA (Sec 2A6) (123) [lab],BREAK,OS (Sec 2A6) (45) [lab],OS (Sec 2A6) (45) [lab],DAA (Sec 2A6) (25) [lecture],BREAK,DW (Sec 2A6) (27) [lab],DW (Sec 2A6) (27) [lab]
+Friday,N418,P&S (Sec 2A6) (113) [lab],P&S (Sec 2A6) (113) [lab],BREAK,UHV (Sec 2A6) (144) [lab],UHV (Sec 2A6) (144) [lab],DAA (Sec 2A6) (25) [lecture],BREAK,FSD (Sec 2A6) (95) [tutorial],FSD (Sec 2A6) (95) [tutorial]
+Saturday,N418,DW (Sec 2A6) (27) [lecture],COA (Sec 2A6) (123) [lecture],BREAK,P&S (Sec 2A6) (113) [lecture],OS (Sec 2A6) (45) [lecture],DAA (Sec 2A6) (25) [lecture],BREAK,FP (Sec 2A6) (137) [lab],FP (Sec 2A6) (137) [lab]
+Monday,N419,COA (Sec 2A7) (124) [lecture],DAA (Sec 2A7) (40) [lecture],BREAK,OS (Sec 2A7) (54) [lecture],FP (Sec 2A7) (138) [lab],FP (Sec 2A7) (138) [lab],BREAK,DW (Sec 2A7) (31) [lecture],P&S (Sec 2A7) (114) [lecture]
+Tuesday,N419,,,BREAK,,,,BREAK,,
+Wednesday,N419,DAA (Sec 2A7) (40) [lab],DAA (Sec 2A7) (40) [lab],BREAK,UHV (Sec 2A7) (145) [lab],UHV (Sec 2A7) (145) [lab],COA (Sec 2A7) (124) [lecture],BREAK,DW (Sec 2A7) (31) [lecture],OS (Sec 2A7) (54) [lecture]
+Thursday,N419,P&S (Sec 2A7) (114) [lecture],OS (Sec 2A7) (54) [lecture],BREAK,DAA (Sec 2A7) (40) [lecture],COA (Sec 2A7) (124) [lab],COA (Sec 2A7) (124) [lab],BREAK,DW (Sec 2A7) (31) [tutorial],DW (Sec 2A7) (31) [tutorial]
+Friday,N419,OS (Sec 2A7) (54) [lab],OS (Sec 2A7) (54) [lab],BREAK,FSD (Sec 2A7) (100) [lab],FSD (Sec 2A7) (100) [lab],P&S (Sec 2A7) (114) [lecture],BREAK,COA (Sec 2A7) (124) [lecture],DAA (Sec 2A7) (40) [lecture]
+Saturday,N419,FSD (Sec 2A7) (100) [tutorial],FSD (Sec 2A7) (100) [tutorial],BREAK,P&S (Sec 2A7) (114) [lab],P&S (Sec 2A7) (114) [lab],DAA (Sec 2A7) (40) [lecture],BREAK,DW (Sec 2A7) (31) [lab],DW (Sec 2A7) (31) [lab]
+Monday,N420,COA (Sec 2A8) (125) [lab],COA (Sec 2A8) (125) [lab],BREAK,UHV (Sec 2A8) (146) [lab],UHV (Sec 2A8) (146) [lab],DAA (Sec 2A8) (47) [lecture],BREAK,P&S (Sec 2A8) (115) [lab],P&S (Sec 2A8) (115) [lab]
+Tuesday,N420,P&S (Sec 2A8) (115) [lecture],OS (Sec 2A8) (58) [lecture],BREAK,DAA (Sec 2A8) (47) [lecture],FSD (Sec 2A8) (102) [lab],FSD (Sec 2A8) (102) [lab],BREAK,DW (Sec 2A8) (82) [lab],DW (Sec 2A8) (82) [lab]
+Wednesday,N420,,,BREAK,COA (Sec 2A13) (130) [lab],COA (Sec 2A13) (130) [lab],,BREAK,,
+Thursday,N420,DAA (Sec 2A8) (47) [lab],DAA (Sec 2A8) (47) [lab],BREAK,COA (Sec 2A8) (125) [lecture],P&S (Sec 2A8) (115) [lecture],OS (Sec 2A8) (58) [lecture],BREAK,DW (Sec 2A8) (82) [tutorial],DW (Sec 2A8) (82) [tutorial]
+Friday,N420,DW (Sec 2A8) (82) [lecture],COA (Sec 2A8) (125) [lecture],BREAK,OS (Sec 2A8) (58) [lecture],FP (Sec 2A8) (132) [lab],FP (Sec 2A8) (132) [lab],BREAK,P&S (Sec 2A8) (115) [lecture],DAA (Sec 2A8) (47) [lecture]
+Saturday,N420,OS (Sec 2A8) (58) [lab],OS (Sec 2A8) (58) [lab],BREAK,FSD (Sec 2A8) (102) [tutorial],FSD (Sec 2A8) (102) [tutorial],DAA (Sec 2A8) (47) [lecture],BREAK,COA (Sec 2A8) (125) [lecture],DW (Sec 2A8) (82) [lecture]
+Monday,N421,P&S (Sec 2A9) (116) [lecture],COA (Sec 2A9) (126) [lecture],BREAK,FSD (Sec 2A9) (104) [tutorial],FSD (Sec 2A9) (104) [tutorial],DW (Sec 2A9) (154) [lecture],BREAK,DAA (Sec 2A9) (50) [lecture],OS (Sec 2A9) (65) [lecture]
+Tuesday,N421,OS (Sec 2A9) (65) [lab],OS (Sec 2A9) (65) [lab],BREAK,DAA (Sec 2A9) (50) [lecture],UHV (Sec 2A9) (147) [lab],UHV (Sec 2A9) (147) [lab],BREAK,DW (Sec 2A9) (154) [lab],DW (Sec 2A9) (154) [lab]
+Wednesday,N421,DW (Sec 2A9) (154) [tutorial],DW (Sec 2A9) (154) [tutorial],BREAK,FSD (Sec 2A9) (104) [lab],FSD (Sec 2A9) (104) [lab],COA (Sec 2A9) (126) [lecture],BREAK,P&S (Sec 2A9) (116) [lecture],DAA (Sec 2A9) (50) [lecture]
+Thursday,N421,COA (Sec 2A11) (128) [lab],COA (Sec 2A11) (128) [lab],BREAK,UHV (Sec 2A1) (139) [lab],UHV (Sec 2A1) (139) [lab],,BREAK,,
+Friday,N421,COA (Sec 2A9) (126) [lecture],OS (Sec 2A9) (65) [lecture],BREAK,P&S (Sec 2A9) (116) [lab],P&S (Sec 2A9) (116) [lab],DAA (Sec 2A9) (50) [lecture],BREAK,FP (Sec 2A9) (133) [lab],FP (Sec 2A9) (133) [lab]
+Saturday,N421,DAA (Sec 2A9) (50) [lab],DAA (Sec 2A9) (50) [lab],BREAK,DW (Sec 2A9) (154) [lecture],OS (Sec 2A9) (65) [lecture],P&S (Sec 2A9) (116) [lecture],BREAK,COA (Sec 2A9) (126) [lab],COA (Sec 2A9) (126) [lab]
+Monday,N422,DAA (Sec 2A12) (3) [lab],DAA (Sec 2A12) (3) [lab],BREAK,,,,BREAK,,
+Tuesday,N422,,,BREAK,,,,BREAK,,
+Wednesday,N422,,,BREAK,FP (Sec 2A10) (134) [lab],FP (Sec 2A10) (134) [lab],,BREAK,P&S (Sec 2A1) (108) [lab],P&S (Sec 2A1) (108) [lab]
+Thursday,N422,,,BREAK,,UHV (Sec 2A11) (149) [lab],UHV (Sec 2A11) (149) [lab],BREAK,,
+Friday,N422,,,BREAK,,OS (Sec 2A13) (16) [lab],OS (Sec 2A13) (16) [lab],BREAK,COA (Sec 2A10) (127) [lab],COA (Sec 2A10) (127) [lab]
+Saturday,N422,,,BREAK,,,,BREAK,DAA (Sec 2A1) (3) [lab],DAA (Sec 2A1) (3) [lab]
+Monday,N423,,,BREAK,,,,BREAK,,
+Tuesday,N423,,,BREAK,,,,BREAK,,
+Wednesday,N423,,,BREAK,OS (Sec 2A11) (84) [lab],OS (Sec 2A11) (84) [lab],,BREAK,,
+Thursday,N423,,,BREAK,,,,BREAK,FSD (Sec 2A1) (75) [lab],FSD (Sec 2A1) (75) [lab]
+Friday,N423,,,BREAK,,UHV (Sec 2A10) (148) [lab],UHV (Sec 2A10) (148) [lab],BREAK,FSD (Sec 2A15) (86) [lab],FSD (Sec 2A15) (86) [lab]
+Saturday,N423,,,BREAK,,FSD (Sec 2A13) (71) [lab],FSD (Sec 2A13) (71) [lab],BREAK,COA (Sec 2A15) (119) [lab],COA (Sec 2A15) (119) [lab]
+Monday,N424,P&S (Sec 2A15) (112) [lecture],COA (Sec 2A15) (119) [lecture],BREAK,,,DAA (Sec 2A15) (14) [lecture],BREAK,,
+Tuesday,N424,UI/UX (Sec 2A15) (94) [tutorial],UI/UX (Sec 2A15) (94) [tutorial],BREAK,,,COA (Sec 2A15) (119) [lecture],BREAK,P&S (Sec 2A15) (112) [lecture],DAA (Sec 2A15) (14) [lecture]
+Wednesday,N424,COA (Sec 2A15) (119) [lecture],DAA (Sec 2A15) (14) [lecture],BREAK,,,OS (Sec 2A15) (24) [lecture],BREAK,FSD (Sec 2A15) (86) [tutorial],FSD (Sec 2A15) (86) [tutorial]
+Thursday,N424,,,BREAK,,,,BREAK,,
+Friday,N424,DAA (Sec 2A15) (14) [lecture],OS (Sec 2A15) (24) [lecture],BREAK,,,UI/UX (Sec 2A15) (94) [lecture],BREAK,,
+Saturday,N424,OS (Sec 2A15) (24) [lecture],P&S (Sec 2A15) (112) [lecture],BREAK,,,UI/UX (Sec 2A15) (94) [lecture],BREAK,,
+Monday,N425,,,BREAK,,P&S (Sec 2A12) (109) [lab],P&S (Sec 2A12) (109) [lab],BREAK,FSD (Sec 2A14) (60) [lab],FSD (Sec 2A14) (60) [lab]
+Tuesday,N425,COA (Sec 2A12) (129) [lab],COA (Sec 2A12) (129) [lab],BREAK,FP (Sec 2A1) (132) [lab],FP (Sec 2A1) (132) [lab],,BREAK,DW (Sec 2A10) (32) [lab],DW (Sec 2A10) (32) [lab]
+Wednesday,N425,,,BREAK,UI/UX (Sec 2A15) (94) [lab],UI/UX (Sec 2A15) (94) [lab],,BREAK,,
+Thursday,N425,,,BREAK,UHV (Sec 2A13) (140) [lab],UHV (Sec 2A13) (140) [lab],,BREAK,,
+Friday,N425,P&S (Sec 2A10) (117) [lab],P&S (Sec 2A10) (117) [lab],BREAK,,P&S (Sec 2A11) (108) [lab],P&S (Sec 2A11) (108) [lab],BREAK,FP (Sec 2A13) (137) [lab],FP (Sec 2A13) (137) [lab]
+Saturday,N425,COA (Sec 2A14) (118) [lab],COA (Sec 2A14) (118) [lab],BREAK,OS (Sec 2A14) (22) [lab],OS (Sec 2A14) (22) [lab],,BREAK,FSD (Sec 2A11) (107) [lab],FSD (Sec 2A11) (107) [lab]
+Monday,N426,,,BREAK,UHV (Sec 2A15) (142) [lab],UHV (Sec 2A15) (142) [lab],,BREAK,UI/UX (Sec 2A12) (87) [lab],UI/UX (Sec 2A12) (87) [lab]
+Tuesday,N426,,,BREAK,OS (Sec 2A15) (24) [lab],OS (Sec 2A15) (24) [lab],,BREAK,OS (Sec 2A1) (11) [lab],OS (Sec 2A1) (11) [lab]
+Wednesday,N426,DAA (Sec 2A14) (10) [lab],DAA (Sec 2A14) (10) [lab],BREAK,COA (Sec 2A1) (118) [lab],COA (Sec 2A1) (118) [lab],,BREAK,FSD (Sec 2A10) (105) [lab],FSD (Sec 2A10) (105) [lab]
+Thursday,N426,UHV (Sec 2A14) (141) [lab],UHV (Sec 2A14) (141) [lab],BREAK,,,,BREAK,DAA (Sec 2A11) (80) [lab],DAA (Sec 2A11) (80) [lab]
+Friday,N426,DAA (Sec 2A13) (6) [lab],DAA (Sec 2A13) (6) [lab],BREAK,P&S (Sec 2A15) (112) [lab],P&S (Sec 2A15) (112) [lab],,BREAK,FP (Sec 2A14) (138) [lab],FP (Sec 2A14) (138) [lab]
+Saturday,N426,DAA (Sec 2A10) (51) [lab],DAA (Sec 2A10) (51) [lab],BREAK,DAA (Sec 2A15) (14) [lab],DAA (Sec 2A15) (14) [lab],,BREAK,UI/UX (Sec 2A14) (93) [lab],UI/UX (Sec 2A14) (93) [lab]

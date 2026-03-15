@@ -313,11 +313,21 @@ def load_problem_from_directory(inputs_dir: str, optional_rooms: bool = True, fa
         if missing:
             raise ValueError(f"rooms.csv missing columns: {sorted(missing)}")
         rooms = []
+        seen_room_ids: set = set()
         for _, row in rooms_df.iterrows():
+            room_id = str(row["room_id"]).strip()
+            room_name = str(row["room_name"]).strip()
+            # Fix duplicate room IDs: use "N" + room_name for duplicates so
+            # floor-3 rooms (name "301") get unique IDs like "N301" instead of "N401".
+            if room_id in seen_room_ids:
+                room_id = "N" + room_name
+            if room_id in seen_room_ids:
+                continue  # skip true duplicates
+            seen_room_ids.add(room_id)
             rooms.append(
                 Room(
-                    room_id=str(row["room_id"]).strip(),
-                    room_name=str(row["room_name"]).strip(),
+                    room_id=room_id,
+                    room_name=room_name,
                     capacity=int(row["capacity"]),
                     is_lab=bool(int(row["is_lab"])) if str(row["is_lab"]).strip() != "" else False,
                 )

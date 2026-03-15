@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,,BREAK,,,,BREAK,,
+Tuesday,OS (54) [lab] @N412,OS (54) [lab] @N412,BREAK,DAA (155) [lecture] @N412,P&S (109) [lecture] @N412,COA (125) [lecture] @N412,BREAK,FSD (105) [lab] @N412,FSD (105) [lab] @N412
+Wednesday,DAA (155) [lecture] @N412,COA (125) [lecture] @N412,BREAK,UHV (148) [lab] @N412,UHV (148) [lab] @N412,OS (54) [lecture] @N412,BREAK,UI/UX (151) [tutorial] @N412,UI/UX (151) [tutorial] @N412
+Thursday,COA (125) [lab] @N412,COA (125) [lab] @N412,BREAK,UI/UX (151) [lab] @N412,UI/UX (151) [lab] @N412,DAA (155) [lecture] @N412,BREAK,P&S (109) [lecture] @N412,OS (54) [lecture] @N412
+Friday,FSD (105) [tutorial] @N412,FSD (105) [tutorial] @N412,BREAK,DAA (155) [lab] @N412,DAA (155) [lab] @N412,COA (125) [lecture] @N412,BREAK,UI/UX (151) [lecture] @N412,P&S (109) [lecture] @N412
+Saturday,P&S (109) [lab] @N412,P&S (109) [lab] @N412,BREAK,DAA (155) [lecture] @N412,OS (54) [lecture] @N412,UI/UX (151) [lecture] @N412,BREAK,FP (138) [lab] @N412,FP (138) [lab] @N412
+SUMMARY,,,,,,,,,Total Hours/Week: 35

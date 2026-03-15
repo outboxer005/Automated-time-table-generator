@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,DW (32) [lab] @N416,DW (32) [lab] @N416,BREAK,P&S (111) [lab] @N416,P&S (111) [lab] @N416,COA (121) [lecture] @N416,BREAK,OS (24) [lecture] @N416,DAA (10) [lecture] @N416
+Tuesday,COA (121) [lecture] @N416,OS (24) [lecture] @N416,BREAK,DAA (10) [lecture] @N416,P&S (111) [lecture] @N416,DW (32) [lecture] @N416,BREAK,FSD (86) [lab] @N416,FSD (86) [lab] @N416
+Wednesday,OS (24) [lab] @N416,OS (24) [lab] @N416,BREAK,DAA (10) [lecture] @N416,COA (121) [lab] @N416,COA (121) [lab] @N416,BREAK,DW (32) [tutorial] @N416,DW (32) [tutorial] @N416
+Thursday,,,BREAK,,,,BREAK,,
+Friday,P&S (111) [lecture] @N416,DAA (10) [lecture] @N416,BREAK,COA (121) [lecture] @N416,OS (24) [lecture] @N416,DW (32) [lecture] @N416,BREAK,FP (135) [lab] @N416,FP (135) [lab] @N416
+Saturday,DAA (10) [lab] @N416,DAA (10) [lab] @N416,BREAK,UHV (142) [lab] @N416,UHV (142) [lab] @N416,P&S (111) [lecture] @N416,BREAK,FSD (86) [tutorial] @N416,FSD (86) [tutorial] @N416
+SUMMARY,,,,,,,,,Total Hours/Week: 35

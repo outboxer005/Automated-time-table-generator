@@ -1,8 +1,0 @@
-Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
-Monday,CNS (39.0) [lecture],ML (5.0) [lecture],BREAK,SE (72.0) [lab],SE (72.0) [lab],PDC (61.0) [tutorial],BREAK,,
-Tuesday,ML (5.0) [tutorial],PDC (61.0) [lecture],BREAK,CNS (39.0) [lecture],CC (86.0) [lab],CC (86.0) [lab],BREAK,,
-Wednesday,IDP (61.0) [lab],IDP (61.0) [lab],BREAK,QALR (91.0) [lab],QALR (91.0) [lab],ML (5.0) [tutorial],BREAK,SE (72.0) [lecture],PDC (61.0) [lecture]
-Thursday,SE (72.0) [lecture],ML (5.0) [lecture],BREAK,PDC (61.0) [tutorial],CC (86.0) [lab],CC (86.0) [lab],BREAK,CNS (39.0) [lab],CNS (39.0) [lab]
-Friday,,,BREAK,,,,BREAK,,
-Saturday,PDC (61.0) [lecture],CNS (39.0) [lecture],BREAK,SE (72.0) [lecture],QALR (91.0) [lab],QALR (91.0) [lab],BREAK,ML (5.0) [lab],ML (5.0) [lab]
-SUMMARY,,,,,,,,,Total Hours/Week: 31

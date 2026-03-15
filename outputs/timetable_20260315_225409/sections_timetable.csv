@@ -1,0 +1,197 @@
+Day,Section,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,2A1,,,BREAK,,,,BREAK,,
+Tuesday,2A1,COA (118) [lecture],P&S (108) [lecture],BREAK,DW (26) [lecture],DAA (3) [lab],DAA (3) [lab],BREAK,FP (132) [lab],FP (132) [lab]
+Wednesday,2A1,DW (26) [lecture],COA (118) [lecture],BREAK,DAA (3) [lecture],OS (11) [lab],OS (11) [lab],BREAK,FSD (75) [lab],FSD (75) [lab]
+Thursday,2A1,OS (11) [lecture],P&S (108) [lecture],BREAK,DAA (3) [lecture],DW (26) [lab],DW (26) [lab],BREAK,COA (118) [lab],COA (118) [lab]
+Friday,2A1,DAA (3) [lecture],P&S (108) [lecture],BREAK,UHV (139) [lab],UHV (139) [lab],OS (11) [lecture],BREAK,FSD (75) [tutorial],FSD (75) [tutorial]
+Saturday,2A1,P&S (108) [lab],P&S (108) [lab],BREAK,COA (118) [lecture],OS (11) [lecture],DAA (3) [lecture],BREAK,DW (26) [tutorial],DW (26) [tutorial]
+SUMMARY,2A1,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A2,DAA (6) [lab],DAA (6) [lab],BREAK,DW (27) [tutorial],DW (27) [tutorial],P&S (109) [lecture],BREAK,COA (119) [lecture],OS (16) [lecture]
+Tuesday,2A2,,,BREAK,,,,BREAK,,
+Wednesday,2A2,COA (119) [lecture],DW (27) [lecture],BREAK,OS (16) [lecture],DAA (6) [lecture],P&S (109) [lecture],BREAK,FSD (76) [tutorial],FSD (76) [tutorial]
+Thursday,2A2,OS (16) [lecture],DW (27) [lecture],BREAK,DAA (6) [lecture],P&S (109) [lab],P&S (109) [lab],BREAK,COA (119) [lab],COA (119) [lab]
+Friday,2A2,P&S (109) [lecture],COA (119) [lecture],BREAK,UHV (140) [lab],UHV (140) [lab],DAA (6) [lecture],BREAK,DW (27) [lab],DW (27) [lab]
+Saturday,2A2,FP (133) [lab],FP (133) [lab],BREAK,DAA (6) [lecture],OS (16) [lab],OS (16) [lab],BREAK,FSD (76) [lab],FSD (76) [lab]
+SUMMARY,2A2,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A3,DW (31) [lab],DW (31) [lab],BREAK,UHV (141) [lab],UHV (141) [lab],P&S (110) [lecture],BREAK,DAA (8) [lecture],OS (22) [lecture]
+Tuesday,2A3,OS (22) [lab],OS (22) [lab],BREAK,FSD (79) [tutorial],FSD (79) [tutorial],DW (31) [lecture],BREAK,COA (120) [lecture],DAA (8) [lecture]
+Wednesday,2A3,,,BREAK,,,,BREAK,,
+Thursday,2A3,DAA (8) [lab],DAA (8) [lab],BREAK,P&S (110) [lecture],OS (22) [lecture],COA (120) [lecture],BREAK,FP (134) [lab],FP (134) [lab]
+Friday,2A3,P&S (110) [lecture],DW (31) [lecture],BREAK,FSD (79) [lab],FSD (79) [lab],DAA (8) [lecture],BREAK,COA (120) [lab],COA (120) [lab]
+Saturday,2A3,COA (120) [lecture],DAA (8) [lecture],BREAK,P&S (110) [lab],P&S (110) [lab],OS (22) [lecture],BREAK,DW (31) [tutorial],DW (31) [tutorial]
+SUMMARY,2A3,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A4,OS (24) [lab],OS (24) [lab],BREAK,P&S (111) [lecture],DW (32) [lecture],COA (121) [lecture],BREAK,DAA (10) [lab],DAA (10) [lab]
+Tuesday,2A4,COA (121) [lecture],DW (32) [lecture],BREAK,UHV (142) [lab],UHV (142) [lab],P&S (111) [lecture],BREAK,OS (24) [lecture],DAA (10) [lecture]
+Wednesday,2A4,P&S (111) [lab],P&S (111) [lab],BREAK,FSD (86) [lab],FSD (86) [lab],DAA (10) [lecture],BREAK,FP (135) [lab],FP (135) [lab]
+Thursday,2A4,,,BREAK,,,,BREAK,,
+Friday,2A4,DAA (10) [lecture],OS (24) [lecture],BREAK,DW (32) [lab],DW (32) [lab],P&S (111) [lecture],BREAK,COA (121) [lab],COA (121) [lab]
+Saturday,2A4,DW (32) [tutorial],DW (32) [tutorial],BREAK,OS (24) [lecture],COA (121) [lecture],DAA (10) [lecture],BREAK,FSD (86) [tutorial],FSD (86) [tutorial]
+SUMMARY,2A4,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A5,OS (28) [lab],OS (28) [lab],BREAK,DAA (14) [lecture],UHV (143) [lab],UHV (143) [lab],BREAK,FP (136) [lab],FP (136) [lab]
+Tuesday,2A5,DAA (14) [lecture],DW (26) [lecture],BREAK,FSD (92) [lab],FSD (92) [lab],COA (122) [lecture],BREAK,OS (28) [lecture],P&S (112) [lecture]
+Wednesday,2A5,P&S (112) [lecture],OS (28) [lecture],BREAK,FSD (92) [tutorial],FSD (92) [tutorial],COA (122) [lecture],BREAK,DAA (14) [lecture],DW (26) [lecture]
+Thursday,2A5,DW (26) [lab],DW (26) [lab],BREAK,DAA (14) [lecture],P&S (112) [lab],P&S (112) [lab],BREAK,COA (122) [lab],COA (122) [lab]
+Friday,2A5,,,BREAK,,,,BREAK,,
+Saturday,2A5,COA (122) [lecture],P&S (112) [lecture],BREAK,DW (26) [tutorial],DW (26) [tutorial],OS (28) [lecture],BREAK,DAA (14) [lab],DAA (14) [lab]
+SUMMARY,2A5,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A6,,,BREAK,,,,BREAK,,
+Tuesday,2A6,DAA (25) [lecture],OS (45) [lecture],BREAK,UHV (144) [lab],UHV (144) [lab],P&S (113) [lecture],BREAK,FSD (95) [lab],FSD (95) [lab]
+Wednesday,2A6,P&S (113) [lab],P&S (113) [lab],BREAK,DAA (25) [lecture],FSD (95) [tutorial],FSD (95) [tutorial],BREAK,DW (27) [lecture],COA (123) [lecture]
+Thursday,2A6,FP (137) [lab],FP (137) [lab],BREAK,DAA (25) [lecture],P&S (113) [lecture],DW (27) [lecture],BREAK,COA (123) [lecture],OS (45) [lecture]
+Friday,2A6,COA (123) [lecture],P&S (113) [lecture],BREAK,DW (27) [lab],DW (27) [lab],OS (45) [lecture],BREAK,DAA (25) [lab],DAA (25) [lab]
+Saturday,2A6,OS (45) [lab],OS (45) [lab],BREAK,COA (123) [lab],COA (123) [lab],DAA (25) [lecture],BREAK,DW (27) [tutorial],DW (27) [tutorial]
+SUMMARY,2A6,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A7,OS (54) [lab],OS (54) [lab],BREAK,COA (124) [lecture],FSD (100) [tutorial],FSD (100) [tutorial],BREAK,P&S (114) [lecture],DAA (40) [lecture]
+Tuesday,2A7,,,BREAK,,,,BREAK,,
+Wednesday,2A7,DAA (40) [lab],DAA (40) [lab],BREAK,COA (124) [lab],COA (124) [lab],OS (54) [lecture],BREAK,DW (31) [lab],DW (31) [lab]
+Thursday,2A7,DW (31) [tutorial],DW (31) [tutorial],BREAK,DAA (40) [lecture],FSD (100) [lab],FSD (100) [lab],BREAK,P&S (114) [lab],P&S (114) [lab]
+Friday,2A7,COA (124) [lecture],DAA (40) [lecture],BREAK,P&S (114) [lecture],OS (54) [lecture],DW (31) [lecture],BREAK,FP (138) [lab],FP (138) [lab]
+Saturday,2A7,P&S (114) [lecture],DAA (40) [lecture],BREAK,UHV (145) [lab],UHV (145) [lab],DW (31) [lecture],BREAK,COA (124) [lecture],OS (54) [lecture]
+SUMMARY,2A7,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A8,DAA (47) [lab],DAA (47) [lab],BREAK,OS (58) [lecture],COA (125) [lab],COA (125) [lab],BREAK,FP (132) [lab],FP (132) [lab]
+Tuesday,2A8,DW (82) [lecture],DAA (47) [lecture],BREAK,P&S (115) [lab],P&S (115) [lab],OS (58) [lecture],BREAK,FSD (102) [lab],FSD (102) [lab]
+Wednesday,2A8,,,BREAK,,,,BREAK,,
+Thursday,2A8,P&S (115) [lecture],DAA (47) [lecture],BREAK,COA (125) [lecture],FSD (102) [tutorial],FSD (102) [tutorial],BREAK,DW (82) [tutorial],DW (82) [tutorial]
+Friday,2A8,OS (58) [lab],OS (58) [lab],BREAK,DW (82) [lab],DW (82) [lab],COA (125) [lecture],BREAK,DAA (47) [lecture],P&S (115) [lecture]
+Saturday,2A8,COA (125) [lecture],P&S (115) [lecture],BREAK,UHV (146) [lab],UHV (146) [lab],OS (58) [lecture],BREAK,DAA (47) [lecture],DW (82) [lecture]
+SUMMARY,2A8,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A9,P&S (116) [lab],P&S (116) [lab],BREAK,DW (154) [lab],DW (154) [lab],DAA (50) [lecture],BREAK,FSD (104) [tutorial],FSD (104) [tutorial]
+Tuesday,2A9,DW (154) [tutorial],DW (154) [tutorial],BREAK,COA (126) [lecture],OS (65) [lab],OS (65) [lab],BREAK,DAA (50) [lab],DAA (50) [lab]
+Wednesday,2A9,COA (126) [lab],COA (126) [lab],BREAK,UHV (147) [lab],UHV (147) [lab],DAA (50) [lecture],BREAK,P&S (116) [lecture],OS (65) [lecture]
+Thursday,2A9,,,BREAK,,,,BREAK,,
+Friday,2A9,DAA (50) [lecture],COA (126) [lecture],BREAK,FSD (104) [lab],FSD (104) [lab],OS (65) [lecture],BREAK,DW (154) [lecture],P&S (116) [lecture]
+Saturday,2A9,OS (65) [lecture],DW (154) [lecture],BREAK,COA (126) [lecture],FP (133) [lab],FP (133) [lab],BREAK,P&S (116) [lecture],DAA (50) [lecture]
+SUMMARY,2A9,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A10,,,BREAK,,,,BREAK,,
+Tuesday,2A10,COA (127) [lecture],OS (84) [lecture],BREAK,DW (32) [lab],DW (32) [lab],DAA (51) [lecture],BREAK,P&S (117) [lab],P&S (117) [lab]
+Wednesday,2A10,DAA (51) [lecture],P&S (117) [lecture],BREAK,UHV (148) [lab],UHV (148) [lab],DW (32) [lecture],BREAK,OS (84) [lecture],COA (127) [lecture]
+Thursday,2A10,DW (32) [tutorial],DW (32) [tutorial],BREAK,OS (84) [lab],OS (84) [lab],DAA (51) [lecture],BREAK,FSD (105) [lab],FSD (105) [lab]
+Friday,2A10,OS (84) [lecture],DAA (51) [lecture],BREAK,P&S (117) [lecture],COA (127) [lab],COA (127) [lab],BREAK,FP (134) [lab],FP (134) [lab]
+Saturday,2A10,P&S (117) [lecture],COA (127) [lecture],BREAK,DW (32) [lecture],FSD (105) [tutorial],FSD (105) [tutorial],BREAK,DAA (51) [lab],DAA (51) [lab]
+SUMMARY,2A10,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A11,DAA (80) [lab],DAA (80) [lab],BREAK,P&S (108) [lecture],DW (82) [tutorial],DW (82) [tutorial],BREAK,FP (135) [lab],FP (135) [lab]
+Tuesday,2A11,,,BREAK,,,,BREAK,,
+Wednesday,2A11,P&S (108) [lecture],OS (84) [lecture],BREAK,DAA (80) [lecture],DW (82) [lecture],COA (128) [lecture],BREAK,FSD (107) [lab],FSD (107) [lab]
+Thursday,2A11,OS (84) [lecture],COA (128) [lecture],BREAK,DAA (80) [lecture],UHV (149) [lab],UHV (149) [lab],BREAK,P&S (108) [lab],P&S (108) [lab]
+Friday,2A11,COA (128) [lab],COA (128) [lab],BREAK,DAA (80) [lecture],OS (84) [lab],OS (84) [lab],BREAK,DW (82) [lecture],P&S (108) [lecture]
+Saturday,2A11,DW (82) [lab],DW (82) [lab],BREAK,FSD (107) [tutorial],FSD (107) [tutorial],OS (84) [lecture],BREAK,DAA (80) [lecture],COA (128) [lecture]
+SUMMARY,2A11,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A12,DAA (3) [lab],DAA (3) [lab],BREAK,UI/UX (87) [lab],UI/UX (87) [lab],COA (129) [lecture],BREAK,P&S (109) [lab],P&S (109) [lab]
+Tuesday,2A12,COA (129) [lab],COA (129) [lab],BREAK,UI/UX (87) [tutorial],UI/UX (87) [tutorial],P&S (109) [lecture],BREAK,OS (11) [lecture],DAA (3) [lecture]
+Wednesday,2A12,FP (136) [lab],FP (136) [lab],BREAK,P&S (109) [lecture],FSD (60) [lab],FSD (60) [lab],BREAK,OS (11) [lecture],DAA (3) [lecture]
+Thursday,2A12,,,BREAK,,,,BREAK,,
+Friday,2A12,OS (11) [lab],OS (11) [lab],BREAK,COA (129) [lecture],FSD (60) [tutorial],FSD (60) [tutorial],BREAK,UI/UX (87) [lecture],DAA (3) [lecture]
+Saturday,2A12,P&S (109) [lecture],UI/UX (87) [lecture],BREAK,COA (129) [lecture],UHV (139) [lab],UHV (139) [lab],BREAK,OS (11) [lecture],DAA (3) [lecture]
+SUMMARY,2A12,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A13,,,BREAK,,,,BREAK,,
+Tuesday,2A13,UI/UX (91) [tutorial],UI/UX (91) [tutorial],BREAK,UHV (140) [lab],UHV (140) [lab],COA (130) [lecture],BREAK,OS (16) [lecture],DAA (6) [lecture]
+Wednesday,2A13,P&S (110) [lecture],UI/UX (91) [lecture],BREAK,COA (130) [lab],COA (130) [lab],OS (16) [lecture],BREAK,DAA (6) [lab],DAA (6) [lab]
+Thursday,2A13,DAA (6) [lecture],P&S (110) [lecture],BREAK,OS (16) [lecture],FP (137) [lab],FP (137) [lab],BREAK,FSD (71) [tutorial],FSD (71) [tutorial]
+Friday,2A13,OS (16) [lab],OS (16) [lab],BREAK,UI/UX (91) [lecture],P&S (110) [lab],P&S (110) [lab],BREAK,COA (130) [lecture],DAA (6) [lecture]
+Saturday,2A13,COA (130) [lecture],P&S (110) [lecture],BREAK,FSD (71) [lab],FSD (71) [lab],DAA (6) [lecture],BREAK,UI/UX (91) [lab],UI/UX (91) [lab]
+SUMMARY,2A13,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A14,DAA (10) [lab],DAA (10) [lab],BREAK,OS (22) [lecture],UI/UX (93) [lab],UI/UX (93) [lab],BREAK,FSD (60) [tutorial],FSD (60) [tutorial]
+Tuesday,2A14,,,BREAK,,,,BREAK,,
+Wednesday,2A14,OS (22) [lab],OS (22) [lab],BREAK,P&S (111) [lecture],COA (118) [lab],COA (118) [lab],BREAK,UI/UX (93) [lecture],DAA (10) [lecture]
+Thursday,2A14,COA (118) [lecture],OS (22) [lecture],BREAK,P&S (111) [lab],P&S (111) [lab],DAA (10) [lecture],BREAK,FP (138) [lab],FP (138) [lab]
+Friday,2A14,UI/UX (93) [lecture],P&S (111) [lecture],BREAK,COA (118) [lecture],UHV (141) [lab],UHV (141) [lab],BREAK,DAA (10) [lecture],OS (22) [lecture]
+Saturday,2A14,P&S (111) [lecture],DAA (10) [lecture],BREAK,FSD (60) [lab],FSD (60) [lab],COA (118) [lecture],BREAK,UI/UX (93) [tutorial],UI/UX (93) [tutorial]
+SUMMARY,2A14,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A15,FP (132) [lab],FP (132) [lab],BREAK,COA (119) [lab],COA (119) [lab],DAA (14) [lecture],BREAK,UI/UX (94) [lecture],P&S (112) [lecture]
+Tuesday,2A15,OS (24) [lecture],COA (119) [lecture],BREAK,DAA (14) [lecture],FSD (86) [tutorial],FSD (86) [tutorial],BREAK,UI/UX (94) [lab],UI/UX (94) [lab]
+Wednesday,2A15,DAA (14) [lecture],OS (24) [lecture],BREAK,UI/UX (94) [lecture],UHV (142) [lab],UHV (142) [lab],BREAK,COA (119) [lecture],P&S (112) [lecture]
+Thursday,2A15,,,BREAK,,,,BREAK,,
+Friday,2A15,P&S (112) [lab],P&S (112) [lab],BREAK,OS (24) [lecture],DAA (14) [lab],DAA (14) [lab],BREAK,FSD (86) [lab],FSD (86) [lab]
+Saturday,2A15,COA (119) [lecture],DAA (14) [lecture],BREAK,P&S (112) [lecture],UI/UX (94) [tutorial],UI/UX (94) [tutorial],BREAK,OS (24) [lab],OS (24) [lab]
+SUMMARY,2A15,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A16,,,BREAK,,,,BREAK,,
+Tuesday,2A16,UI/UX (87) [lab],UI/UX (87) [lab],BREAK,UHV (143) [lab],UHV (143) [lab],DAA (25) [lecture],BREAK,FP (133) [lab],FP (133) [lab]
+Wednesday,2A16,DAA (25) [lecture],COA (120) [lecture],BREAK,P&S (113) [lecture],OS (28) [lab],OS (28) [lab],BREAK,FSD (92) [tutorial],FSD (92) [tutorial]
+Thursday,2A16,COA (120) [lecture],P&S (113) [lecture],BREAK,UI/UX (87) [lecture],OS (28) [lecture],DAA (25) [lecture],BREAK,FSD (92) [lab],FSD (92) [lab]
+Friday,2A16,OS (28) [lecture],UI/UX (87) [lecture],BREAK,COA (120) [lecture],DAA (25) [lab],DAA (25) [lab],BREAK,P&S (113) [lab],P&S (113) [lab]
+Saturday,2A16,P&S (113) [lecture],OS (28) [lecture],BREAK,DAA (25) [lecture],COA (120) [lab],COA (120) [lab],BREAK,UI/UX (87) [tutorial],UI/UX (87) [tutorial]
+SUMMARY,2A16,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A17,P&S (114) [lecture],DAA (40) [lecture],BREAK,FP (134) [lab],FP (134) [lab],UI/UX (91) [lecture],BREAK,COA (121) [lecture],OS (46) [lecture]
+Tuesday,2A17,,,BREAK,,,,BREAK,,
+Wednesday,2A17,OS (46) [lecture],COA (121) [lecture],BREAK,DAA (40) [lecture],P&S (114) [lab],P&S (114) [lab],BREAK,FSD (95) [lab],FSD (95) [lab]
+Thursday,2A17,DAA (40) [lecture],UI/UX (91) [lecture],BREAK,P&S (114) [lecture],OS (46) [lab],OS (46) [lab],BREAK,FSD (95) [tutorial],FSD (95) [tutorial]
+Friday,2A17,COA (121) [lab],COA (121) [lab],BREAK,OS (46) [lecture],DAA (40) [lab],DAA (40) [lab],BREAK,UI/UX (91) [lab],UI/UX (91) [lab]
+Saturday,2A17,UI/UX (91) [tutorial],UI/UX (91) [tutorial],BREAK,P&S (114) [lecture],UHV (144) [lab],UHV (144) [lab],BREAK,COA (121) [lecture],DAA (40) [lecture]
+SUMMARY,2A17,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A18,,,BREAK,,,,BREAK,,
+Tuesday,2A18,COA (122) [lab],COA (122) [lab],BREAK,UHV (145) [lab],UHV (145) [lab],UI/UX (93) [lecture],BREAK,DAA (47) [lecture],P&S (116) [lecture]
+Wednesday,2A18,UI/UX (93) [lab],UI/UX (93) [lab],BREAK,P&S (116) [lecture],DAA (47) [lecture],OS (71) [lecture],BREAK,FSD (100) [lab],FSD (100) [lab]
+Thursday,2A18,OS (71) [lab],OS (71) [lab],BREAK,COA (122) [lecture],DAA (47) [lab],DAA (47) [lab],BREAK,UI/UX (93) [lecture],P&S (116) [lecture]
+Friday,2A18,P&S (116) [lab],P&S (116) [lab],BREAK,COA (122) [lecture],DAA (47) [lecture],OS (71) [lecture],BREAK,FP (135) [lab],FP (135) [lab]
+Saturday,2A18,DAA (47) [lecture],OS (71) [lecture],BREAK,UI/UX (93) [tutorial],UI/UX (93) [tutorial],COA (122) [lecture],BREAK,FSD (100) [tutorial],FSD (100) [tutorial]
+SUMMARY,2A18,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A19,FP (136) [lab],FP (136) [lab],BREAK,COA (123) [lecture],DAA (80) [lecture],P&S (117) [lecture],BREAK,FSD (102) [lab],FSD (102) [lab]
+Tuesday,2A19,OS (65) [lecture],DAA (80) [lecture],BREAK,,,P&S (117) [lecture],BREAK,COA (123) [lecture],
+Wednesday,2A19,COA (123) [lab],COA (123) [lab],BREAK,OS (65) [lecture],UHV (146) [lab],UHV (146) [lab],BREAK,DAA (80) [lab],DAA (80) [lab]
+Thursday,2A19,DAA (80) [lecture],,BREAK,OS (65) [lecture],,,BREAK,P&S (117) [lab],P&S (117) [lab]
+Friday,2A19,P&S (117) [lecture],DAA (80) [lecture],BREAK,FSD (102) [tutorial],FSD (102) [tutorial],COA (123) [lecture],BREAK,OS (65) [lab],OS (65) [lab]
+Saturday,2A19,,,BREAK,,,,BREAK,,
+SUMMARY,2A19,,,,,,,,,Total Hours/Week: 29
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A20,P&S (108) [lecture],DAA (50) [lecture],BREAK,UI/UX (94) [tutorial],UI/UX (94) [tutorial],OS (58) [lecture],BREAK,COA (124) [lab],COA (124) [lab]
+Tuesday,2A20,,,BREAK,,,,BREAK,,
+Wednesday,2A20,COA (124) [lecture],UI/UX (94) [lecture],BREAK,DAA (50) [lecture],OS (58) [lecture],P&S (108) [lecture],BREAK,FSD (104) [lab],FSD (104) [lab]
+Thursday,2A20,DAA (50) [lab],DAA (50) [lab],BREAK,P&S (108) [lecture],OS (58) [lab],OS (58) [lab],BREAK,COA (124) [lecture],UI/UX (94) [lecture]
+Friday,2A20,FP (137) [lab],FP (137) [lab],BREAK,UI/UX (94) [lab],UI/UX (94) [lab],DAA (50) [lecture],BREAK,FSD (104) [tutorial],FSD (104) [tutorial]
+Saturday,2A20,OS (58) [lecture],COA (124) [lecture],BREAK,UHV (147) [lab],UHV (147) [lab],DAA (50) [lecture],BREAK,P&S (108) [lab],P&S (108) [lab]
+SUMMARY,2A20,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A21,,,BREAK,,,,BREAK,,
+Tuesday,2A21,DAA (155) [lecture],COA (125) [lecture],BREAK,OS (54) [lecture],FSD (105) [lab],FSD (105) [lab],BREAK,P&S (109) [lab],P&S (109) [lab]
+Wednesday,2A21,P&S (109) [lecture],UI/UX (151) [lecture],BREAK,FSD (105) [tutorial],FSD (105) [tutorial],DAA (155) [lecture],BREAK,OS (54) [lecture],COA (125) [lecture]
+Thursday,2A21,OS (54) [lab],OS (54) [lab],BREAK,UI/UX (151) [lab],UI/UX (151) [lab],COA (125) [lecture],BREAK,DAA (155) [lab],DAA (155) [lab]
+Friday,2A21,COA (125) [lab],COA (125) [lab],BREAK,UI/UX (151) [tutorial],UI/UX (151) [tutorial],DAA (155) [lecture],BREAK,P&S (109) [lecture],OS (54) [lecture]
+Saturday,2A21,FP (138) [lab],FP (138) [lab],BREAK,UHV (148) [lab],UHV (148) [lab],UI/UX (151) [lecture],BREAK,P&S (109) [lecture],DAA (155) [lecture]
+SUMMARY,2A21,,,,,,,,,Total Hours/Week: 35
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,2A22,P&S (117) [lab],P&S (117) [lab],BREAK,COA (126) [lecture],UI/UX (151) [lab],UI/UX (151) [lab],BREAK,OS (45) [lecture],DAA (51) [lecture]
+Tuesday,2A22,,,BREAK,,,,BREAK,,
+Wednesday,2A22,OS (45) [lab],OS (45) [lab],BREAK,P&S (117) [lecture],FSD (107) [tutorial],FSD (107) [tutorial],BREAK,DAA (51) [lecture],UI/UX (151) [lecture]
+Thursday,2A22,COA (126) [lab],COA (126) [lab],BREAK,DAA (51) [lecture],P&S (117) [lecture],OS (45) [lecture],BREAK,FSD (107) [lab],FSD (107) [lab]
+Friday,2A22,FP (132) [lab],FP (132) [lab],BREAK,UHV (149) [lab],UHV (149) [lab],COA (126) [lecture],BREAK,DAA (51) [lecture],UI/UX (151) [lecture]
+Saturday,2A22,DAA (51) [lab],DAA (51) [lab],BREAK,OS (45) [lecture],P&S (117) [lecture],COA (126) [lecture],BREAK,UI/UX (151) [tutorial],UI/UX (151) [tutorial]
+SUMMARY,2A22,,,,,,,,,Total Hours/Week: 35

@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,COA (123) [lecture] @N406,P&S (117) [lecture] @N406,BREAK,,DAA (80) [lecture] @N406,OS (65) [lecture] @N406,BREAK,FSD (102) [lab] @N406,FSD (102) [lab] @N406
+Tuesday,DAA (80) [lab] @N406,DAA (80) [lab] @N406,BREAK,OS (65) [lab] @N406,OS (65) [lab] @N406,,BREAK,COA (123) [lecture] @N406,P&S (117) [lecture] @N406
+Wednesday,P&S (117) [lecture] @N406,,BREAK,DAA (80) [lecture] @N406,FSD (102) [tutorial] @N406,FSD (102) [tutorial] @N406,BREAK,COA (123) [lab] @N406,COA (123) [lab] @N406
+Thursday,OS (65) [lecture] @N406,DAA (80) [lecture] @N406,BREAK,,UHV (146) [lab] @N406,UHV (146) [lab] @N406,BREAK,,
+Friday,FP (136) [lab] @N406,FP (136) [lab] @N406,BREAK,COA (123) [lecture] @N406,P&S (117) [lab] @N406,P&S (117) [lab] @N406,BREAK,DAA (80) [lecture] @N406,OS (65) [lecture] @N406
+Saturday,,,BREAK,,,,BREAK,,
+SUMMARY,,,,,,,,,Total Hours/Week: 29
