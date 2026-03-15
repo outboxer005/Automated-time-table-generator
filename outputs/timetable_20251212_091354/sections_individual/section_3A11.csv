@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,CN (VU021) [lecture],DE (VU024) [lecture],BREAK,DMT (VU033) [lab],DMT (VU033) [lab],IAI (VU022) [lecture],BREAK,WT (VU048) [lab],WT (VU048) [lab]
+Tuesday,DE (VU024) [lecture],IAI (VU022) [lecture],BREAK,MSD (VU053) [lab],MSD (VU053) [lab],CN (VU021) [lecture],BREAK,MSD (VU053) [lab],MSD (VU053) [lab]
+Wednesday,CD (VU015) [lecture],CN (VU021) [lecture],BREAK,IAI (VU022) [tutorial],MSD (VU053) [lab],MSD (VU053) [lab],BREAK,DMT (VU033) [lecture],CN (VU021) [lecture]
+Thursday,DE (VU024) [tutorial],CD (VU015) [lecture],BREAK,DMT (VU033) [lecture],CD (VU015) [lecture],CD (VU015) [tutorial],BREAK,SS-LAB (VU060) [lab],SS-LAB (VU060) [lab]
+Friday,CD (VU015) [tutorial],DE (VU024) [tutorial],BREAK,CD (VU015) [lecture],IDP (VU066) [lab],IDP (VU066) [lab],BREAK,MSD (VU053) [lab],MSD (VU053) [lab]
+Saturday,IAI (VU022) [tutorial],DMT (VU033) [lecture],BREAK,IAI (VU022) [lecture],DE (VU024) [lab],DE (VU024) [lab],BREAK,CN (VU021) [lab],CN (VU021) [lab]
+SUMMARY,,,,,,,,,Total Hours/Week: 42

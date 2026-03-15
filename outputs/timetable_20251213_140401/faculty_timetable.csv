@@ -1,0 +1,377 @@
+Day,Faculty_ID,Faculty_Name,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,13,Dr.M. Sunil Babu,PDC (Sec 3A11) [tutorial],,BREAK,,PDC (Sec 3A1) [lecture],,BREAK,,
+Tuesday,13,Dr.M. Sunil Babu,PDC (Sec 3A1) [lecture],,BREAK,,,PDC (Sec 3A11) [tutorial],BREAK,,
+Wednesday,13,Dr.M. Sunil Babu,PDC (Sec 3A11) [lecture],,BREAK,PDC (Sec 3A1) [tutorial],,,BREAK,IDP (Sec 3A4) [lab],IDP (Sec 3A4) [lab]
+Thursday,13,Dr.M. Sunil Babu,,,BREAK,,,PDC (Sec 3A11) [lecture],BREAK,,PDC (Sec 3A1) [lecture]
+Friday,13,Dr.M. Sunil Babu,IDP (Sec 3A5) [lab],IDP (Sec 3A5) [lab],BREAK,,,PDC (Sec 3A1) [tutorial],BREAK,,
+Saturday,13,Dr.M. Sunil Babu,,,BREAK,,,,BREAK,,PDC (Sec 3A11) [lecture]
+SUMMARY,13,Dr.M. Sunil Babu,,,,,,,,,Total Hours/Week: 14
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,15,Dr. Vinoj J,SE (Sec 3A1) [lecture],,BREAK,,,,BREAK,,
+Tuesday,15,Dr. Vinoj J,,SE (Sec 3A11) [lecture],BREAK,SE (Sec 3A1) [lecture],,,BREAK,,
+Wednesday,15,Dr. Vinoj J,,SE (Sec 3A11) [lecture],BREAK,,SE (Sec 3A1) [lecture],,BREAK,,
+Thursday,15,Dr. Vinoj J,SE (Sec 3A11) [lab],SE (Sec 3A11) [lab],BREAK,,,,BREAK,,
+Friday,15,Dr. Vinoj J,,,BREAK,,,,BREAK,SE (Sec 3A1) [lab],SE (Sec 3A1) [lab]
+Saturday,15,Dr. Vinoj J,,,BREAK,,,,BREAK,SE (Sec 3A11) [lecture],
+SUMMARY,15,Dr. Vinoj J,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,18,Dr. K. Ram Babu,DIP (Sec 3A9) [lecture],,BREAK,,,,BREAK,,
+Tuesday,18,Dr. K. Ram Babu,,,BREAK,,DIP (Sec 3A9) [tutorial],,BREAK,,
+Wednesday,18,Dr. K. Ram Babu,,,BREAK,DIP (Sec 3A9) [lab],DIP (Sec 3A9) [lab],,BREAK,,
+Thursday,18,Dr. K. Ram Babu,,DIP (Sec 3A9) [lecture],BREAK,,,,BREAK,,
+Friday,18,Dr. K. Ram Babu,,,BREAK,,,,BREAK,,
+Saturday,18,Dr. K. Ram Babu,,DIP (Sec 3A9) [tutorial],BREAK,,,,BREAK,,
+SUMMARY,18,Dr. K. Ram Babu,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,19,Dr. T.R. Rajesh,,SE (Sec 3A2) [lecture],BREAK,,SE (Sec 3A12) [lab],SE (Sec 3A12) [lab],BREAK,,
+Tuesday,19,Dr. T.R. Rajesh,SE (Sec 3A12) [lecture],,BREAK,,,,BREAK,,
+Wednesday,19,Dr. T.R. Rajesh,,,BREAK,,SE (Sec 3A2) [lab],SE (Sec 3A2) [lab],BREAK,,
+Thursday,19,Dr. T.R. Rajesh,,,BREAK,,,,BREAK,,
+Friday,19,Dr. T.R. Rajesh,SE (Sec 3A12) [lecture],,BREAK,,,SE (Sec 3A2) [lecture],BREAK,,
+Saturday,19,Dr. T.R. Rajesh,,,BREAK,,SE (Sec 3A2) [lecture],,BREAK,,SE (Sec 3A12) [lecture]
+SUMMARY,19,Dr. T.R. Rajesh,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,2,Dr. S V Phani Kumar,,,BREAK,,,DL (Sec 3A1) [lecture],BREAK,,
+Tuesday,2,Dr. S V Phani Kumar,,,BREAK,,DL (Sec 3A1) [tutorial],,BREAK,,
+Wednesday,2,Dr. S V Phani Kumar,,,BREAK,,,DL (Sec 3A1) [tutorial],BREAK,,
+Thursday,2,Dr. S V Phani Kumar,,,BREAK,,DL (Sec 3A1) [lab],DL (Sec 3A1) [lab],BREAK,,
+Friday,2,Dr. S V Phani Kumar,DL (Sec 3A1) [lecture],,BREAK,,,,BREAK,,
+Saturday,2,Dr. S V Phani Kumar,,,BREAK,,,,BREAK,,
+SUMMARY,2,Dr. S V Phani Kumar,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,20,Dr.E. Deepak Chowdary,,,BREAK,MAD (Sec 3A15) [tutorial],,MAD (Sec 3A18) [lecture],BREAK,,
+Tuesday,20,Dr.E. Deepak Chowdary,,MAD (Sec 3A15) [lecture],BREAK,,,,BREAK,MAD (Sec 3A18) [tutorial],
+Wednesday,20,Dr.E. Deepak Chowdary,MAD (Sec 3A18) [tutorial],,BREAK,,MAD (Sec 3A15) [tutorial],,BREAK,,
+Thursday,20,Dr.E. Deepak Chowdary,,,BREAK,,MAD (Sec 3A18) [lab],MAD (Sec 3A18) [lab],BREAK,,
+Friday,20,Dr.E. Deepak Chowdary,MAD (Sec 3A15) [lab],MAD (Sec 3A15) [lab],BREAK,MAD (Sec 3A18) [lecture],,,BREAK,,
+Saturday,20,Dr.E. Deepak Chowdary,,,BREAK,,,MAD (Sec 3A15) [lecture],BREAK,,
+SUMMARY,20,Dr.E. Deepak Chowdary,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,29,Dr.Bh. Krishna Reddy,,,BREAK,CNS (Sec 3A19) [lecture],,CNS (Sec 3A3) [lecture],BREAK,,
+Tuesday,29,Dr.Bh. Krishna Reddy,CNS (Sec 3A3) [lab],CNS (Sec 3A3) [lab],BREAK,CNS (Sec 3A19) [lecture],,,BREAK,,
+Wednesday,29,Dr.Bh. Krishna Reddy,CNS (Sec 3A3) [lecture],,BREAK,,,,BREAK,,
+Thursday,29,Dr.Bh. Krishna Reddy,,,BREAK,,,CNS (Sec 3A19) [lecture],BREAK,,
+Friday,29,Dr.Bh. Krishna Reddy,,,BREAK,,CNS (Sec 3A19) [lab],CNS (Sec 3A19) [lab],BREAK,,
+Saturday,29,Dr.Bh. Krishna Reddy,,,BREAK,,,CNS (Sec 3A3) [lecture],BREAK,,
+SUMMARY,29,Dr.Bh. Krishna Reddy,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,30,Dr. J. Vijitha Ananthi,,CNS (Sec 3A17) [lecture],BREAK,,,,BREAK,,
+Tuesday,30,Dr. J. Vijitha Ananthi,CNS (Sec 3A17) [lab],CNS (Sec 3A17) [lab],BREAK,,CNS (Sec 3A4) [lab],CNS (Sec 3A4) [lab],BREAK,,
+Wednesday,30,Dr. J. Vijitha Ananthi,,,BREAK,,CNS (Sec 3A4) [lecture],,BREAK,CNS (Sec 3A17) [lecture],
+Thursday,30,Dr. J. Vijitha Ananthi,CNS (Sec 3A17) [lecture],,BREAK,,,,BREAK,,
+Friday,30,Dr. J. Vijitha Ananthi,,,BREAK,,CNS (Sec 3A4) [lecture],,BREAK,,
+Saturday,30,Dr. J. Vijitha Ananthi,,,BREAK,,,,BREAK,,CNS (Sec 3A4) [lecture]
+SUMMARY,30,Dr. J. Vijitha Ananthi,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,33,Dr.James Deva Koresh H,,CNS (Sec 3A16) [lecture],BREAK,,,CNS (Sec 3A5) [lecture],BREAK,,
+Tuesday,33,Dr.James Deva Koresh H,CNS (Sec 3A16) [lab],CNS (Sec 3A16) [lab],BREAK,,,,BREAK,,
+Wednesday,33,Dr.James Deva Koresh H,,CNS (Sec 3A16) [lecture],BREAK,,CNS (Sec 3A5) [lecture],,BREAK,,
+Thursday,33,Dr.James Deva Koresh H,,,BREAK,,,,BREAK,,
+Friday,33,Dr.James Deva Koresh H,CNS (Sec 3A16) [lecture],,BREAK,CNS (Sec 3A5) [lab],CNS (Sec 3A5) [lab],,BREAK,,
+Saturday,33,Dr.James Deva Koresh H,,,BREAK,CNS (Sec 3A5) [lecture],,,BREAK,,
+SUMMARY,33,Dr.James Deva Koresh H,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,34,Ms. G. Parimala,,,BREAK,,CNS (Sec 3A6) [lab],CNS (Sec 3A6) [lab],BREAK,,
+Tuesday,34,Ms. G. Parimala,,,BREAK,CNS (Sec 3A14) [lecture],,CNS (Sec 3A6) [lecture],BREAK,,
+Wednesday,34,Ms. G. Parimala,,,BREAK,,,CNS (Sec 3A6) [lecture],BREAK,,CNS (Sec 3A14) [lecture]
+Thursday,34,Ms. G. Parimala,CNS (Sec 3A14) [lab],CNS (Sec 3A14) [lab],BREAK,,,,BREAK,,
+Friday,34,Ms. G. Parimala,,,BREAK,,,CNS (Sec 3A6) [lecture],BREAK,,
+Saturday,34,Ms. G. Parimala,CNS (Sec 3A14) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,34,Ms. G. Parimala,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,35,Ms. M. Bhargavi,,,BREAK,,CNS (Sec 3A15) [lecture],,BREAK,,
+Tuesday,35,Ms. M. Bhargavi,,CNS (Sec 3A7) [lecture],BREAK,,,CNS (Sec 3A15) [lecture],BREAK,,
+Wednesday,35,Ms. M. Bhargavi,,,BREAK,CNS (Sec 3A7) [lab],CNS (Sec 3A7) [lab],,BREAK,CNS (Sec 3A15) [lab],CNS (Sec 3A15) [lab]
+Thursday,35,Ms. M. Bhargavi,,,BREAK,,,,BREAK,,
+Friday,35,Ms. M. Bhargavi,CNS (Sec 3A7) [lecture],,BREAK,CNS (Sec 3A15) [lecture],,,BREAK,,
+Saturday,35,Ms. M. Bhargavi,CNS (Sec 3A7) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,35,Ms. M. Bhargavi,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,36,Ms. Sd. Shareefunnisa,,,BREAK,PDC (Sec 3A16) [lecture],,PDC (Sec 3A2) [lecture],BREAK,,
+Tuesday,36,Ms. Sd. Shareefunnisa,,,BREAK,PDC (Sec 3A16) [tutorial],,PDC (Sec 3A2) [tutorial],BREAK,,
+Wednesday,36,Ms. Sd. Shareefunnisa,PDC (Sec 3A2) [lecture],,BREAK,PDC (Sec 3A16) [tutorial],,,BREAK,,
+Thursday,36,Ms. Sd. Shareefunnisa,,,BREAK,,,,BREAK,,
+Friday,36,Ms. Sd. Shareefunnisa,,PDC (Sec 3A16) [lecture],BREAK,PDC (Sec 3A2) [lecture],,,BREAK,,
+Saturday,36,Ms. Sd. Shareefunnisa,PDC (Sec 3A2) [tutorial],,BREAK,,IDP (Sec 3A16) [lab],IDP (Sec 3A16) [lab],BREAK,,PDC (Sec 3A16) [lecture]
+SUMMARY,36,Ms. Sd. Shareefunnisa,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,37,Mr. K. Pavan Kumar,PDC (Sec 3A3) [lecture],,BREAK,,,PDC (Sec 3A15) [tutorial],BREAK,IDP (Sec 3A18) [lab],IDP (Sec 3A18) [lab]
+Tuesday,37,Mr. K. Pavan Kumar,PDC (Sec 3A15) [lecture],,BREAK,,PDC (Sec 3A3) [lecture],,BREAK,,
+Wednesday,37,Mr. K. Pavan Kumar,PDC (Sec 3A15) [lecture],,BREAK,,IDP (Sec 3A11) [lab],IDP (Sec 3A11) [lab],BREAK,PDC (Sec 3A3) [lecture],
+Thursday,37,Mr. K. Pavan Kumar,PDC (Sec 3A3) [tutorial],,BREAK,,,,BREAK,,
+Friday,37,Mr. K. Pavan Kumar,,,BREAK,,,,BREAK,PDC (Sec 3A15) [tutorial],
+Saturday,37,Mr. K. Pavan Kumar,,PDC (Sec 3A3) [tutorial],BREAK,IDP (Sec 3A15) [lab],IDP (Sec 3A15) [lab],,BREAK,PDC (Sec 3A15) [lecture],
+SUMMARY,37,Mr. K. Pavan Kumar,,,,,,,,,Total Hours/Week: 16
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,38,Mr. Kiran Kumar Kaveti,,,BREAK,CNS (Sec 3A9) [lab],CNS (Sec 3A9) [lab],,BREAK,,
+Tuesday,38,Mr. Kiran Kumar Kaveti,,,BREAK,CNS (Sec 3A9) [lecture],,CNS (Sec 3A12) [lecture],BREAK,,
+Wednesday,38,Mr. Kiran Kumar Kaveti,CNS (Sec 3A12) [lecture],,BREAK,,,,BREAK,,
+Thursday,38,Mr. Kiran Kumar Kaveti,,,BREAK,,,CNS (Sec 3A9) [lecture],BREAK,,
+Friday,38,Mr. Kiran Kumar Kaveti,,,BREAK,CNS (Sec 3A12) [lab],CNS (Sec 3A12) [lab],,BREAK,,
+Saturday,38,Mr. Kiran Kumar Kaveti,CNS (Sec 3A9) [lecture],,BREAK,,,CNS (Sec 3A12) [lecture],BREAK,,
+SUMMARY,38,Mr. Kiran Kumar Kaveti,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,39,Ms. V.Anusha,,,BREAK,,,,BREAK,,
+Tuesday,39,Ms. V.Anusha,,CNS (Sec 3A13) [lecture],BREAK,CNS (Sec 3A10) [lecture],,,BREAK,,
+Wednesday,39,Ms. V.Anusha,,,BREAK,,CNS (Sec 3A10) [lecture],,BREAK,CNS (Sec 3A13) [lecture],
+Thursday,39,Ms. V.Anusha,CNS (Sec 3A13) [lecture],,BREAK,,CNS (Sec 3A10) [lecture],,BREAK,,
+Friday,39,Ms. V.Anusha,,,BREAK,,,,BREAK,,
+Saturday,39,Ms. V.Anusha,CNS (Sec 3A13) [lab],CNS (Sec 3A13) [lab],BREAK,,CNS (Sec 3A10) [lab],CNS (Sec 3A10) [lab],BREAK,,
+SUMMARY,39,Ms. V.Anusha,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,4,Dr.P. Siva Prasad,,,BREAK,CNS (Sec 3A1) [lecture],,CNS (Sec 3A11) [lecture],BREAK,,
+Tuesday,4,Dr.P. Siva Prasad,,,BREAK,CNS (Sec 3A11) [lecture],,CNS (Sec 3A1) [lecture],BREAK,,
+Wednesday,4,Dr.P. Siva Prasad,,,BREAK,,,,BREAK,CNS (Sec 3A11) [lecture],
+Thursday,4,Dr.P. Siva Prasad,IDP (Sec 3A1) [lab],IDP (Sec 3A1) [lab],BREAK,CNS (Sec 3A1) [lecture],,,BREAK,,
+Friday,4,Dr.P. Siva Prasad,,,BREAK,CNS (Sec 3A1) [lab],CNS (Sec 3A1) [lab],,BREAK,,
+Saturday,4,Dr.P. Siva Prasad,CNS (Sec 3A11) [lab],CNS (Sec 3A11) [lab],BREAK,,,,BREAK,,
+SUMMARY,4,Dr.P. Siva Prasad,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,41,Mr. P. Vijaya Babu,PDC (Sec 3A14) [lecture],,BREAK,,PDC (Sec 3A4) [lecture],,BREAK,,
+Tuesday,41,Mr. P. Vijaya Babu,PDC (Sec 3A4) [tutorial],,BREAK,,PDC (Sec 3A14) [tutorial],,BREAK,,
+Wednesday,41,Mr. P. Vijaya Babu,PDC (Sec 3A4) [lecture],,BREAK,,,PDC (Sec 3A14) [lecture],BREAK,IDP (Sec 3A9) [lab],IDP (Sec 3A9) [lab]
+Thursday,41,Mr. P. Vijaya Babu,,,BREAK,,,,BREAK,,PDC (Sec 3A14) [lecture]
+Friday,41,Mr. P. Vijaya Babu,PDC (Sec 3A4) [lecture],,BREAK,,,,BREAK,,
+Saturday,41,Mr. P. Vijaya Babu,,PDC (Sec 3A14) [tutorial],BREAK,IDP (Sec 3A13) [lab],IDP (Sec 3A13) [lab],,BREAK,PDC (Sec 3A4) [tutorial],
+SUMMARY,41,Mr. P. Vijaya Babu,,,,,,,,,Total Hours/Week: 14
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,43,Mr. N. Uttej Kumar,,SE (Sec 3A3) [lecture],BREAK,,SE (Sec 3A13) [lab],SE (Sec 3A13) [lab],BREAK,,
+Tuesday,43,Mr. N. Uttej Kumar,,,BREAK,,SE (Sec 3A13) [lecture],,BREAK,,
+Wednesday,43,Mr. N. Uttej Kumar,SE (Sec 3A13) [lecture],,BREAK,SE (Sec 3A3) [lecture],,,BREAK,,
+Thursday,43,Mr. N. Uttej Kumar,,,BREAK,SE (Sec 3A13) [lecture],,,BREAK,SE (Sec 3A3) [lab],SE (Sec 3A3) [lab]
+Friday,43,Mr. N. Uttej Kumar,,,BREAK,,,,BREAK,,
+Saturday,43,Mr. N. Uttej Kumar,SE (Sec 3A3) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,43,Mr. N. Uttej Kumar,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,44,Ms. Sk.Sajida Sultana,,,BREAK,SE (Sec 3A18) [lecture],,SE (Sec 3A4) [lecture],BREAK,,
+Tuesday,44,Ms. Sk.Sajida Sultana,SE (Sec 3A18) [lecture],,BREAK,SE (Sec 3A4) [lecture],,,BREAK,,
+Wednesday,44,Ms. Sk.Sajida Sultana,,,BREAK,SE (Sec 3A18) [lab],SE (Sec 3A18) [lab],,BREAK,,
+Thursday,44,Ms. Sk.Sajida Sultana,SE (Sec 3A18) [lecture],,BREAK,,,,BREAK,,
+Friday,44,Ms. Sk.Sajida Sultana,,SE (Sec 3A4) [lecture],BREAK,,,,BREAK,,
+Saturday,44,Ms. Sk.Sajida Sultana,,,BREAK,,SE (Sec 3A4) [lab],SE (Sec 3A4) [lab],BREAK,,
+SUMMARY,44,Ms. Sk.Sajida Sultana,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,46,Mr. Chavva Ravi Kishore Reddy,,AJP (Sec 3A7) [lecture],BREAK,,,,BREAK,,
+Tuesday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,AJP (Sec 3A7) [lecture],,,BREAK,,
+Wednesday,46,Mr. Chavva Ravi Kishore Reddy,AJP (Sec 3A7) [tutorial],,BREAK,,,,BREAK,,
+Thursday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,,,,BREAK,,
+Friday,46,Mr. Chavva Ravi Kishore Reddy,,AJP (Sec 3A7) [tutorial],BREAK,,,,BREAK,,
+Saturday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,,AJP (Sec 3A7) [lab],AJP (Sec 3A7) [lab],BREAK,,
+SUMMARY,46,Mr. Chavva Ravi Kishore Reddy,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,48,Mr. Sourav Mondal,,ML (Sec 3A14) [lecture],BREAK,ML (Sec 3A11) [tutorial],,,BREAK,,
+Tuesday,48,Mr. Sourav Mondal,ML (Sec 3A11) [tutorial],,BREAK,,,ML (Sec 3A14) [lecture],BREAK,,
+Wednesday,48,Mr. Sourav Mondal,ML (Sec 3A14) [lab],ML (Sec 3A14) [lab],BREAK,,,,BREAK,,ML (Sec 3A11) [lecture]
+Thursday,48,Mr. Sourav Mondal,,,BREAK,ML (Sec 3A11) [lecture],,ML (Sec 3A14) [tutorial],BREAK,,
+Friday,48,Mr. Sourav Mondal,,,BREAK,,,,BREAK,,
+Saturday,48,Mr. Sourav Mondal,,,BREAK,,ML (Sec 3A11) [lab],ML (Sec 3A11) [lab],BREAK,,ML (Sec 3A14) [tutorial]
+SUMMARY,48,Mr. Sourav Mondal,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,5,Dr.S. Deva Kumar,ML (Sec 3A13) [lecture],,BREAK,ML (Sec 3A10) [tutorial],,,BREAK,,
+Tuesday,5,Dr.S. Deva Kumar,,ML (Sec 3A10) [tutorial],BREAK,ML (Sec 3A13) [lecture],,,BREAK,,
+Wednesday,5,Dr.S. Deva Kumar,,,BREAK,,,ML (Sec 3A10) [lecture],BREAK,,ML (Sec 3A13) [tutorial]
+Thursday,5,Dr.S. Deva Kumar,,,BREAK,,,ML (Sec 3A10) [lecture],BREAK,ML (Sec 3A13) [lab],ML (Sec 3A13) [lab]
+Friday,5,Dr.S. Deva Kumar,,,BREAK,,,,BREAK,,
+Saturday,5,Dr.S. Deva Kumar,ML (Sec 3A10) [lab],ML (Sec 3A10) [lab],BREAK,,,ML (Sec 3A13) [tutorial],BREAK,,
+SUMMARY,5,Dr.S. Deva Kumar,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,52,Mr.S.Suresh Babu,,ADS (Sec 3A5) [tutorial],BREAK,,ADS (Sec 3A3) [tutorial],,BREAK,,
+Tuesday,52,Mr.S.Suresh Babu,ADS (Sec 3A5) [tutorial],,BREAK,ADS (Sec 3A3) [tutorial],,,BREAK,,
+Wednesday,52,Mr.S.Suresh Babu,ADS (Sec 3A5) [lecture],,BREAK,,,,BREAK,,ADS (Sec 3A3) [lecture]
+Thursday,52,Mr.S.Suresh Babu,,,BREAK,,ADS (Sec 3A3) [lab],ADS (Sec 3A3) [lab],BREAK,,
+Friday,52,Mr.S.Suresh Babu,,,BREAK,,,ADS (Sec 3A5) [lecture],BREAK,,
+Saturday,52,Mr.S.Suresh Babu,,,BREAK,,ADS (Sec 3A5) [lab],ADS (Sec 3A5) [lab],BREAK,,ADS (Sec 3A3) [lecture]
+SUMMARY,52,Mr.S.Suresh Babu,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,56,Mr. T Narasimha Rao,SE (Sec 3A15) [lab],SE (Sec 3A15) [lab],BREAK,,,SE (Sec 3A7) [lecture],BREAK,,
+Tuesday,56,Mr. T Narasimha Rao,,,BREAK,SE (Sec 3A15) [lecture],,SE (Sec 3A7) [lecture],BREAK,,
+Wednesday,56,Mr. T Narasimha Rao,,SE (Sec 3A15) [lecture],BREAK,,,SE (Sec 3A7) [lecture],BREAK,,
+Thursday,56,Mr. T Narasimha Rao,,,BREAK,,,,BREAK,,
+Friday,56,Mr. T Narasimha Rao,,,BREAK,,,,BREAK,SE (Sec 3A7) [lab],SE (Sec 3A7) [lab]
+Saturday,56,Mr. T Narasimha Rao,SE (Sec 3A15) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,56,Mr. T Narasimha Rao,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,59,Ms. Sai Spandana Verella,PDC (Sec 3A5) [lecture],,BREAK,,PDC (Sec 3A19) [lecture],,BREAK,,
+Tuesday,59,Ms. Sai Spandana Verella,,PDC (Sec 3A19) [lecture],BREAK,,,PDC (Sec 3A5) [tutorial],BREAK,,
+Wednesday,59,Ms. Sai Spandana Verella,PDC (Sec 3A19) [lecture],,BREAK,PDC (Sec 3A5) [tutorial],,,BREAK,,
+Thursday,59,Ms. Sai Spandana Verella,PDC (Sec 3A19) [tutorial],,BREAK,IDP (Sec 3A19) [lab],IDP (Sec 3A19) [lab],,BREAK,,
+Friday,59,Ms. Sai Spandana Verella,,,BREAK,PDC (Sec 3A19) [tutorial],,,BREAK,,PDC (Sec 3A5) [lecture]
+Saturday,59,Ms. Sai Spandana Verella,,PDC (Sec 3A5) [lecture],BREAK,,IDP (Sec 3A17) [lab],IDP (Sec 3A17) [lab],BREAK,,
+SUMMARY,59,Ms. Sai Spandana Verella,,,,,,,,,Total Hours/Week: 14
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,61,Mr.Sk.Jani,,PDC (Sec 3A13) [lecture],BREAK,,PDC (Sec 3A10) [lecture],,BREAK,,
+Tuesday,61,Mr.Sk.Jani,PDC (Sec 3A10) [tutorial],,BREAK,,,PDC (Sec 3A13) [lecture],BREAK,,
+Wednesday,61,Mr.Sk.Jani,IDP (Sec 3A10) [lab],IDP (Sec 3A10) [lab],BREAK,,PDC (Sec 3A13) [lecture],,BREAK,,PDC (Sec 3A10) [lecture]
+Thursday,61,Mr.Sk.Jani,,PDC (Sec 3A10) [tutorial],BREAK,,PDC (Sec 3A13) [tutorial],,BREAK,,
+Friday,61,Mr.Sk.Jani,,,BREAK,,,,BREAK,,
+Saturday,61,Mr.Sk.Jani,,,BREAK,PDC (Sec 3A10) [lecture],,,BREAK,,PDC (Sec 3A13) [tutorial]
+SUMMARY,61,Mr.Sk.Jani,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,62,Mrs.V. Nandini,,,BREAK,SE (Sec 3A5) [lecture],,SE (Sec 3A19) [lecture],BREAK,,
+Tuesday,62,Mrs.V. Nandini,,SE (Sec 3A5) [lecture],BREAK,,SE (Sec 3A19) [lab],SE (Sec 3A19) [lab],BREAK,,
+Wednesday,62,Mrs.V. Nandini,,SE (Sec 3A19) [lecture],BREAK,,,,BREAK,SE (Sec 3A5) [lab],SE (Sec 3A5) [lab]
+Thursday,62,Mrs.V. Nandini,,,BREAK,,,,BREAK,,
+Friday,62,Mrs.V. Nandini,SE (Sec 3A19) [lecture],,BREAK,,,,BREAK,,
+Saturday,62,Mrs.V. Nandini,SE (Sec 3A5) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,62,Mrs.V. Nandini,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,64,Ms.K.Jyostna,,SE (Sec 3A9) [lecture],BREAK,,,SE (Sec 3A17) [lecture],BREAK,,
+Tuesday,64,Ms.K.Jyostna,SE (Sec 3A9) [lecture],,BREAK,,,SE (Sec 3A17) [lecture],BREAK,,
+Wednesday,64,Ms.K.Jyostna,,,BREAK,,,,BREAK,,
+Thursday,64,Ms.K.Jyostna,SE (Sec 3A9) [lecture],,BREAK,,,,BREAK,SE (Sec 3A17) [lab],SE (Sec 3A17) [lab]
+Friday,64,Ms.K.Jyostna,,,BREAK,,,,BREAK,,
+Saturday,64,Ms.K.Jyostna,,SE (Sec 3A17) [lecture],BREAK,,,,BREAK,SE (Sec 3A9) [lab],SE (Sec 3A9) [lab]
+SUMMARY,64,Ms.K.Jyostna,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,66,Ms.Tanigundala Leelavathy,PDC (Sec 3A18) [tutorial],,BREAK,,,PDC (Sec 3A8) [lecture],BREAK,,
+Tuesday,66,Ms.Tanigundala Leelavathy,PDC (Sec 3A8) [tutorial],,BREAK,PDC (Sec 3A18) [tutorial],,,BREAK,,
+Wednesday,66,Ms.Tanigundala Leelavathy,,PDC (Sec 3A8) [lecture],BREAK,,,,BREAK,,PDC (Sec 3A18) [lecture]
+Thursday,66,Ms.Tanigundala Leelavathy,,PDC (Sec 3A8) [lecture],BREAK,IDP (Sec 3A6) [lab],IDP (Sec 3A6) [lab],,BREAK,PDC (Sec 3A18) [lecture],
+Friday,66,Ms.Tanigundala Leelavathy,PDC (Sec 3A8) [tutorial],,BREAK,,,,BREAK,,PDC (Sec 3A18) [lecture]
+Saturday,66,Ms.Tanigundala Leelavathy,,,BREAK,,,,BREAK,,
+SUMMARY,66,Ms.Tanigundala Leelavathy,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,67,Mr. N. Brahma Naidu,,ADS (Sec 3A6) [lecture],BREAK,ADS (Sec 3A4) [tutorial],,,BREAK,,
+Tuesday,67,Mr. N. Brahma Naidu,,ADS (Sec 3A4) [lecture],BREAK,ADS (Sec 3A6) [lab],ADS (Sec 3A6) [lab],,BREAK,,
+Wednesday,67,Mr. N. Brahma Naidu,ADS (Sec 3A6) [tutorial],,BREAK,ADS (Sec 3A4) [lecture],,,BREAK,,
+Thursday,67,Mr. N. Brahma Naidu,,,BREAK,,,ADS (Sec 3A6) [tutorial],BREAK,,
+Friday,67,Mr. N. Brahma Naidu,,ADS (Sec 3A6) [lecture],BREAK,,,,BREAK,ADS (Sec 3A4) [tutorial],
+Saturday,67,Mr. N. Brahma Naidu,ADS (Sec 3A4) [lab],ADS (Sec 3A4) [lab],BREAK,,,,BREAK,,
+SUMMARY,67,Mr. N. Brahma Naidu,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,68,Mr.Kumar Devapogu,,,BREAK,,,,BREAK,,
+Tuesday,68,Mr.Kumar Devapogu,,,BREAK,SE (Sec 3A8) [lecture],,SE (Sec 3A16) [lecture],BREAK,,
+Wednesday,68,Mr.Kumar Devapogu,,,BREAK,SE (Sec 3A8) [lab],SE (Sec 3A8) [lab],,BREAK,SE (Sec 3A16) [lab],SE (Sec 3A16) [lab]
+Thursday,68,Mr.Kumar Devapogu,SE (Sec 3A8) [lecture],,BREAK,,,,BREAK,,
+Friday,68,Mr.Kumar Devapogu,,,BREAK,,SE (Sec 3A8) [lecture],,BREAK,SE (Sec 3A16) [lecture],
+Saturday,68,Mr.Kumar Devapogu,SE (Sec 3A16) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,68,Mr.Kumar Devapogu,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,69,Mr.U.Venkateswara Rao,PDC (Sec 3A7) [lecture],,BREAK,,SE (Sec 3A14) [lecture],,BREAK,,
+Tuesday,69,Mr.U.Venkateswara Rao,SE (Sec 3A14) [lecture],,BREAK,,PDC (Sec 3A7) [lecture],,BREAK,,
+Wednesday,69,Mr.U.Venkateswara Rao,,,BREAK,,,,BREAK,,PDC (Sec 3A7) [tutorial]
+Thursday,69,Mr.U.Venkateswara Rao,,,BREAK,,,,BREAK,SE (Sec 3A14) [lecture],
+Friday,69,Mr.U.Venkateswara Rao,,,BREAK,,,PDC (Sec 3A7) [tutorial],BREAK,,
+Saturday,69,Mr.U.Venkateswara Rao,,PDC (Sec 3A7) [lecture],BREAK,SE (Sec 3A14) [lab],SE (Sec 3A14) [lab],,BREAK,,
+SUMMARY,69,Mr.U.Venkateswara Rao,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,7,Dr. Prashant Upadhyay,CNS (Sec 3A2) [lecture],,BREAK,,CNS (Sec 3A18) [lecture],,BREAK,,
+Tuesday,7,Dr. Prashant Upadhyay,,,BREAK,,,,BREAK,,CNS (Sec 3A18) [lecture]
+Wednesday,7,Dr. Prashant Upadhyay,,,BREAK,,,,BREAK,,CNS (Sec 3A2) [lecture]
+Thursday,7,Dr. Prashant Upadhyay,,,BREAK,CNS (Sec 3A18) [lecture],,,BREAK,,
+Friday,7,Dr. Prashant Upadhyay,CNS (Sec 3A18) [lab],CNS (Sec 3A18) [lab],BREAK,,,,BREAK,CNS (Sec 3A2) [lab],CNS (Sec 3A2) [lab]
+Saturday,7,Dr. Prashant Upadhyay,,,BREAK,CNS (Sec 3A2) [lecture],,,BREAK,IDP (Sec 3A2) [lab],IDP (Sec 3A2) [lab]
+SUMMARY,7,Dr. Prashant Upadhyay,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,72,Mr. Mohan Venkateswara Rao,SE (Sec 3A10) [lecture],,BREAK,SE (Sec 3A6) [lecture],,,BREAK,,
+Tuesday,72,Mr. Mohan Venkateswara Rao,,SE (Sec 3A6) [lecture],BREAK,,,SE (Sec 3A10) [lecture],BREAK,,
+Wednesday,72,Mr. Mohan Venkateswara Rao,,,BREAK,SE (Sec 3A6) [lecture],,,BREAK,,
+Thursday,72,Mr. Mohan Venkateswara Rao,SE (Sec 3A10) [lecture],,BREAK,,,,BREAK,,
+Friday,72,Mr. Mohan Venkateswara Rao,,,BREAK,SE (Sec 3A6) [lab],SE (Sec 3A6) [lab],,BREAK,,
+Saturday,72,Mr. Mohan Venkateswara Rao,,,BREAK,,,,BREAK,SE (Sec 3A10) [lab],SE (Sec 3A10) [lab]
+SUMMARY,72,Mr. Mohan Venkateswara Rao,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,73,Ms. Shaik Reehana,PDC (Sec 3A6) [lecture],,BREAK,PDC (Sec 3A12) [tutorial],,,BREAK,,
+Tuesday,73,Ms. Shaik Reehana,PDC (Sec 3A6) [tutorial],,BREAK,,PDC (Sec 3A12) [tutorial],,BREAK,,
+Wednesday,73,Ms. Shaik Reehana,,PDC (Sec 3A6) [lecture],BREAK,,IDP (Sec 3A3) [lab],IDP (Sec 3A3) [lab],BREAK,,PDC (Sec 3A12) [lecture]
+Thursday,73,Ms. Shaik Reehana,PDC (Sec 3A6) [lecture],,BREAK,,,,BREAK,,
+Friday,73,Ms. Shaik Reehana,PDC (Sec 3A6) [tutorial],,BREAK,IDP (Sec 3A7) [lab],IDP (Sec 3A7) [lab],,BREAK,,PDC (Sec 3A12) [lecture]
+Saturday,73,Ms. Shaik Reehana,,,BREAK,,,,BREAK,PDC (Sec 3A12) [lecture],
+SUMMARY,73,Ms. Shaik Reehana,,,,,,,,,Total Hours/Week: 14
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,74,Mrs.J. Dayanika,,MAD (Sec 3A19) [lecture],BREAK,,MAD (Sec 3A16) [lab],MAD (Sec 3A16) [lab],BREAK,,
+Tuesday,74,Mrs.J. Dayanika,MAD (Sec 3A19) [tutorial],,BREAK,,MAD (Sec 3A16) [lecture],,BREAK,,
+Wednesday,74,Mrs.J. Dayanika,MAD (Sec 3A16) [tutorial],,BREAK,MAD (Sec 3A19) [lab],MAD (Sec 3A19) [lab],,BREAK,,
+Thursday,74,Mrs.J. Dayanika,,MAD (Sec 3A19) [tutorial],BREAK,,,,BREAK,,
+Friday,74,Mrs.J. Dayanika,,MAD (Sec 3A19) [lecture],BREAK,,,MAD (Sec 3A16) [tutorial],BREAK,,
+Saturday,74,Mrs.J. Dayanika,,MAD (Sec 3A16) [lecture],BREAK,,,,BREAK,,
+SUMMARY,74,Mrs.J. Dayanika,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,77,Mr.E.Akhil Babu,PDC (Sec 3A17) [tutorial],,BREAK,,,PDC (Sec 3A9) [lecture],BREAK,,
+Tuesday,77,Mr.E.Akhil Babu,,PDC (Sec 3A9) [lecture],BREAK,,PDC (Sec 3A17) [lecture],,BREAK,,
+Wednesday,77,Mr.E.Akhil Babu,PDC (Sec 3A9) [tutorial],,BREAK,IDP (Sec 3A14) [lab],IDP (Sec 3A14) [lab],,BREAK,,PDC (Sec 3A17) [lecture]
+Thursday,77,Mr.E.Akhil Babu,,,BREAK,,,PDC (Sec 3A17) [tutorial],BREAK,PDC (Sec 3A9) [lecture],
+Friday,77,Mr.E.Akhil Babu,,,BREAK,,,,BREAK,,
+Saturday,77,Mr.E.Akhil Babu,PDC (Sec 3A17) [lecture],,BREAK,,PDC (Sec 3A9) [tutorial],,BREAK,,
+SUMMARY,77,Mr.E.Akhil Babu,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,8,Dr. B. Suvarna,DL (Sec 3A8) [tutorial],,BREAK,,,,BREAK,,
+Tuesday,8,Dr. B. Suvarna,,DL (Sec 3A8) [lecture],BREAK,,IDP (Sec 3A8) [lab],IDP (Sec 3A8) [lab],BREAK,,
+Wednesday,8,Dr. B. Suvarna,,,BREAK,,,DL (Sec 3A8) [lecture],BREAK,,
+Thursday,8,Dr. B. Suvarna,,,BREAK,DL (Sec 3A8) [lab],DL (Sec 3A8) [lab],,BREAK,,
+Friday,8,Dr. B. Suvarna,,DL (Sec 3A8) [tutorial],BREAK,,,,BREAK,,
+Saturday,8,Dr. B. Suvarna,,,BREAK,,,,BREAK,,
+SUMMARY,8,Dr. B. Suvarna,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,81,Ms.S.Anitha,,,BREAK,,,,BREAK,,
+Tuesday,81,Ms.S.Anitha,,,BREAK,,,,BREAK,,
+Wednesday,81,Ms.S.Anitha,,,BREAK,,,,BREAK,,
+Thursday,81,Ms.S.Anitha,,,BREAK,,,,BREAK,,
+Friday,81,Ms.S.Anitha,,,BREAK,,,,BREAK,,
+Saturday,81,Ms.S.Anitha,IDP (Sec 3A12) [lab],IDP (Sec 3A12) [lab],BREAK,,,,BREAK,,
+SUMMARY,81,Ms.S.Anitha,,,,,,,,,Total Hours/Week: 2
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,82,Mr CNS,,,BREAK,CNS (Sec 3A8) [lab],CNS (Sec 3A8) [lab],,BREAK,,
+Tuesday,82,Mr CNS,,,BREAK,,,,BREAK,,
+Wednesday,82,Mr CNS,CNS (Sec 3A8) [lecture],,BREAK,,,,BREAK,,
+Thursday,82,Mr CNS,,,BREAK,,,CNS (Sec 3A8) [lecture],BREAK,,
+Friday,82,Mr CNS,,,BREAK,CNS (Sec 3A8) [lecture],,,BREAK,,
+Saturday,82,Mr CNS,,,BREAK,,,,BREAK,,
+SUMMARY,82,Mr CNS,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,83,Mr ADS,,,BREAK,ADA (Sec 3A17) [tutorial],,,BREAK,,
+Tuesday,83,Mr ADS,,,BREAK,ADA (Sec 3A17) [tutorial],,,BREAK,,
+Wednesday,83,Mr ADS,ADA (Sec 3A17) [lecture],,BREAK,,,,BREAK,,
+Thursday,83,Mr ADS,,ADA (Sec 3A17) [lecture],BREAK,,,,BREAK,,
+Friday,83,Mr ADS,,,BREAK,,,,BREAK,,
+Saturday,83,Mr ADS,,,BREAK,,,,BREAK,ADA (Sec 3A17) [lab],ADA (Sec 3A17) [lab]
+SUMMARY,83,Mr ADS,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,9,Dr. Jhansi Lakshmi P,ML (Sec 3A12) [lecture],,BREAK,,ML (Sec 3A2) [lecture],,BREAK,,
+Tuesday,9,Dr. Jhansi Lakshmi P,,ML (Sec 3A12) [lecture],BREAK,ML (Sec 3A2) [tutorial],,,BREAK,,
+Wednesday,9,Dr. Jhansi Lakshmi P,,ML (Sec 3A12) [tutorial],BREAK,,,,BREAK,ML (Sec 3A2) [lecture],
+Thursday,9,Dr. Jhansi Lakshmi P,,,BREAK,,,,BREAK,,
+Friday,9,Dr. Jhansi Lakshmi P,ML (Sec 3A2) [lab],ML (Sec 3A2) [lab],BREAK,,,ML (Sec 3A12) [tutorial],BREAK,,
+Saturday,9,Dr. Jhansi Lakshmi P,,ML (Sec 3A2) [tutorial],BREAK,ML (Sec 3A12) [lab],ML (Sec 3A12) [lab],,BREAK,,
+SUMMARY,9,Dr. Jhansi Lakshmi P,,,,,,,,,Total Hours/Week: 12

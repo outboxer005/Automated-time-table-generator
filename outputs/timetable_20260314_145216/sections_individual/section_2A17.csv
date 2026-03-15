@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,COA (121) [lab],COA (121) [lab],BREAK,UI/UX (91) [lecture],DAA (40) [lecture],OS (46) [lecture],BREAK,FSD (95) [lab],FSD (95) [lab]
+Tuesday,,,BREAK,,,,BREAK,,
+Wednesday,FP (135) [lab],FP (135) [lab],BREAK,FSD (95) [tutorial],FSD (95) [tutorial],DAA (40) [lecture],BREAK,COA (121) [lecture],P&S (114) [lecture]
+Thursday,P&S (114) [lecture],OS (46) [lecture],BREAK,UHV (145) [lab],UHV (145) [lab],DAA (40) [lecture],BREAK,UI/UX (91) [tutorial],UI/UX (91) [tutorial]
+Friday,DAA (40) [lab],DAA (40) [lab],BREAK,OS (46) [lecture],UI/UX (91) [lab],UI/UX (91) [lab],BREAK,COA (121) [lecture],P&S (114) [lecture]
+Saturday,OS (46) [lab],OS (46) [lab],BREAK,COA (121) [lecture],UI/UX (91) [lecture],DAA (40) [lecture],BREAK,P&S (114) [lab],P&S (114) [lab]
+SUMMARY,,,,,,,,,Total Hours/Week: 35

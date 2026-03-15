@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,ADS (52) [lab],ADS (52) [lab],BREAK,SE (62) [lab],SE (62) [lab],,BREAK,ADS (52) [lecture],
+Tuesday,,,BREAK,,ADS (52) [tutorial],PDC (59) [tutorial],BREAK,PDC (59) [tutorial],SE (62) [lecture]
+Wednesday,,ADS (52) [lecture],BREAK,,CNS (33) [lecture],CNS (33) [lecture],BREAK,,SE (62) [lecture]
+Thursday,CNS (33) [lab],CNS (33) [lab],BREAK,SE (62) [lecture],CNS (33) [lecture],,BREAK,,
+Friday,PDC (59) [lecture],PDC (59) [lecture],BREAK,IDP (13) [lab],IDP (13) [lab],,BREAK,,
+Saturday,PDC (59) [lecture],,BREAK,,,,BREAK,,ADS (52) [tutorial]
+SUMMARY,,,,,,,,,Total Hours/Week: 23

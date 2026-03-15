@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,DW (Sec 2A2) [tutorial],BREAK,,,,BREAK,DW (Sec 2A6) [tutorial],
+Tuesday,,DW (Sec 2A6) [lecture],BREAK,,,,BREAK,,
+Wednesday,DW (Sec 2A2) [tutorial],,BREAK,,,,BREAK,,
+Thursday,DW (Sec 2A6) [lecture],,BREAK,,,,BREAK,DW (Sec 2A6) [lab],DW (Sec 2A6) [lab]
+Friday,,DW (Sec 2A6) [tutorial],BREAK,DW (Sec 2A2) [lecture],,,BREAK,DW (Sec 2A2) [lab],DW (Sec 2A2) [lab]
+Saturday,,,BREAK,,,,BREAK,,DW (Sec 2A2) [lecture]
+SUMMARY,,,,,,,,,Total Hours/Week: 12

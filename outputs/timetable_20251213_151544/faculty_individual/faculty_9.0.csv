@@ -1,0 +1,9 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Faculty: Dr. Jhansi Lakshmi P,,,,,,,,,
+Monday,,ML (Sec 3A12) [tutorial],BREAK,ML (Sec 3A2) [lecture],,,BREAK,,
+Tuesday,ML (Sec 3A2) [lab],ML (Sec 3A2) [lab],BREAK,,,ML (Sec 3A12) [tutorial],BREAK,,
+Wednesday,,,BREAK,ML (Sec 3A2) [lecture],,,BREAK,ML (Sec 3A12) [lab],ML (Sec 3A12) [lab]
+Thursday,,,BREAK,,,,BREAK,,
+Friday,,,BREAK,,,ML (Sec 3A12) [lecture],BREAK,,ML (Sec 3A2) [tutorial]
+Saturday,ML (Sec 3A2) [tutorial],,BREAK,,ML (Sec 3A12) [lecture],,BREAK,,
+SUMMARY,,,,,,,,,Total Hours/Week: 12

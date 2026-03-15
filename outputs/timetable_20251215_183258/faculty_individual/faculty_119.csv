@@ -1,0 +1,9 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Faculty: Dr COA2,,,,,,,,,
+Monday,,,BREAK,,,,BREAK,,COA (Sec 2A15) [lecture]
+Tuesday,,COA (Sec 2A15) [lecture],BREAK,,,,BREAK,,
+Wednesday,COA (Sec 2A15) [lab],COA (Sec 2A15) [lab],BREAK,,,,BREAK,COA (Sec 2A2) [lecture],
+Thursday,COA (Sec 2A2) [lab],COA (Sec 2A2) [lab],BREAK,,,,BREAK,,
+Friday,,,BREAK,,,COA (Sec 2A2) [lecture],BREAK,,
+Saturday,,COA (Sec 2A2) [lecture],BREAK,,,,BREAK,,COA (Sec 2A15) [lecture]
+SUMMARY,,,,,,,,,Total Hours/Week: 10

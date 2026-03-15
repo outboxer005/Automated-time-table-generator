@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,DE (Sec 3A11) [lecture],BREAK,DE (Sec 3A8) [tutorial],,,BREAK,DE (Sec 3A7) [lab],DE (Sec 3A7) [lab]
+Tuesday,DE (Sec 3A11) [lecture],,BREAK,,,,BREAK,,
+Wednesday,,,BREAK,,DE (Sec 3A8) [lab],DE (Sec 3A8) [lab],BREAK,,
+Thursday,DE (Sec 3A11) [tutorial],DE (Sec 3A7) [tutorial],BREAK,DE (Sec 3A8) [lecture],,,BREAK,,
+Friday,DE (Sec 3A8) [lecture],DE (Sec 3A11) [tutorial],BREAK,,,DE (Sec 3A7) [tutorial],BREAK,,DE (Sec 3A7) [lecture]
+Saturday,,,BREAK,,DE (Sec 3A11) [lab],DE (Sec 3A11) [lab],BREAK,DE (Sec 3A8) [tutorial],DE (Sec 3A7) [lecture]
+SUMMARY,,,,,,,,,Total Hours/Week: 18

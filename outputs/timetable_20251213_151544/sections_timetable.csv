@@ -1,0 +1,170 @@
+Day,Section,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,3A1,PDC (13.0) [lecture],DL (2.0) [tutorial],BREAK,,IDP (4.0) [lab],IDP (4.0) [lab],BREAK,,
+Tuesday,3A1,SE (15.0) [lecture],,BREAK,PDC (13.0) [tutorial],CNS (4.0) [lecture],DL (2.0) [tutorial],BREAK,,
+Wednesday,3A1,CNS (4.0) [lab],CNS (4.0) [lab],BREAK,DL (2.0) [lab],DL (2.0) [lab],PDC (13.0) [lecture],BREAK,,SE (15.0) [lecture]
+Thursday,3A1,SE (15.0) [lab],SE (15.0) [lab],BREAK,CNS (4.0) [lecture],CC (84.0) [lab],CC (84.0) [lab],BREAK,PDC (13.0) [lecture],DL (2.0) [lecture]
+Friday,3A1,DL (2.0) [lecture],,BREAK,PDC (13.0) [tutorial],CC (84.0) [lab],CC (84.0) [lab],BREAK,CNS (4.0) [lecture],SE (15.0) [lecture]
+Saturday,3A1,,,BREAK,,,,BREAK,,
+SUMMARY,3A1,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A2,PDC (36.0) [tutorial],SE (19.0) [lecture],BREAK,ML (9.0) [lecture],IDP (7.0) [lab],IDP (7.0) [lab],BREAK,,
+Tuesday,3A2,ML (9.0) [lab],ML (9.0) [lab],BREAK,PDC (36.0) [lecture],,CNS (7.0) [lecture],BREAK,,
+Wednesday,3A2,SE (19.0) [lecture],PDC (36.0) [lecture],BREAK,ML (9.0) [lecture],CC (85.0) [lab],CC (85.0) [lab],BREAK,,CNS (7.0) [lecture]
+Thursday,3A2,,,BREAK,,,,BREAK,,
+Friday,3A2,PDC (36.0) [tutorial],SE (19.0) [lecture],BREAK,CNS (7.0) [lab],CNS (7.0) [lab],,BREAK,,ML (9.0) [tutorial]
+Saturday,3A2,ML (9.0) [tutorial],PDC (36.0) [lecture],BREAK,CNS (7.0) [lecture],SE (19.0) [lab],SE (19.0) [lab],BREAK,CC (85.0) [lab],CC (85.0) [lab]
+SUMMARY,3A2,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A3,CNS (29.0) [lab],CNS (29.0) [lab],BREAK,PDC (37.0) [tutorial],ADS (52.0) [lab],ADS (52.0) [lab],BREAK,,
+Tuesday,3A3,PDC (37.0) [lecture],CNS (29.0) [lecture],BREAK,SE (43.0) [lab],SE (43.0) [lab],ADS (52.0) [lecture],BREAK,,
+Wednesday,3A3,ADS (52.0) [lecture],,BREAK,,,CNS (29.0) [lecture],BREAK,PDC (37.0) [lecture],SE (43.0) [lecture]
+Thursday,3A3,SE (43.0) [lecture],ADS (52.0) [tutorial],BREAK,PDC (37.0) [lecture],CC (86.0) [lab],CC (86.0) [lab],BREAK,IDP (73.0) [lab],IDP (73.0) [lab]
+Friday,3A3,,,BREAK,,,,BREAK,,
+Saturday,3A3,CNS (29.0) [lecture],PDC (37.0) [tutorial],BREAK,ADS (52.0) [tutorial],SE (43.0) [lecture],,BREAK,CC (86.0) [lab],CC (86.0) [lab]
+SUMMARY,3A3,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A4,ADS (67.0) [tutorial],PDC (41.0) [tutorial],BREAK,SE (44.0) [lab],SE (44.0) [lab],,BREAK,,
+Tuesday,3A4,SE (44.0) [lecture],CNS (30.0) [lecture],BREAK,PDC (41.0) [lecture],ADS (67.0) [lab],ADS (67.0) [lab],BREAK,,
+Wednesday,3A4,CC (87.0) [lab],CC (87.0) [lab],BREAK,CNS (30.0) [lab],CNS (30.0) [lab],PDC (41.0) [lecture],BREAK,ADS (67.0) [lecture],SE (44.0) [lecture]
+Thursday,3A4,,,BREAK,,,,BREAK,,
+Friday,3A4,CNS (30.0) [lecture],,BREAK,,,PDC (41.0) [tutorial],BREAK,ADS (67.0) [lecture],SE (44.0) [lecture]
+Saturday,3A4,PDC (41.0) [lecture],ADS (67.0) [tutorial],BREAK,CNS (30.0) [lecture],CC (87.0) [lab],CC (87.0) [lab],BREAK,IDP (13.0) [lab],IDP (13.0) [lab]
+SUMMARY,3A4,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A5,ADS (52.0) [tutorial],SE (62.0) [lecture],BREAK,PDC (59.0) [tutorial],CNS (33.0) [lab],CNS (33.0) [lab],BREAK,,
+Tuesday,3A5,CC (88.0) [lab],CC (88.0) [lab],BREAK,ADS (52.0) [tutorial],PDC (59.0) [lecture],CNS (33.0) [lecture],BREAK,,
+Wednesday,3A5,SE (62.0) [lecture],,BREAK,CNS (33.0) [lecture],ADS (52.0) [lecture],PDC (59.0) [lecture],BREAK,IDP (13.0) [lab],IDP (13.0) [lab]
+Thursday,3A5,,,BREAK,,,,BREAK,,
+Friday,3A5,CC (88.0) [lab],CC (88.0) [lab],BREAK,ADS (52.0) [lab],ADS (52.0) [lab],PDC (59.0) [lecture],BREAK,SE (62.0) [lab],SE (62.0) [lab]
+Saturday,3A5,SE (62.0) [lecture],PDC (59.0) [tutorial],BREAK,,,CNS (33.0) [lecture],BREAK,ADS (52.0) [lecture],
+SUMMARY,3A5,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A6,CNS (34.0) [lecture],SE (72.0) [lecture],BREAK,ADS (67.0) [lab],ADS (67.0) [lab],PDC (73.0) [tutorial],BREAK,,
+Tuesday,3A6,CNS (34.0) [lecture],ADS (67.0) [lecture],BREAK,SE (72.0) [lab],SE (72.0) [lab],PDC (73.0) [lecture],BREAK,,
+Wednesday,3A6,ADS (67.0) [lecture],CNS (34.0) [lecture],BREAK,PDC (73.0) [lecture],IDP (66.0) [lab],IDP (66.0) [lab],BREAK,,
+Thursday,3A6,PDC (73.0) [tutorial],SE (72.0) [lecture],BREAK,,ADS (67.0) [tutorial],,BREAK,,
+Friday,3A6,SE (72.0) [lecture],PDC (73.0) [lecture],BREAK,ADS (67.0) [tutorial],CNS (34.0) [lab],CNS (34.0) [lab],BREAK,,
+Saturday,3A6,,,BREAK,,,,BREAK,,
+SUMMARY,3A6,,,,,,,,,Total Hours/Week: 23
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A7,PDC (69.0) [lecture],AJP (46.0) [tutorial],BREAK,,CNS (35.0) [lab],CNS (35.0) [lab],BREAK,,
+Tuesday,3A7,SE (56.0) [lecture],PDC (69.0) [tutorial],BREAK,AJP (46.0) [lecture],CC (84.0) [lab],CC (84.0) [lab],BREAK,,
+Wednesday,3A7,SE (56.0) [lecture],,BREAK,CNS (35.0) [lecture],AJP (46.0) [lecture],PDC (69.0) [tutorial],BREAK,IDP (73.0) [lab],IDP (73.0) [lab]
+Thursday,3A7,,,BREAK,,,,BREAK,,
+Friday,3A7,AJP (46.0) [lab],AJP (46.0) [lab],BREAK,CNS (35.0) [lecture],PDC (69.0) [lecture],,BREAK,SE (56.0) [lab],SE (56.0) [lab]
+Saturday,3A7,PDC (69.0) [lecture],AJP (46.0) [tutorial],BREAK,SE (56.0) [lecture],,CNS (35.0) [lecture],BREAK,CC (84.0) [lab],CC (84.0) [lab]
+SUMMARY,3A7,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A8,PDC (66.0) [lecture],DL (8.0) [lecture],BREAK,IDP (8.0) [lab],IDP (8.0) [lab],,BREAK,,
+Tuesday,3A8,CNS (82.0) [lecture],DL (8.0) [tutorial],BREAK,SE (68.0) [lab],SE (68.0) [lab],PDC (66.0) [tutorial],BREAK,,
+Wednesday,3A8,PDC (66.0) [tutorial],SE (68.0) [lecture],BREAK,CNS (82.0) [lab],CNS (82.0) [lab],DL (8.0) [tutorial],BREAK,,
+Thursday,3A8,PDC (66.0) [lecture],SE (68.0) [lecture],BREAK,DL (8.0) [lab],DL (8.0) [lab],CNS (82.0) [lecture],BREAK,,
+Friday,3A8,DL (8.0) [lecture],SE (68.0) [lecture],BREAK,CNS (82.0) [lecture],,PDC (66.0) [lecture],BREAK,,
+Saturday,3A8,,,BREAK,,,,BREAK,,
+SUMMARY,3A8,,,,,,,,,Total Hours/Week: 23
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A9,DIP (18.0) [lab],DIP (18.0) [lab],BREAK,SE (64.0) [lab],SE (64.0) [lab],PDC (77.0) [lecture],BREAK,,
+Tuesday,3A9,PDC (77.0) [tutorial],DIP (18.0) [tutorial],BREAK,,SE (64.0) [lecture],CNS (38.0) [lecture],BREAK,,
+Wednesday,3A9,PDC (77.0) [lecture],SE (64.0) [lecture],BREAK,DIP (18.0) [lecture],CNS (38.0) [lab],CNS (38.0) [lab],BREAK,IDP (41.0) [lab],IDP (41.0) [lab]
+Thursday,3A9,CC (85.0) [lab],CC (85.0) [lab],BREAK,CNS (38.0) [lecture],,DIP (18.0) [lecture],BREAK,PDC (77.0) [lecture],
+Friday,3A9,,,BREAK,,,,BREAK,,
+Saturday,3A9,SE (64.0) [lecture],PDC (77.0) [tutorial],BREAK,,CC (85.0) [lab],CC (85.0) [lab],BREAK,CNS (38.0) [lecture],DIP (18.0) [tutorial]
+SUMMARY,3A9,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A10,CC (86.0) [lab],CC (86.0) [lab],BREAK,CNS (39.0) [lecture],ML (5.0) [tutorial],PDC (61.0) [lecture],BREAK,,
+Tuesday,3A10,CNS (39.0) [lecture],SE (72.0) [lecture],BREAK,PDC (61.0) [lecture],ML (5.0) [lab],ML (5.0) [lab],BREAK,,
+Wednesday,3A10,SE (72.0) [lab],SE (72.0) [lab],BREAK,CNS (39.0) [lab],CNS (39.0) [lab],ML (5.0) [tutorial],BREAK,,PDC (61.0) [tutorial]
+Thursday,3A10,CNS (39.0) [lecture],,BREAK,SE (72.0) [lecture],ML (5.0) [lecture],PDC (61.0) [tutorial],BREAK,CC (86.0) [lab],CC (86.0) [lab]
+Friday,3A10,,,BREAK,,,,BREAK,,
+Saturday,3A10,IDP (61.0) [lab],IDP (61.0) [lab],BREAK,ML (5.0) [lecture],PDC (61.0) [lecture],SE (72.0) [lecture],BREAK,,
+SUMMARY,3A10,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A11,IDP (37.0) [lab],IDP (37.0) [lab],BREAK,ML (48.0) [lecture],SE (15.0) [lecture],PDC (13.0) [lecture],BREAK,,
+Tuesday,3A11,PDC (13.0) [tutorial],CNS (4.0) [lecture],BREAK,CC (87.0) [lab],CC (87.0) [lab],ML (48.0) [lecture],BREAK,,
+Wednesday,3A11,PDC (13.0) [tutorial],,BREAK,ML (48.0) [lab],ML (48.0) [lab],SE (15.0) [lecture],BREAK,CNS (4.0) [lab],CNS (4.0) [lab]
+Thursday,3A11,CNS (4.0) [lecture],,BREAK,,PDC (13.0) [lecture],,BREAK,ML (48.0) [tutorial],SE (15.0) [lecture]
+Friday,3A11,,,BREAK,,,,BREAK,,
+Saturday,3A11,CC (87.0) [lab],CC (87.0) [lab],BREAK,PDC (13.0) [lecture],ML (48.0) [tutorial],CNS (4.0) [lecture],BREAK,SE (15.0) [lab],SE (15.0) [lab]
+SUMMARY,3A11,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A12,PDC (73.0) [tutorial],ML (9.0) [tutorial],BREAK,SE (19.0) [lab],SE (19.0) [lab],,BREAK,,
+Tuesday,3A12,PDC (73.0) [lecture],SE (19.0) [lecture],BREAK,CNS (38.0) [lecture],,ML (9.0) [tutorial],BREAK,,
+Wednesday,3A12,PDC (73.0) [tutorial],CNS (38.0) [lecture],BREAK,CC (88.0) [lab],CC (88.0) [lab],SE (19.0) [lecture],BREAK,ML (9.0) [lab],ML (9.0) [lab]
+Thursday,3A12,,,BREAK,,,,BREAK,,
+Friday,3A12,IDP (81.0) [lab],IDP (81.0) [lab],BREAK,CNS (38.0) [lab],CNS (38.0) [lab],ML (9.0) [lecture],BREAK,,PDC (73.0) [lecture]
+Saturday,3A12,SE (19.0) [lecture],CNS (38.0) [lecture],BREAK,,ML (9.0) [lecture],PDC (73.0) [lecture],BREAK,CC (88.0) [lab],CC (88.0) [lab]
+SUMMARY,3A12,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A13,ML (5.0) [lecture],CNS (39.0) [lecture],BREAK,PDC (61.0) [lecture],,SE (43.0) [lecture],BREAK,,
+Tuesday,3A13,SE (43.0) [lecture],ML (5.0) [lecture],BREAK,CNS (39.0) [lecture],,PDC (61.0) [lecture],BREAK,,
+Wednesday,3A13,PDC (61.0) [lecture],SE (43.0) [lecture],BREAK,ML (5.0) [tutorial],,,BREAK,CNS (39.0) [lab],CNS (39.0) [lab]
+Thursday,3A13,ML (5.0) [lab],ML (5.0) [lab],BREAK,PDC (61.0) [tutorial],SE (43.0) [lab],SE (43.0) [lab],BREAK,CC (84.0) [lab],CC (84.0) [lab]
+Friday,3A13,,,BREAK,,,,BREAK,,
+Saturday,3A13,CC (84.0) [lab],CC (84.0) [lab],BREAK,IDP (41.0) [lab],IDP (41.0) [lab],ML (5.0) [tutorial],BREAK,PDC (61.0) [tutorial],CNS (39.0) [lecture]
+SUMMARY,3A13,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A14,ML (48.0) [lab],ML (48.0) [lab],BREAK,PDC (41.0) [lecture],SE (69.0) [lecture],CNS (34.0) [lecture],BREAK,,
+Tuesday,3A14,PDC (41.0) [lecture],ML (48.0) [tutorial],BREAK,,SE (69.0) [lab],SE (69.0) [lab],BREAK,,
+Wednesday,3A14,PDC (41.0) [tutorial],ML (48.0) [lecture],BREAK,SE (69.0) [lecture],,CNS (34.0) [lecture],BREAK,,
+Thursday,3A14,ML (48.0) [lecture],SE (69.0) [lecture],BREAK,CNS (34.0) [lab],CNS (34.0) [lab],PDC (41.0) [tutorial],BREAK,,
+Friday,3A14,PDC (41.0) [lecture],CNS (34.0) [lecture],BREAK,ML (48.0) [tutorial],IDP (77.0) [lab],IDP (77.0) [lab],BREAK,,
+Saturday,3A14,,,BREAK,,,,BREAK,,
+SUMMARY,3A14,,,,,,,,,Total Hours/Week: 23
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A15,MAD (20.0) [lab],MAD (20.0) [lab],BREAK,CC (85.0) [lab],CC (85.0) [lab],PDC (37.0) [tutorial],BREAK,,
+Tuesday,3A15,MAD (20.0) [tutorial],,BREAK,CNS (35.0) [lecture],SE (56.0) [lecture],PDC (37.0) [lecture],BREAK,,
+Wednesday,3A15,IDP (37.0) [lab],IDP (37.0) [lab],BREAK,SE (56.0) [lecture],MAD (20.0) [lecture],PDC (37.0) [lecture],BREAK,CNS (35.0) [lecture],
+Thursday,3A15,,,BREAK,,,,BREAK,,
+Friday,3A15,CNS (35.0) [lecture],MAD (20.0) [tutorial],BREAK,SE (56.0) [lecture],CC (85.0) [lab],CC (85.0) [lab],BREAK,PDC (37.0) [lecture],
+Saturday,3A15,CNS (35.0) [lab],CNS (35.0) [lab],BREAK,PDC (37.0) [tutorial],MAD (20.0) [lecture],,BREAK,SE (56.0) [lab],SE (56.0) [lab]
+SUMMARY,3A15,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A16,SE (68.0) [lecture],CNS (33.0) [lecture],BREAK,PDC (36.0) [lecture],MAD (74.0) [lab],MAD (74.0) [lab],BREAK,,
+Tuesday,3A16,SE (68.0) [lecture],PDC (36.0) [lecture],BREAK,CC (86.0) [lab],CC (86.0) [lab],MAD (74.0) [lecture],BREAK,,
+Wednesday,3A16,CNS (33.0) [lecture],MAD (74.0) [tutorial],BREAK,,,PDC (36.0) [tutorial],BREAK,IDP (36.0) [lab],IDP (36.0) [lab]
+Thursday,3A16,,,BREAK,,,,BREAK,,
+Friday,3A16,CC (86.0) [lab],CC (86.0) [lab],BREAK,PDC (36.0) [tutorial],CNS (33.0) [lecture],MAD (74.0) [lecture],BREAK,SE (68.0) [lab],SE (68.0) [lab]
+Saturday,3A16,CNS (33.0) [lab],CNS (33.0) [lab],BREAK,,,PDC (36.0) [lecture],BREAK,SE (68.0) [lecture],MAD (74.0) [tutorial]
+SUMMARY,3A16,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A17,PDC (77.0) [tutorial],,BREAK,CC (87.0) [lab],CC (87.0) [lab],ADA (83.0) [tutorial],BREAK,,
+Tuesday,3A17,SE (64.0) [lab],SE (64.0) [lab],BREAK,ADA (83.0) [lecture],PDC (77.0) [tutorial],CNS (30.0) [lecture],BREAK,,
+Wednesday,3A17,ADA (83.0) [lab],ADA (83.0) [lab],BREAK,,,PDC (77.0) [lecture],BREAK,CNS (30.0) [lecture],SE (64.0) [lecture]
+Thursday,3A17,CC (87.0) [lab],CC (87.0) [lab],BREAK,ADA (83.0) [lecture],CNS (30.0) [lecture],PDC (77.0) [lecture],BREAK,SE (64.0) [lecture],
+Friday,3A17,,,BREAK,,,,BREAK,,
+Saturday,3A17,CNS (30.0) [lab],CNS (30.0) [lab],BREAK,ADA (83.0) [tutorial],IDP (59.0) [lab],IDP (59.0) [lab],BREAK,SE (64.0) [lecture],PDC (77.0) [lecture]
+SUMMARY,3A17,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A18,SE (44.0) [lecture],CNS (7.0) [lecture],BREAK,,MAD (20.0) [tutorial],PDC (66.0) [lecture],BREAK,,
+Tuesday,3A18,CNS (7.0) [lab],CNS (7.0) [lab],BREAK,PDC (66.0) [tutorial],MAD (20.0) [lab],MAD (20.0) [lab],BREAK,,
+Wednesday,3A18,CC (88.0) [lab],CC (88.0) [lab],BREAK,,,SE (44.0) [lecture],BREAK,PDC (66.0) [lecture],MAD (20.0) [lecture]
+Thursday,3A18,IDP (37.0) [lab],IDP (37.0) [lab],BREAK,CNS (7.0) [lecture],SE (44.0) [lab],SE (44.0) [lab],BREAK,PDC (66.0) [lecture],MAD (20.0) [tutorial]
+Friday,3A18,,,BREAK,,,,BREAK,,
+Saturday,3A18,CNS (7.0) [lecture],,BREAK,SE (44.0) [lecture],CC (88.0) [lab],CC (88.0) [lab],BREAK,PDC (66.0) [tutorial],MAD (20.0) [lecture]
+SUMMARY,3A18,,,,,,,,,Total Hours/Week: 27
+,,,,,,,,,,
+,,,,,,,,,,
+Monday,3A19,MAD (74.0) [tutorial],PDC (59.0) [lecture],BREAK,CNS (29.0) [lecture],,SE (62.0) [lecture],BREAK,,
+Tuesday,3A19,PDC (59.0) [tutorial],SE (62.0) [lecture],BREAK,MAD (74.0) [tutorial],CNS (29.0) [lab],CNS (29.0) [lab],BREAK,,
+Wednesday,3A19,PDC (59.0) [lecture],,BREAK,CNS (29.0) [lecture],MAD (74.0) [lab],MAD (74.0) [lab],BREAK,,
+Thursday,3A19,MAD (74.0) [lecture],PDC (59.0) [tutorial],BREAK,IDP (59.0) [lab],IDP (59.0) [lab],SE (62.0) [lecture],BREAK,,
+Friday,3A19,PDC (59.0) [lecture],CNS (29.0) [lecture],BREAK,MAD (74.0) [lecture],SE (62.0) [lab],SE (62.0) [lab],BREAK,,
+Saturday,3A19,,,BREAK,,,,BREAK,,
+SUMMARY,3A19,,,,,,,,,Total Hours/Week: 23

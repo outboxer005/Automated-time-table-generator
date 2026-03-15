@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,,BREAK,IAI (Sec 3A17) [lecture],IAI (Sec 3A10) [tutorial],,BREAK,IAI (Sec 3A3) [tutorial],
+Tuesday,,IAI (Sec 3A3) [tutorial],BREAK,,,,BREAK,,
+Wednesday,IAI (Sec 3A17) [tutorial],IAI (Sec 3A3) [lecture],BREAK,,,,BREAK,,
+Thursday,IAI (Sec 3A10) [lecture],,BREAK,IAI (Sec 3A3) [lecture],,IAI (Sec 3A10) [tutorial],BREAK,,IAI (Sec 3A17) [lecture]
+Friday,IAI (Sec 3A10) [lecture],,BREAK,IAI (Sec 3A17) [lecture],IAI (Sec 3A10) [lecture],,BREAK,,
+Saturday,,,BREAK,IAI (Sec 3A17) [tutorial],,,BREAK,,IAI (Sec 3A3) [lecture]
+SUMMARY,,,,,,,,,Total Hours/Week: 15

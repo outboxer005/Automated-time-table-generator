@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,CD (Sec 3A17) [lecture],BREAK,CD (Sec 3A10) [tutorial],,CD (Sec 3A10) [lecture],BREAK,,CD (Sec 3A3) [lecture]
+Tuesday,CD (Sec 3A17) [tutorial],CD (Sec 3A17) [tutorial],BREAK,CD (Sec 3A10) [tutorial],,,BREAK,,
+Wednesday,,CD (Sec 3A17) [lecture],BREAK,CD (Sec 3A3) [tutorial],,,BREAK,,
+Thursday,CD (Sec 3A3) [tutorial],,BREAK,CD (Sec 3A10) [lecture],CD (Sec 3A10) [lecture],,BREAK,CD (Sec 3A17) [lecture],
+Friday,CD (Sec 3A3) [lecture],CD (Sec 3A17) [lecture],BREAK,CD (Sec 3A3) [lecture],,,BREAK,,
+Saturday,,,BREAK,IDP (Sec 3A12) [lab],IDP (Sec 3A12) [lab],CD (Sec 3A10) [lecture],BREAK,CD (Sec 3A3) [lecture],
+SUMMARY,,,,,,,,,Total Hours/Week: 20
