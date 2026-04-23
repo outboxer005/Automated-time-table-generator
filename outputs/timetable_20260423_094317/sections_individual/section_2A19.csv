@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,DAA (80) [lab],DAA (80) [lab],BREAK,UHV (146) [lab],UHV (146) [lab],COA (123) [lecture],BREAK,P&S (117) [lab],P&S (117) [lab]
+Tuesday,OS (65) [lab],OS (65) [lab],BREAK,P&S (117) [lecture],DAA (80) [lecture],COA (123) [lecture],BREAK,FSD (102) [lab],FSD (102) [lab]
+Wednesday,COA (123) [lab],COA (123) [lab],BREAK,FSD (102) [tutorial],FSD (102) [tutorial],DAA (80) [lecture],BREAK,OS (65) [lecture],
+Thursday,FP (136) [lab],FP (136) [lab],BREAK,P&S (117) [lecture],COA (123) [lecture],,BREAK,DAA (80) [lecture],OS (65) [lecture]
+Friday,P&S (117) [lecture],OS (65) [lecture],BREAK,,,,BREAK,DAA (80) [lecture],
+Saturday,,,BREAK,,,,BREAK,,
+SUMMARY,,,,,,,,,Total Hours/Week: 29

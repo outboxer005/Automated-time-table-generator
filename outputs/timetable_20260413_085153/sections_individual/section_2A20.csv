@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,COA (124) [lecture] @N302,DAA (50) [lecture] @N302,BREAK,FSD (104) [lab] @N302,FSD (104) [lab] @N302,P&S (108) [lecture] @N302,BREAK,FP (137) [lab] @N302,FP (137) [lab] @N302
+Tuesday,,,BREAK,,,,BREAK,,
+Wednesday,UI/UX (94) [lecture] @N302,DAA (50) [lecture] @N302,BREAK,P&S (108) [lecture] @N302,OS (58) [lab] @N302,OS (58) [lab] @N302,BREAK,COA (124) [lab] @N302,COA (124) [lab] @N302
+Thursday,DAA (50) [lab] @N302,DAA (50) [lab] @N302,BREAK,COA (124) [lecture] @N302,OS (58) [lecture] @N302,P&S (108) [lecture] @N302,BREAK,UI/UX (94) [tutorial] @N302,UI/UX (94) [tutorial] @N302
+Friday,OS (58) [lecture] @N302,DAA (50) [lecture] @N302,BREAK,UHV (147) [lab] @N302,UHV (147) [lab] @N302,UI/UX (94) [lecture] @N302,BREAK,FSD (104) [tutorial] @N302,FSD (104) [tutorial] @N302
+Saturday,P&S (108) [lab] @N302,P&S (108) [lab] @N302,BREAK,UI/UX (94) [lab] @N302,UI/UX (94) [lab] @N302,DAA (50) [lecture] @N302,BREAK,OS (58) [lecture] @N302,COA (124) [lecture] @N302
+SUMMARY,,,,,,,,,Total Hours/Week: 35

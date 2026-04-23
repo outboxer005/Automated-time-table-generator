@@ -1,0 +1,791 @@
+Day,Faculty_ID,Faculty_Name,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,10,Dr.R. Prathap Kumar,,DAA (Sec 2A4) [lecture],BREAK,,DAA (Sec 2A14) [lecture],,BREAK,,
+Tuesday,10,Dr.R. Prathap Kumar,,,BREAK,,,,BREAK,DAA (Sec 2A4) [lecture],
+Wednesday,10,Dr.R. Prathap Kumar,,,BREAK,DAA (Sec 2A4) [lecture],,,BREAK,DAA (Sec 2A14) [lecture],
+Thursday,10,Dr.R. Prathap Kumar,,,BREAK,,,,BREAK,DAA (Sec 2A14) [lab],DAA (Sec 2A14) [lab]
+Friday,10,Dr.R. Prathap Kumar,DAA (Sec 2A14) [lecture],,BREAK,DAA (Sec 2A4) [lecture],,,BREAK,,
+Saturday,10,Dr.R. Prathap Kumar,DAA (Sec 2A4) [lab],DAA (Sec 2A4) [lab],BREAK,DAA (Sec 2A14) [lecture],,,BREAK,,
+SUMMARY,10,Dr.R. Prathap Kumar,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,,,,BREAK,,
+Tuesday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,,,,BREAK,,
+Wednesday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,,FSD (Sec 2A18) [tutorial],FSD (Sec 2A18) [tutorial],BREAK,,
+Thursday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,,,,BREAK,FSD (Sec 2A7) [lab],FSD (Sec 2A7) [lab]
+Friday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,,,,BREAK,FSD (Sec 2A7) [tutorial],FSD (Sec 2A7) [tutorial]
+Saturday,100,Mr. Palavelli Vamsi Krishna,,,BREAK,FSD (Sec 2A18) [lab],FSD (Sec 2A18) [lab],,BREAK,,
+SUMMARY,100,Mr. Palavelli Vamsi Krishna,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,102,Mr. Pathan Yaseen Khan,,,BREAK,,FSD (Sec 2A8) [lab],FSD (Sec 2A8) [lab],BREAK,FSD (Sec 2A19) [tutorial],FSD (Sec 2A19) [tutorial]
+Tuesday,102,Mr. Pathan Yaseen Khan,,,BREAK,,FSD (Sec 2A8) [tutorial],FSD (Sec 2A8) [tutorial],BREAK,,
+Wednesday,102,Mr. Pathan Yaseen Khan,,,BREAK,,,,BREAK,,
+Thursday,102,Mr. Pathan Yaseen Khan,,,BREAK,,,,BREAK,,
+Friday,102,Mr. Pathan Yaseen Khan,,,BREAK,FSD (Sec 2A19) [lab],FSD (Sec 2A19) [lab],,BREAK,,
+Saturday,102,Mr. Pathan Yaseen Khan,,,BREAK,,,,BREAK,,
+SUMMARY,102,Mr. Pathan Yaseen Khan,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,104,Mr. Shaik Dehtaj,,,BREAK,,,,BREAK,,
+Tuesday,104,Mr. Shaik Dehtaj,,,BREAK,,,,BREAK,,
+Wednesday,104,Mr. Shaik Dehtaj,,,BREAK,,FSD (Sec 2A9) [lab],FSD (Sec 2A9) [lab],BREAK,,
+Thursday,104,Mr. Shaik Dehtaj,,,BREAK,,,,BREAK,FSD (Sec 2A20) [lab],FSD (Sec 2A20) [lab]
+Friday,104,Mr. Shaik Dehtaj,,,BREAK,,FSD (Sec 2A20) [tutorial],FSD (Sec 2A20) [tutorial],BREAK,,
+Saturday,104,Mr. Shaik Dehtaj,,,BREAK,,,,BREAK,FSD (Sec 2A9) [tutorial],FSD (Sec 2A9) [tutorial]
+SUMMARY,104,Mr. Shaik Dehtaj,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,,,,BREAK,,
+Tuesday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,,,,BREAK,FSD (Sec 2A21) [lab],FSD (Sec 2A21) [lab]
+Wednesday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,FSD (Sec 2A10) [lab],FSD (Sec 2A10) [lab],,BREAK,,
+Thursday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,,,,BREAK,,
+Friday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,FSD (Sec 2A10) [tutorial],FSD (Sec 2A10) [tutorial],,BREAK,,
+Saturday,105,Ms. Nese Bandhike Akhilandeswari,,,BREAK,,FSD (Sec 2A21) [tutorial],FSD (Sec 2A21) [tutorial],BREAK,,
+SUMMARY,105,Ms. Nese Bandhike Akhilandeswari,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,107,Ms. A. Raja Kumari,,,BREAK,,FSD (Sec 2A22) [tutorial],FSD (Sec 2A22) [tutorial],BREAK,,
+Tuesday,107,Ms. A. Raja Kumari,,,BREAK,,,,BREAK,,
+Wednesday,107,Ms. A. Raja Kumari,,,BREAK,FSD (Sec 2A22) [lab],FSD (Sec 2A22) [lab],,BREAK,,
+Thursday,107,Ms. A. Raja Kumari,,,BREAK,,,,BREAK,FSD (Sec 2A11) [tutorial],FSD (Sec 2A11) [tutorial]
+Friday,107,Ms. A. Raja Kumari,,,BREAK,,,,BREAK,,
+Saturday,107,Ms. A. Raja Kumari,,,BREAK,,FSD (Sec 2A11) [lab],FSD (Sec 2A11) [lab],BREAK,,
+SUMMARY,107,Ms. A. Raja Kumari,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,108,Dr Kalpana,,,BREAK,,P&S (Sec 2A20) [lab],P&S (Sec 2A20) [lab],BREAK,P&S (Sec 2A11) [lab],P&S (Sec 2A11) [lab]
+Tuesday,108,Dr Kalpana,,,BREAK,,,,BREAK,,P&S (Sec 2A1) [lecture]
+Wednesday,108,Dr Kalpana,P&S (Sec 2A1) [lecture],,BREAK,,,,BREAK,,P&S (Sec 2A20) [lecture]
+Thursday,108,Dr Kalpana,P&S (Sec 2A11) [lecture],,BREAK,,,,BREAK,P&S (Sec 2A1) [lab],P&S (Sec 2A1) [lab]
+Friday,108,Dr Kalpana,,P&S (Sec 2A20) [lecture],BREAK,P&S (Sec 2A1) [lecture],,,BREAK,,P&S (Sec 2A11) [lecture]
+Saturday,108,Dr Kalpana,P&S (Sec 2A20) [lecture],,BREAK,P&S (Sec 2A11) [lecture],,,BREAK,,
+SUMMARY,108,Dr Kalpana,,,,,,,,,Total Hours/Week: 15
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,109,Dr K Kalyani,,P&S (Sec 2A12) [lecture],BREAK,,,,BREAK,P&S (Sec 2A2) [lab],P&S (Sec 2A2) [lab]
+Tuesday,109,Dr K Kalyani,P&S (Sec 2A12) [lab],P&S (Sec 2A12) [lab],BREAK,,,P&S (Sec 2A21) [lecture],BREAK,,
+Wednesday,109,Dr K Kalyani,P&S (Sec 2A21) [lab],P&S (Sec 2A21) [lab],BREAK,,,,BREAK,P&S (Sec 2A2) [lecture],
+Thursday,109,Dr K Kalyani,P&S (Sec 2A2) [lecture],,BREAK,,,,BREAK,,
+Friday,109,Dr K Kalyani,,,BREAK,P&S (Sec 2A12) [lecture],,,BREAK,P&S (Sec 2A21) [lecture],
+Saturday,109,Dr K Kalyani,,,BREAK,P&S (Sec 2A21) [lecture],,P&S (Sec 2A2) [lecture],BREAK,P&S (Sec 2A12) [lecture],
+SUMMARY,109,Dr K Kalyani,,,,,,,,,Total Hours/Week: 15
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,11,Dr. Simhadri Chinna Gopi,OS (Sec 2A12) [lecture],,BREAK,,,,BREAK,,
+Tuesday,11,Dr. Simhadri Chinna Gopi,,,BREAK,OS (Sec 2A1) [lecture],,OS (Sec 2A12) [lecture],BREAK,,
+Wednesday,11,Dr. Simhadri Chinna Gopi,,,BREAK,OS (Sec 2A12) [lab],OS (Sec 2A12) [lab],,BREAK,,
+Thursday,11,Dr. Simhadri Chinna Gopi,,,BREAK,,OS (Sec 2A1) [lecture],,BREAK,,
+Friday,11,Dr. Simhadri Chinna Gopi,OS (Sec 2A1) [lab],OS (Sec 2A1) [lab],BREAK,,,,BREAK,OS (Sec 2A12) [lecture],
+Saturday,11,Dr. Simhadri Chinna Gopi,,,BREAK,,,,BREAK,OS (Sec 2A1) [lecture],
+SUMMARY,11,Dr. Simhadri Chinna Gopi,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,110,Dr Loghanalthan,,P&S (Sec 2A3) [lecture],BREAK,,,,BREAK,,
+Tuesday,110,Dr Loghanalthan,P&S (Sec 2A13) [lecture],,BREAK,,,P&S (Sec 2A3) [lecture],BREAK,,
+Wednesday,110,Dr Loghanalthan,,,BREAK,,,,BREAK,,
+Thursday,110,Dr Loghanalthan,,,BREAK,P&S (Sec 2A13) [lecture],,P&S (Sec 2A3) [lecture],BREAK,,
+Friday,110,Dr Loghanalthan,,,BREAK,,P&S (Sec 2A13) [lab],P&S (Sec 2A13) [lab],BREAK,,
+Saturday,110,Dr Loghanalthan,P&S (Sec 2A3) [lab],P&S (Sec 2A3) [lab],BREAK,,P&S (Sec 2A13) [lecture],,BREAK,,
+SUMMARY,110,Dr Loghanalthan,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,111,Dr B Guravaiah,,,BREAK,,,P&S (Sec 2A4) [lecture],BREAK,,
+Tuesday,111,Dr B Guravaiah,,,BREAK,,,,BREAK,,
+Wednesday,111,Dr B Guravaiah,P&S (Sec 2A4) [lecture],,BREAK,,,,BREAK,,P&S (Sec 2A14) [lecture]
+Thursday,111,Dr B Guravaiah,,,BREAK,P&S (Sec 2A14) [lab],P&S (Sec 2A14) [lab],,BREAK,,
+Friday,111,Dr B Guravaiah,,P&S (Sec 2A4) [lecture],BREAK,P&S (Sec 2A14) [lecture],,,BREAK,,
+Saturday,111,Dr B Guravaiah,P&S (Sec 2A14) [lecture],,BREAK,P&S (Sec 2A4) [lab],P&S (Sec 2A4) [lab],,BREAK,,
+SUMMARY,111,Dr B Guravaiah,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,112,Dr B Naveen Kumar,,,BREAK,,,P&S (Sec 2A15) [lecture],BREAK,,
+Tuesday,112,Dr B Naveen Kumar,P&S (Sec 2A15) [lab],P&S (Sec 2A15) [lab],BREAK,,,,BREAK,,P&S (Sec 2A5) [lecture]
+Wednesday,112,Dr B Naveen Kumar,,P&S (Sec 2A5) [lecture],BREAK,,,P&S (Sec 2A15) [lecture],BREAK,,
+Thursday,112,Dr B Naveen Kumar,,,BREAK,P&S (Sec 2A5) [lecture],,,BREAK,,
+Friday,112,Dr B Naveen Kumar,,P&S (Sec 2A15) [lecture],BREAK,,,,BREAK,,
+Saturday,112,Dr B Naveen Kumar,P&S (Sec 2A5) [lab],P&S (Sec 2A5) [lab],BREAK,,,,BREAK,,
+SUMMARY,112,Dr B Naveen Kumar,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,113,DR S Pardhiban,,,BREAK,,,,BREAK,,
+Tuesday,113,DR S Pardhiban,P&S (Sec 2A16) [lecture],,BREAK,,,,BREAK,,P&S (Sec 2A6) [lecture]
+Wednesday,113,DR S Pardhiban,,,BREAK,,P&S (Sec 2A6) [lab],P&S (Sec 2A6) [lab],BREAK,P&S (Sec 2A16) [lecture],
+Thursday,113,DR S Pardhiban,,P&S (Sec 2A6) [lecture],BREAK,,,P&S (Sec 2A16) [lecture],BREAK,,
+Friday,113,DR S Pardhiban,,,BREAK,P&S (Sec 2A16) [lab],P&S (Sec 2A16) [lab],,BREAK,,
+Saturday,113,DR S Pardhiban,P&S (Sec 2A6) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,113,DR S Pardhiban,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,114,Dr Manohar,,,BREAK,P&S (Sec 2A17) [lecture],,,BREAK,,
+Tuesday,114,Dr Manohar,,,BREAK,,,,BREAK,,
+Wednesday,114,Dr Manohar,P&S (Sec 2A17) [lab],P&S (Sec 2A17) [lab],BREAK,,,P&S (Sec 2A7) [lecture],BREAK,,
+Thursday,114,Dr Manohar,,P&S (Sec 2A17) [lecture],BREAK,,,P&S (Sec 2A7) [lecture],BREAK,,
+Friday,114,Dr Manohar,P&S (Sec 2A7) [lab],P&S (Sec 2A7) [lab],BREAK,,P&S (Sec 2A17) [lecture],,BREAK,,
+Saturday,114,Dr Manohar,,,BREAK,,,,BREAK,,P&S (Sec 2A7) [lecture]
+SUMMARY,114,Dr Manohar,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,115,Dr Aghalya,,,BREAK,P&S (Sec 2A8) [lecture],,,BREAK,,
+Tuesday,115,Dr Aghalya,,,BREAK,,,,BREAK,,
+Wednesday,115,Dr Aghalya,,,BREAK,,,,BREAK,,
+Thursday,115,Dr Aghalya,,,BREAK,,,,BREAK,,P&S (Sec 2A8) [lecture]
+Friday,115,Dr Aghalya,,,BREAK,,,P&S (Sec 2A8) [lecture],BREAK,,
+Saturday,115,Dr Aghalya,P&S (Sec 2A8) [lab],P&S (Sec 2A8) [lab],BREAK,,,,BREAK,,
+SUMMARY,115,Dr Aghalya,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,116,Dr Yokesh,,,BREAK,,,,BREAK,P&S (Sec 2A9) [lecture],
+Tuesday,116,Dr Yokesh,,,BREAK,,P&S (Sec 2A9) [lecture],,BREAK,,P&S (Sec 2A18) [lecture]
+Wednesday,116,Dr Yokesh,P&S (Sec 2A18) [lab],P&S (Sec 2A18) [lab],BREAK,,,,BREAK,P&S (Sec 2A9) [lab],P&S (Sec 2A9) [lab]
+Thursday,116,Dr Yokesh,,,BREAK,P&S (Sec 2A18) [lecture],,,BREAK,,
+Friday,116,Dr Yokesh,,,BREAK,,,,BREAK,,
+Saturday,116,Dr Yokesh,P&S (Sec 2A9) [lecture],,BREAK,,,P&S (Sec 2A18) [lecture],BREAK,,
+SUMMARY,116,Dr Yokesh,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,117,Dr F1,P&S (Sec 2A19) [lecture],,BREAK,,,,BREAK,,
+Tuesday,117,Dr F1,,,BREAK,,P&S (Sec 2A19) [lab],P&S (Sec 2A19) [lab],BREAK,,P&S (Sec 2A10) [lecture]
+Wednesday,117,Dr F1,P&S (Sec 2A10) [lab],P&S (Sec 2A10) [lab],BREAK,P&S (Sec 2A19) [lecture],,,BREAK,,P&S (Sec 2A22) [lecture]
+Thursday,117,Dr F1,,P&S (Sec 2A10) [lecture],BREAK,P&S (Sec 2A19) [lecture],,,BREAK,,P&S (Sec 2A22) [lecture]
+Friday,117,Dr F1,P&S (Sec 2A22) [lab],P&S (Sec 2A22) [lab],BREAK,,,,BREAK,,
+Saturday,117,Dr F1,,P&S (Sec 2A10) [lecture],BREAK,,,,BREAK,P&S (Sec 2A22) [lecture],
+SUMMARY,117,Dr F1,,,,,,,,,Total Hours/Week: 15
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,118,Dr COA1,,,BREAK,COA (Sec 2A14) [lecture],,,BREAK,,
+Tuesday,118,Dr COA1,,,BREAK,,,,BREAK,,
+Wednesday,118,Dr COA1,COA (Sec 2A14) [lab],COA (Sec 2A14) [lab],BREAK,,,COA (Sec 2A1) [lecture],BREAK,,
+Thursday,118,Dr COA1,COA (Sec 2A1) [lab],COA (Sec 2A1) [lab],BREAK,,,,BREAK,,
+Friday,118,Dr COA1,,COA (Sec 2A14) [lecture],BREAK,,,,BREAK,COA (Sec 2A1) [lecture],
+Saturday,118,Dr COA1,,COA (Sec 2A14) [lecture],BREAK,,,COA (Sec 2A1) [lecture],BREAK,,
+SUMMARY,118,Dr COA1,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,119,Dr COA2,COA (Sec 2A2) [lecture],,BREAK,,,,BREAK,,
+Tuesday,119,Dr COA2,,,BREAK,,,COA (Sec 2A15) [lecture],BREAK,,
+Wednesday,119,Dr COA2,,,BREAK,,COA (Sec 2A15) [lecture],,BREAK,,COA (Sec 2A2) [lecture]
+Thursday,119,Dr COA2,,,BREAK,,,,BREAK,,
+Friday,119,Dr COA2,COA (Sec 2A15) [lecture],,BREAK,COA (Sec 2A2) [lab],COA (Sec 2A2) [lab],,BREAK,,
+Saturday,119,Dr COA2,,,BREAK,,COA (Sec 2A15) [lab],COA (Sec 2A15) [lab],BREAK,COA (Sec 2A2) [lecture],
+SUMMARY,119,Dr COA2,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,120,Dr COA3,,,BREAK,,,COA (Sec 2A3) [lecture],BREAK,,
+Tuesday,120,Dr COA3,COA (Sec 2A3) [lab],COA (Sec 2A3) [lab],BREAK,,,,BREAK,COA (Sec 2A16) [lecture],
+Wednesday,120,Dr COA3,COA (Sec 2A16) [lab],COA (Sec 2A16) [lab],BREAK,,,,BREAK,,
+Thursday,120,Dr COA3,,,BREAK,,,,BREAK,,
+Friday,120,Dr COA3,,COA (Sec 2A16) [lecture],BREAK,,,,BREAK,COA (Sec 2A3) [lecture],
+Saturday,120,Dr COA3,,COA (Sec 2A16) [lecture],BREAK,,,,BREAK,COA (Sec 2A3) [lecture],
+SUMMARY,120,Dr COA3,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,121,Dr COA4,,,BREAK,,,,BREAK,,
+Tuesday,121,Dr COA4,,,BREAK,COA (Sec 2A4) [lecture],,,BREAK,,
+Wednesday,121,Dr COA4,,,BREAK,COA (Sec 2A17) [lecture],,,BREAK,COA (Sec 2A4) [lab],COA (Sec 2A4) [lab]
+Thursday,121,Dr COA4,COA (Sec 2A17) [lecture],,BREAK,,,,BREAK,,
+Friday,121,Dr COA4,COA (Sec 2A4) [lecture],,BREAK,,,,BREAK,COA (Sec 2A17) [lab],COA (Sec 2A17) [lab]
+Saturday,121,Dr COA4,,,BREAK,,,COA (Sec 2A4) [lecture],BREAK,,COA (Sec 2A17) [lecture]
+SUMMARY,121,Dr COA4,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,122,Dr COA5,COA (Sec 2A5) [lecture],,BREAK,,,,BREAK,,
+Tuesday,122,Dr COA5,,COA (Sec 2A18) [lecture],BREAK,,,,BREAK,COA (Sec 2A5) [lecture],
+Wednesday,122,Dr COA5,,,BREAK,COA (Sec 2A5) [lab],COA (Sec 2A5) [lab],,BREAK,,
+Thursday,122,Dr COA5,,,BREAK,,COA (Sec 2A18) [lecture],,BREAK,,
+Friday,122,Dr COA5,,,BREAK,,,COA (Sec 2A18) [lecture],BREAK,,
+Saturday,122,Dr COA5,COA (Sec 2A18) [lab],COA (Sec 2A18) [lab],BREAK,,,,BREAK,,COA (Sec 2A5) [lecture]
+SUMMARY,122,Dr COA5,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,123,Dr COA6,,,BREAK,COA (Sec 2A19) [lecture],,,BREAK,,
+Tuesday,123,Dr COA6,,,BREAK,,COA (Sec 2A6) [lecture],,BREAK,,
+Wednesday,123,Dr COA6,,COA (Sec 2A19) [lecture],BREAK,,,,BREAK,,
+Thursday,123,Dr COA6,COA (Sec 2A6) [lecture],,BREAK,,,,BREAK,,COA (Sec 2A19) [lecture]
+Friday,123,Dr COA6,COA (Sec 2A19) [lab],COA (Sec 2A19) [lab],BREAK,,,,BREAK,COA (Sec 2A6) [lab],COA (Sec 2A6) [lab]
+Saturday,123,Dr COA6,,COA (Sec 2A6) [lecture],BREAK,,,,BREAK,,
+SUMMARY,123,Dr COA6,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,124,Dr COA7,COA (Sec 2A20) [lab],COA (Sec 2A20) [lab],BREAK,,COA (Sec 2A7) [lab],COA (Sec 2A7) [lab],BREAK,,
+Tuesday,124,Dr COA7,,,BREAK,,,,BREAK,,
+Wednesday,124,Dr COA7,,,BREAK,,,,BREAK,COA (Sec 2A20) [lecture],
+Thursday,124,Dr COA7,COA (Sec 2A7) [lecture],,BREAK,COA (Sec 2A20) [lecture],,,BREAK,,
+Friday,124,Dr COA7,,,BREAK,,,COA (Sec 2A7) [lecture],BREAK,,
+Saturday,124,Dr COA7,,,BREAK,COA (Sec 2A20) [lecture],,COA (Sec 2A7) [lecture],BREAK,,
+SUMMARY,124,Dr COA7,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,125,Dr COA8,COA (Sec 2A8) [lab],COA (Sec 2A8) [lab],BREAK,,,,BREAK,,
+Tuesday,125,Dr COA8,,COA (Sec 2A21) [lecture],BREAK,COA (Sec 2A8) [lecture],,,BREAK,,
+Wednesday,125,Dr COA8,,,BREAK,,,,BREAK,COA (Sec 2A21) [lab],COA (Sec 2A21) [lab]
+Thursday,125,Dr COA8,,,BREAK,,,,BREAK,COA (Sec 2A8) [lecture],
+Friday,125,Dr COA8,,,BREAK,COA (Sec 2A8) [lecture],,COA (Sec 2A21) [lecture],BREAK,,
+Saturday,125,Dr COA8,COA (Sec 2A21) [lecture],,BREAK,,,,BREAK,,
+SUMMARY,125,Dr COA8,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,126,Dr COA9,,,BREAK,,,,BREAK,,
+Tuesday,126,Dr COA9,,,BREAK,COA (Sec 2A9) [lecture],,,BREAK,,
+Wednesday,126,Dr COA9,,COA (Sec 2A9) [lecture],BREAK,,,COA (Sec 2A22) [lecture],BREAK,,
+Thursday,126,Dr COA9,,,BREAK,,,,BREAK,COA (Sec 2A22) [lecture],
+Friday,126,Dr COA9,COA (Sec 2A9) [lab],COA (Sec 2A9) [lab],BREAK,,,,BREAK,,COA (Sec 2A22) [lecture]
+Saturday,126,Dr COA9,COA (Sec 2A22) [lab],COA (Sec 2A22) [lab],BREAK,,COA (Sec 2A9) [lecture],,BREAK,,
+SUMMARY,126,Dr COA9,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,127,Dr COA10,,,BREAK,,,,BREAK,,
+Tuesday,127,Dr COA10,COA (Sec 2A10) [lab],COA (Sec 2A10) [lab],BREAK,,,,BREAK,,
+Wednesday,127,Dr COA10,,,BREAK,,,,BREAK,,COA (Sec 2A10) [lecture]
+Thursday,127,Dr COA10,,,BREAK,COA (Sec 2A10) [lecture],,,BREAK,,
+Friday,127,Dr COA10,,COA (Sec 2A10) [lecture],BREAK,,,,BREAK,,
+Saturday,127,Dr COA10,,,BREAK,,,,BREAK,,
+SUMMARY,127,Dr COA10,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,128,Dr COA11,,,BREAK,,COA (Sec 2A11) [lab],COA (Sec 2A11) [lab],BREAK,,
+Tuesday,128,Dr COA11,,,BREAK,,,,BREAK,,
+Wednesday,128,Dr COA11,COA (Sec 2A11) [lecture],,BREAK,,,,BREAK,,
+Thursday,128,Dr COA11,,,BREAK,COA (Sec 2A11) [lecture],,,BREAK,,
+Friday,128,Dr COA11,,,BREAK,,,COA (Sec 2A11) [lecture],BREAK,,
+Saturday,128,Dr COA11,,,BREAK,,,,BREAK,,
+SUMMARY,128,Dr COA11,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,129,Dr COA12,,,BREAK,,,,BREAK,,
+Tuesday,129,Dr COA12,,,BREAK,,,,BREAK,COA (Sec 2A12) [lecture],
+Wednesday,129,Dr COA12,COA (Sec 2A12) [lab],COA (Sec 2A12) [lab],BREAK,,,,BREAK,,
+Thursday,129,Dr COA12,,,BREAK,,,,BREAK,,
+Friday,129,Dr COA12,,COA (Sec 2A12) [lecture],BREAK,,,,BREAK,,
+Saturday,129,Dr COA12,,,BREAK,,,,BREAK,,COA (Sec 2A12) [lecture]
+SUMMARY,129,Dr COA12,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,130,Dr COA13,,,BREAK,,,,BREAK,,
+Tuesday,130,Dr COA13,,,BREAK,,COA (Sec 2A13) [lab],COA (Sec 2A13) [lab],BREAK,,
+Wednesday,130,Dr COA13,,,BREAK,,,,BREAK,,
+Thursday,130,Dr COA13,COA (Sec 2A13) [lecture],,BREAK,,,,BREAK,,
+Friday,130,Dr COA13,,COA (Sec 2A13) [lecture],BREAK,,,,BREAK,,
+Saturday,130,Dr COA13,,,BREAK,,,,BREAK,,COA (Sec 2A13) [lecture]
+SUMMARY,130,Dr COA13,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,132,Mr FP1,FP (Sec 2A22) [lab],FP (Sec 2A22) [lab],BREAK,,,,BREAK,,
+Tuesday,132,Mr FP1,,,BREAK,,,,BREAK,,
+Wednesday,132,Mr FP1,,,BREAK,,,,BREAK,FP (Sec 2A15) [lab],FP (Sec 2A15) [lab]
+Thursday,132,Mr FP1,,,BREAK,,,,BREAK,,
+Friday,132,Mr FP1,FP (Sec 2A8) [lab],FP (Sec 2A8) [lab],BREAK,,,,BREAK,,
+Saturday,132,Mr FP1,,,BREAK,FP (Sec 2A1) [lab],FP (Sec 2A1) [lab],,BREAK,,
+SUMMARY,132,Mr FP1,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,133,Mr FP2,FP (Sec 2A9) [lab],FP (Sec 2A9) [lab],BREAK,,,,BREAK,,
+Tuesday,133,Mr FP2,,,BREAK,,,,BREAK,,
+Wednesday,133,Mr FP2,,,BREAK,,,,BREAK,,
+Thursday,133,Mr FP2,,,BREAK,,,,BREAK,,
+Friday,133,Mr FP2,,,BREAK,,,,BREAK,,
+Saturday,133,Mr FP2,,,BREAK,FP (Sec 2A2) [lab],FP (Sec 2A2) [lab],,BREAK,FP (Sec 2A16) [lab],FP (Sec 2A16) [lab]
+SUMMARY,133,Mr FP2,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,134,Mr FP3,,,BREAK,,,,BREAK,,
+Tuesday,134,Mr FP3,,,BREAK,,,,BREAK,,
+Wednesday,134,Mr FP3,,,BREAK,,,,BREAK,,
+Thursday,134,Mr FP3,,,BREAK,,,,BREAK,,
+Friday,134,Mr FP3,,,BREAK,,FP (Sec 2A3) [lab],FP (Sec 2A3) [lab],BREAK,,
+Saturday,134,Mr FP3,,,BREAK,FP (Sec 2A17) [lab],FP (Sec 2A17) [lab],,BREAK,FP (Sec 2A10) [lab],FP (Sec 2A10) [lab]
+SUMMARY,134,Mr FP3,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,135,Mr FP4,,,BREAK,,,,BREAK,,
+Tuesday,135,Mr FP4,FP (Sec 2A4) [lab],FP (Sec 2A4) [lab],BREAK,,,,BREAK,,
+Wednesday,135,Mr FP4,,,BREAK,,,,BREAK,,
+Thursday,135,Mr FP4,,,BREAK,,FP (Sec 2A11) [lab],FP (Sec 2A11) [lab],BREAK,,
+Friday,135,Mr FP4,,,BREAK,,,,BREAK,FP (Sec 2A18) [lab],FP (Sec 2A18) [lab]
+Saturday,135,Mr FP4,,,BREAK,,,,BREAK,,
+SUMMARY,135,Mr FP4,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,136,Mr FP5,,,BREAK,,,,BREAK,,
+Tuesday,136,Mr FP5,FP (Sec 2A19) [lab],FP (Sec 2A19) [lab],BREAK,,,,BREAK,,
+Wednesday,136,Mr FP5,,,BREAK,,,,BREAK,,
+Thursday,136,Mr FP5,,,BREAK,,FP (Sec 2A5) [lab],FP (Sec 2A5) [lab],BREAK,,
+Friday,136,Mr FP5,,,BREAK,,,,BREAK,,
+Saturday,136,Mr FP5,,,BREAK,FP (Sec 2A12) [lab],FP (Sec 2A12) [lab],,BREAK,,
+SUMMARY,136,Mr FP5,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,137,Mr FP6,,,BREAK,,,,BREAK,,
+Tuesday,137,Mr FP6,FP (Sec 2A6) [lab],FP (Sec 2A6) [lab],BREAK,,,,BREAK,,
+Wednesday,137,Mr FP6,FP (Sec 2A20) [lab],FP (Sec 2A20) [lab],BREAK,,,,BREAK,,
+Thursday,137,Mr FP6,,,BREAK,,,,BREAK,,
+Friday,137,Mr FP6,,,BREAK,,,,BREAK,,
+Saturday,137,Mr FP6,FP (Sec 2A13) [lab],FP (Sec 2A13) [lab],BREAK,,,,BREAK,,
+SUMMARY,137,Mr FP6,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,138,Mr FP7,,,BREAK,,,,BREAK,FP (Sec 2A14) [lab],FP (Sec 2A14) [lab]
+Tuesday,138,Mr FP7,,,BREAK,,,,BREAK,,
+Wednesday,138,Mr FP7,,,BREAK,FP (Sec 2A7) [lab],FP (Sec 2A7) [lab],,BREAK,,
+Thursday,138,Mr FP7,,,BREAK,FP (Sec 2A21) [lab],FP (Sec 2A21) [lab],,BREAK,,
+Friday,138,Mr FP7,,,BREAK,,,,BREAK,,
+Saturday,138,Mr FP7,,,BREAK,,,,BREAK,,
+SUMMARY,138,Mr FP7,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,139,Mr UHV1,,,BREAK,,,,BREAK,,
+Tuesday,139,Mr UHV1,,,BREAK,UHV (Sec 2A12) [lab],UHV (Sec 2A12) [lab],,BREAK,,
+Wednesday,139,Mr UHV1,,,BREAK,UHV (Sec 2A1) [lab],UHV (Sec 2A1) [lab],,BREAK,,
+Thursday,139,Mr UHV1,,,BREAK,,,,BREAK,,
+Friday,139,Mr UHV1,,,BREAK,,,,BREAK,,
+Saturday,139,Mr UHV1,,,BREAK,,,,BREAK,,
+SUMMARY,139,Mr UHV1,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,14,Dr. Satish Kumar S,DAA (Sec 2A15) [lab],DAA (Sec 2A15) [lab],BREAK,DAA (Sec 2A5) [lecture],,,BREAK,,
+Tuesday,14,Dr. Satish Kumar S,DAA (Sec 2A5) [lab],DAA (Sec 2A5) [lab],BREAK,,DAA (Sec 2A15) [lecture],,BREAK,,
+Wednesday,14,Dr. Satish Kumar S,,,BREAK,DAA (Sec 2A15) [lecture],,DAA (Sec 2A5) [lecture],BREAK,,
+Thursday,14,Dr. Satish Kumar S,,DAA (Sec 2A5) [lecture],BREAK,,,,BREAK,,
+Friday,14,Dr. Satish Kumar S,,,BREAK,DAA (Sec 2A15) [lecture],,,BREAK,,
+Saturday,14,Dr. Satish Kumar S,,,BREAK,DAA (Sec 2A15) [lecture],,,BREAK,DAA (Sec 2A5) [lecture],
+SUMMARY,14,Dr. Satish Kumar S,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,140,Mr UHV2,,,BREAK,UHV (Sec 2A2) [lab],UHV (Sec 2A2) [lab],,BREAK,,
+Tuesday,140,Mr UHV2,,,BREAK,,,,BREAK,,
+Wednesday,140,Mr UHV2,,,BREAK,,,,BREAK,,
+Thursday,140,Mr UHV2,,,BREAK,,UHV (Sec 2A13) [lab],UHV (Sec 2A13) [lab],BREAK,,
+Friday,140,Mr UHV2,,,BREAK,,,,BREAK,,
+Saturday,140,Mr UHV2,,,BREAK,,,,BREAK,,
+SUMMARY,140,Mr UHV2,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,141,Mr UHV3,,,BREAK,UHV (Sec 2A3) [lab],UHV (Sec 2A3) [lab],,BREAK,,
+Tuesday,141,Mr UHV3,,,BREAK,,,,BREAK,,
+Wednesday,141,Mr UHV3,,,BREAK,,,,BREAK,,
+Thursday,141,Mr UHV3,,,BREAK,,,,BREAK,,
+Friday,141,Mr UHV3,,,BREAK,,,,BREAK,,
+Saturday,141,Mr UHV3,,,BREAK,,UHV (Sec 2A14) [lab],UHV (Sec 2A14) [lab],BREAK,,
+SUMMARY,141,Mr UHV3,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,142,Mr UHV4,,,BREAK,UHV (Sec 2A4) [lab],UHV (Sec 2A4) [lab],,BREAK,,
+Tuesday,142,Mr UHV4,,,BREAK,,,,BREAK,,
+Wednesday,142,Mr UHV4,,,BREAK,,,,BREAK,,
+Thursday,142,Mr UHV4,,,BREAK,,,,BREAK,,
+Friday,142,Mr UHV4,,,BREAK,,UHV (Sec 2A15) [lab],UHV (Sec 2A15) [lab],BREAK,,
+Saturday,142,Mr UHV4,,,BREAK,,,,BREAK,,
+SUMMARY,142,Mr UHV4,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,143,Mr UHV5,,,BREAK,,UHV (Sec 2A5) [lab],UHV (Sec 2A5) [lab],BREAK,,
+Tuesday,143,Mr UHV5,,,BREAK,,,,BREAK,,
+Wednesday,143,Mr UHV5,,,BREAK,UHV (Sec 2A16) [lab],UHV (Sec 2A16) [lab],,BREAK,,
+Thursday,143,Mr UHV5,,,BREAK,,,,BREAK,,
+Friday,143,Mr UHV5,,,BREAK,,,,BREAK,,
+Saturday,143,Mr UHV5,,,BREAK,,,,BREAK,,
+SUMMARY,143,Mr UHV5,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,144,Mr UHV6,,,BREAK,,UHV (Sec 2A17) [lab],UHV (Sec 2A17) [lab],BREAK,,
+Tuesday,144,Mr UHV6,,,BREAK,,,,BREAK,,
+Wednesday,144,Mr UHV6,,,BREAK,,,,BREAK,,
+Thursday,144,Mr UHV6,,,BREAK,,UHV (Sec 2A6) [lab],UHV (Sec 2A6) [lab],BREAK,,
+Friday,144,Mr UHV6,,,BREAK,,,,BREAK,,
+Saturday,144,Mr UHV6,,,BREAK,,,,BREAK,,
+SUMMARY,144,Mr UHV6,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,145,Mr UHV7,,,BREAK,,,,BREAK,,
+Tuesday,145,Mr UHV7,,,BREAK,UHV (Sec 2A18) [lab],UHV (Sec 2A18) [lab],,BREAK,,
+Wednesday,145,Mr UHV7,,,BREAK,,,,BREAK,,
+Thursday,145,Mr UHV7,,,BREAK,,,,BREAK,,
+Friday,145,Mr UHV7,,,BREAK,,,,BREAK,,
+Saturday,145,Mr UHV7,,,BREAK,UHV (Sec 2A7) [lab],UHV (Sec 2A7) [lab],,BREAK,,
+SUMMARY,145,Mr UHV7,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,146,Mr UHV8,,,BREAK,,,,BREAK,,
+Tuesday,146,Mr UHV8,,,BREAK,,,,BREAK,,
+Wednesday,146,Mr UHV8,,,BREAK,,UHV (Sec 2A19) [lab],UHV (Sec 2A19) [lab],BREAK,,
+Thursday,146,Mr UHV8,,,BREAK,,,,BREAK,,
+Friday,146,Mr UHV8,,,BREAK,,,,BREAK,,
+Saturday,146,Mr UHV8,,,BREAK,UHV (Sec 2A8) [lab],UHV (Sec 2A8) [lab],,BREAK,,
+SUMMARY,146,Mr UHV8,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,147,Mr UHV9,,,BREAK,,,,BREAK,,
+Tuesday,147,Mr UHV9,,,BREAK,,,,BREAK,,
+Wednesday,147,Mr UHV9,,,BREAK,,,,BREAK,,
+Thursday,147,Mr UHV9,,,BREAK,,,,BREAK,,
+Friday,147,Mr UHV9,,,BREAK,UHV (Sec 2A9) [lab],UHV (Sec 2A9) [lab],,BREAK,,
+Saturday,147,Mr UHV9,,,BREAK,,UHV (Sec 2A20) [lab],UHV (Sec 2A20) [lab],BREAK,,
+SUMMARY,147,Mr UHV9,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,148,Mr UHV10,,,BREAK,,,,BREAK,,
+Tuesday,148,Mr UHV10,,,BREAK,,,,BREAK,,
+Wednesday,148,Mr UHV10,,,BREAK,,,,BREAK,,
+Thursday,148,Mr UHV10,,,BREAK,,,,BREAK,,
+Friday,148,Mr UHV10,,,BREAK,UHV (Sec 2A21) [lab],UHV (Sec 2A21) [lab],,BREAK,,
+Saturday,148,Mr UHV10,,,BREAK,,UHV (Sec 2A10) [lab],UHV (Sec 2A10) [lab],BREAK,,
+SUMMARY,148,Mr UHV10,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,149,Mr UHV11,,,BREAK,,,,BREAK,,
+Tuesday,149,Mr UHV11,,,BREAK,,,,BREAK,,
+Wednesday,149,Mr UHV11,,,BREAK,,UHV (Sec 2A11) [lab],UHV (Sec 2A11) [lab],BREAK,,
+Thursday,149,Mr UHV11,,,BREAK,,,,BREAK,,
+Friday,149,Mr UHV11,,,BREAK,,UHV (Sec 2A22) [lab],UHV (Sec 2A22) [lab],BREAK,,
+Saturday,149,Mr UHV11,,,BREAK,,,,BREAK,,
+SUMMARY,149,Mr UHV11,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,151,MR ui/ux,,,BREAK,,,,BREAK,,UI/UX (Sec 2A22) [lecture]
+Tuesday,151,MR ui/ux,,,BREAK,UI/UX (Sec 2A21) [lab],UI/UX (Sec 2A21) [lab],,BREAK,,
+Wednesday,151,MR ui/ux,,,BREAK,UI/UX (Sec 2A21) [lecture],,,BREAK,,
+Thursday,151,MR ui/ux,UI/UX (Sec 2A21) [tutorial],UI/UX (Sec 2A21) [tutorial],BREAK,UI/UX (Sec 2A22) [lab],UI/UX (Sec 2A22) [lab],,BREAK,,
+Friday,151,MR ui/ux,,,BREAK,UI/UX (Sec 2A22) [lecture],,,BREAK,,
+Saturday,151,MR ui/ux,,,BREAK,,UI/UX (Sec 2A22) [tutorial],UI/UX (Sec 2A22) [tutorial],BREAK,,UI/UX (Sec 2A21) [lecture]
+SUMMARY,151,MR ui/ux,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,154,mr dwx,,,BREAK,DW (Sec 2A9) [tutorial],DW (Sec 2A9) [tutorial],,BREAK,,
+Tuesday,154,mr dwx,,,BREAK,,,,BREAK,DW (Sec 2A9) [lab],DW (Sec 2A9) [lab]
+Wednesday,154,mr dwx,,,BREAK,,,,BREAK,,
+Thursday,154,mr dwx,,,BREAK,,,,BREAK,,
+Friday,154,mr dwx,,,BREAK,,,DW (Sec 2A9) [lecture],BREAK,,
+Saturday,154,mr dwx,,DW (Sec 2A9) [lecture],BREAK,,,,BREAK,,
+SUMMARY,154,mr dwx,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,155,Mr daa,,,BREAK,,,,BREAK,,
+Tuesday,155,Mr daa,DAA (Sec 2A21) [lecture],,BREAK,,,,BREAK,,
+Wednesday,155,Mr daa,,,BREAK,,,DAA (Sec 2A21) [lecture],BREAK,,
+Thursday,155,Mr daa,,,BREAK,,,,BREAK,DAA (Sec 2A21) [lab],DAA (Sec 2A21) [lab]
+Friday,155,Mr daa,,,BREAK,,,,BREAK,,DAA (Sec 2A21) [lecture]
+Saturday,155,Mr daa,,,BREAK,,,,BREAK,DAA (Sec 2A21) [lecture],
+SUMMARY,155,Mr daa,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,16,Dr. Renuga Devi,,,BREAK,,,,BREAK,,
+Tuesday,16,Dr. Renuga Devi,,OS (Sec 2A13) [lecture],BREAK,,,,BREAK,,
+Wednesday,16,Dr. Renuga Devi,OS (Sec 2A13) [lab],OS (Sec 2A13) [lab],BREAK,,,OS (Sec 2A2) [lecture],BREAK,,
+Thursday,16,Dr. Renuga Devi,,OS (Sec 2A2) [lecture],BREAK,,,,BREAK,,
+Friday,16,Dr. Renuga Devi,OS (Sec 2A2) [lab],OS (Sec 2A2) [lab],BREAK,OS (Sec 2A13) [lecture],,,BREAK,,
+Saturday,16,Dr. Renuga Devi,,OS (Sec 2A2) [lecture],BREAK,,,,BREAK,OS (Sec 2A13) [lecture],
+SUMMARY,16,Dr. Renuga Devi,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,22,Dr.N.Sameera,OS (Sec 2A14) [lab],OS (Sec 2A14) [lab],BREAK,,,,BREAK,OS (Sec 2A3) [lecture],
+Tuesday,22,Dr.N.Sameera,,,BREAK,,,,BREAK,,
+Wednesday,22,Dr.N.Sameera,,,BREAK,,,OS (Sec 2A14) [lecture],BREAK,,
+Thursday,22,Dr.N.Sameera,,OS (Sec 2A3) [lecture],BREAK,,,OS (Sec 2A14) [lecture],BREAK,,
+Friday,22,Dr.N.Sameera,OS (Sec 2A3) [lab],OS (Sec 2A3) [lab],BREAK,,,,BREAK,,
+Saturday,22,Dr.N.Sameera,,,BREAK,,,OS (Sec 2A3) [lecture],BREAK,,OS (Sec 2A14) [lecture]
+SUMMARY,22,Dr.N.Sameera,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,24,Dr. O. Bhaskar,OS (Sec 2A4) [lecture],,BREAK,,,,BREAK,,
+Tuesday,24,Dr. O. Bhaskar,,,BREAK,OS (Sec 2A15) [lecture],,,BREAK,,OS (Sec 2A4) [lecture]
+Wednesday,24,Dr. O. Bhaskar,OS (Sec 2A15) [lab],OS (Sec 2A15) [lab],BREAK,,,,BREAK,,
+Thursday,24,Dr. O. Bhaskar,,,BREAK,,,,BREAK,,
+Friday,24,Dr. O. Bhaskar,,,BREAK,,OS (Sec 2A4) [lab],OS (Sec 2A4) [lab],BREAK,,OS (Sec 2A15) [lecture]
+Saturday,24,Dr. O. Bhaskar,,OS (Sec 2A15) [lecture],BREAK,,,,BREAK,,OS (Sec 2A4) [lecture]
+SUMMARY,24,Dr. O. Bhaskar,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,25,Dr. G. Balu Narasimha Rao,,,BREAK,,,,BREAK,,
+Tuesday,25,Dr. G. Balu Narasimha Rao,,DAA (Sec 2A16) [lecture],BREAK,,,DAA (Sec 2A6) [lecture],BREAK,,
+Wednesday,25,Dr. G. Balu Narasimha Rao,,,BREAK,DAA (Sec 2A6) [lecture],,,BREAK,,DAA (Sec 2A16) [lecture]
+Thursday,25,Dr. G. Balu Narasimha Rao,,,BREAK,DAA (Sec 2A16) [lab],DAA (Sec 2A16) [lab],,BREAK,DAA (Sec 2A6) [lab],DAA (Sec 2A6) [lab]
+Friday,25,Dr. G. Balu Narasimha Rao,DAA (Sec 2A6) [lecture],,BREAK,,,DAA (Sec 2A16) [lecture],BREAK,,
+Saturday,25,Dr. G. Balu Narasimha Rao,DAA (Sec 2A16) [lecture],,BREAK,,,DAA (Sec 2A6) [lecture],BREAK,,
+SUMMARY,25,Dr. G. Balu Narasimha Rao,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,26,Dr.Veera Bhadra Chary,,DW (Sec 2A5) [lecture],BREAK,,,,BREAK,,
+Tuesday,26,Dr.Veera Bhadra Chary,,,BREAK,,DW (Sec 2A5) [lab],DW (Sec 2A5) [lab],BREAK,DW (Sec 2A1) [lecture],
+Wednesday,26,Dr.Veera Bhadra Chary,,,BREAK,,,,BREAK,DW (Sec 2A1) [lab],DW (Sec 2A1) [lab]
+Thursday,26,Dr.Veera Bhadra Chary,DW (Sec 2A5) [lecture],,BREAK,DW (Sec 2A1) [lecture],,,BREAK,,
+Friday,26,Dr.Veera Bhadra Chary,,,BREAK,,,,BREAK,,
+Saturday,26,Dr.Veera Bhadra Chary,DW (Sec 2A1) [tutorial],DW (Sec 2A1) [tutorial],BREAK,,DW (Sec 2A5) [tutorial],DW (Sec 2A5) [tutorial],BREAK,,
+SUMMARY,26,Dr.Veera Bhadra Chary,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,27,Dr. J. Veeranjaneyulu,,DW (Sec 2A2) [lecture],BREAK,,,,BREAK,,
+Tuesday,27,Dr. J. Veeranjaneyulu,,,BREAK,,,,BREAK,DW (Sec 2A6) [lecture],
+Wednesday,27,Dr. J. Veeranjaneyulu,,,BREAK,DW (Sec 2A2) [tutorial],DW (Sec 2A2) [tutorial],,BREAK,DW (Sec 2A6) [tutorial],DW (Sec 2A6) [tutorial]
+Thursday,27,Dr. J. Veeranjaneyulu,,,BREAK,DW (Sec 2A2) [lab],DW (Sec 2A2) [lab],,BREAK,,
+Friday,27,Dr. J. Veeranjaneyulu,,,BREAK,,,DW (Sec 2A6) [lecture],BREAK,,
+Saturday,27,Dr. J. Veeranjaneyulu,DW (Sec 2A2) [lecture],,BREAK,,,,BREAK,DW (Sec 2A6) [lab],DW (Sec 2A6) [lab]
+SUMMARY,27,Dr. J. Veeranjaneyulu,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,28,Dr. Manoj Kumar Merugumalla,,,BREAK,,,,BREAK,,
+Tuesday,28,Dr. Manoj Kumar Merugumalla,,,BREAK,OS (Sec 2A5) [lecture],,OS (Sec 2A16) [lecture],BREAK,,
+Wednesday,28,Dr. Manoj Kumar Merugumalla,OS (Sec 2A5) [lecture],,BREAK,,,OS (Sec 2A16) [lecture],BREAK,,
+Thursday,28,Dr. Manoj Kumar Merugumalla,OS (Sec 2A16) [lab],OS (Sec 2A16) [lab],BREAK,,,,BREAK,OS (Sec 2A5) [lab],OS (Sec 2A5) [lab]
+Friday,28,Dr. Manoj Kumar Merugumalla,,,BREAK,,,,BREAK,,
+Saturday,28,Dr. Manoj Kumar Merugumalla,,,BREAK,OS (Sec 2A5) [lecture],,OS (Sec 2A16) [lecture],BREAK,,
+SUMMARY,28,Dr. Manoj Kumar Merugumalla,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,3,Dr.M.Umadevi,,,BREAK,,,,BREAK,DAA (Sec 2A12) [lab],DAA (Sec 2A12) [lab]
+Tuesday,3,Dr.M.Umadevi,DAA (Sec 2A1) [lab],DAA (Sec 2A1) [lab],BREAK,,,,BREAK,,DAA (Sec 2A12) [lecture]
+Wednesday,3,Dr.M.Umadevi,,DAA (Sec 2A1) [lecture],BREAK,,,DAA (Sec 2A12) [lecture],BREAK,,
+Thursday,3,Dr.M.Umadevi,,,BREAK,,,DAA (Sec 2A1) [lecture],BREAK,,
+Friday,3,Dr.M.Umadevi,DAA (Sec 2A12) [lecture],,BREAK,,,,BREAK,,DAA (Sec 2A1) [lecture]
+Saturday,3,Dr.M.Umadevi,,,BREAK,,,DAA (Sec 2A12) [lecture],BREAK,,DAA (Sec 2A1) [lecture]
+SUMMARY,3,Dr.M.Umadevi,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,31,Dr. Phanindra Thota,DW (Sec 2A3) [lecture],,BREAK,,,,BREAK,DW (Sec 2A7) [lab],DW (Sec 2A7) [lab]
+Tuesday,31,Dr. Phanindra Thota,,,BREAK,,,,BREAK,,
+Wednesday,31,Dr. Phanindra Thota,DW (Sec 2A7) [tutorial],DW (Sec 2A7) [tutorial],BREAK,,,,BREAK,,
+Thursday,31,Dr. Phanindra Thota,,,BREAK,DW (Sec 2A3) [tutorial],DW (Sec 2A3) [tutorial],,BREAK,,
+Friday,31,Dr. Phanindra Thota,,,BREAK,,DW (Sec 2A7) [lecture],,BREAK,,DW (Sec 2A3) [lecture]
+Saturday,31,Dr. Phanindra Thota,,DW (Sec 2A7) [lecture],BREAK,DW (Sec 2A3) [lab],DW (Sec 2A3) [lab],,BREAK,,
+SUMMARY,31,Dr. Phanindra Thota,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,32,Dr.M.Raja Rao,,,BREAK,,,,BREAK,DW (Sec 2A4) [tutorial],DW (Sec 2A4) [tutorial]
+Tuesday,32,Dr.M.Raja Rao,,,BREAK,DW (Sec 2A10) [tutorial],DW (Sec 2A10) [tutorial],,BREAK,,
+Wednesday,32,Dr.M.Raja Rao,,DW (Sec 2A4) [lecture],BREAK,,,,BREAK,,
+Thursday,32,Dr.M.Raja Rao,,,BREAK,,DW (Sec 2A10) [lab],DW (Sec 2A10) [lab],BREAK,,
+Friday,32,Dr.M.Raja Rao,DW (Sec 2A10) [lecture],,BREAK,,,,BREAK,DW (Sec 2A4) [lab],DW (Sec 2A4) [lab]
+Saturday,32,Dr.M.Raja Rao,,,BREAK,DW (Sec 2A10) [lecture],,,BREAK,DW (Sec 2A4) [lecture],
+SUMMARY,32,Dr.M.Raja Rao,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,40,Mr. O.Gandhi,DAA (Sec 2A17) [lecture],,BREAK,DAA (Sec 2A7) [lecture],,,BREAK,,
+Tuesday,40,Mr. O.Gandhi,,,BREAK,,,,BREAK,,
+Wednesday,40,Mr. O.Gandhi,,,BREAK,,DAA (Sec 2A17) [lecture],,BREAK,,DAA (Sec 2A7) [lecture]
+Thursday,40,Mr. O.Gandhi,,,BREAK,DAA (Sec 2A7) [lab],DAA (Sec 2A7) [lab],,BREAK,DAA (Sec 2A17) [lab],DAA (Sec 2A17) [lab]
+Friday,40,Mr. O.Gandhi,,,BREAK,DAA (Sec 2A7) [lecture],,DAA (Sec 2A17) [lecture],BREAK,,
+Saturday,40,Mr. O.Gandhi,DAA (Sec 2A7) [lecture],,BREAK,,,DAA (Sec 2A17) [lecture],BREAK,,
+SUMMARY,40,Mr. O.Gandhi,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,45,Mr.Sk. Sikindar,,,BREAK,,,,BREAK,OS (Sec 2A22) [lecture],
+Tuesday,45,Mr.Sk. Sikindar,,,BREAK,OS (Sec 2A6) [lecture],,,BREAK,,
+Wednesday,45,Mr.Sk. Sikindar,OS (Sec 2A6) [lab],OS (Sec 2A6) [lab],BREAK,,,,BREAK,OS (Sec 2A22) [lecture],
+Thursday,45,Mr.Sk. Sikindar,OS (Sec 2A22) [lab],OS (Sec 2A22) [lab],BREAK,OS (Sec 2A6) [lecture],,,BREAK,,
+Friday,45,Mr.Sk. Sikindar,,OS (Sec 2A6) [lecture],BREAK,,,,BREAK,,
+Saturday,45,Mr.Sk. Sikindar,,,BREAK,,,,BREAK,,OS (Sec 2A22) [lecture]
+SUMMARY,45,Mr.Sk. Sikindar,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,46,Mr. Chavva Ravi Kishore Reddy,,OS (Sec 2A17) [lecture],BREAK,,,,BREAK,,
+Tuesday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,,,,BREAK,,
+Wednesday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,,,OS (Sec 2A17) [lecture],BREAK,,
+Thursday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,,,,BREAK,,
+Friday,46,Mr. Chavva Ravi Kishore Reddy,,,BREAK,OS (Sec 2A17) [lecture],,,BREAK,,
+Saturday,46,Mr. Chavva Ravi Kishore Reddy,OS (Sec 2A17) [lab],OS (Sec 2A17) [lab],BREAK,,,,BREAK,,
+SUMMARY,46,Mr. Chavva Ravi Kishore Reddy,,,,,,,,,Total Hours/Week: 5
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,47,Ms. G. Navya,,,BREAK,,,,BREAK,DAA (Sec 2A8) [lecture],
+Tuesday,47,Ms. G. Navya,DAA (Sec 2A18) [lecture],,BREAK,,,,BREAK,,DAA (Sec 2A8) [lecture]
+Wednesday,47,Ms. G. Navya,,,BREAK,,,,BREAK,DAA (Sec 2A18) [lab],DAA (Sec 2A18) [lab]
+Thursday,47,Ms. G. Navya,DAA (Sec 2A8) [lab],DAA (Sec 2A8) [lab],BREAK,,,DAA (Sec 2A18) [lecture],BREAK,,
+Friday,47,Ms. G. Navya,,,BREAK,,DAA (Sec 2A18) [lecture],,BREAK,,DAA (Sec 2A8) [lecture]
+Saturday,47,Ms. G. Navya,,,BREAK,,,DAA (Sec 2A8) [lecture],BREAK,,DAA (Sec 2A18) [lecture]
+SUMMARY,47,Ms. G. Navya,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,50,Ms.K.Anusha,,,BREAK,DAA (Sec 2A20) [lecture],,DAA (Sec 2A9) [lecture],BREAK,,
+Tuesday,50,Ms.K.Anusha,,,BREAK,,,DAA (Sec 2A9) [lecture],BREAK,,
+Wednesday,50,Ms.K.Anusha,DAA (Sec 2A9) [lecture],,BREAK,,DAA (Sec 2A20) [lab],DAA (Sec 2A20) [lab],BREAK,,
+Thursday,50,Ms.K.Anusha,,DAA (Sec 2A20) [lecture],BREAK,,,,BREAK,,
+Friday,50,Ms.K.Anusha,DAA (Sec 2A20) [lecture],,BREAK,,,,BREAK,DAA (Sec 2A9) [lab],DAA (Sec 2A9) [lab]
+Saturday,50,Ms.K.Anusha,,DAA (Sec 2A20) [lecture],BREAK,DAA (Sec 2A9) [lecture],,,BREAK,,
+SUMMARY,50,Ms.K.Anusha,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,51,Mr. D.Balakotaiah,,,BREAK,DAA (Sec 2A22) [lecture],,,BREAK,,
+Tuesday,51,Mr. D.Balakotaiah,,,BREAK,,,DAA (Sec 2A10) [lecture],BREAK,,
+Wednesday,51,Mr. D.Balakotaiah,DAA (Sec 2A22) [lab],DAA (Sec 2A22) [lab],BREAK,,,,BREAK,DAA (Sec 2A10) [lecture],
+Thursday,51,Mr. D.Balakotaiah,,,BREAK,,,DAA (Sec 2A22) [lecture],BREAK,DAA (Sec 2A10) [lab],DAA (Sec 2A10) [lab]
+Friday,51,Mr. D.Balakotaiah,,,BREAK,,,DAA (Sec 2A10) [lecture],BREAK,DAA (Sec 2A22) [lecture],
+Saturday,51,Mr. D.Balakotaiah,DAA (Sec 2A10) [lecture],,BREAK,DAA (Sec 2A22) [lecture],,,BREAK,,
+SUMMARY,51,Mr. D.Balakotaiah,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,54,Mr.B. Anil Babu,OS (Sec 2A7) [lab],OS (Sec 2A7) [lab],BREAK,,,,BREAK,,
+Tuesday,54,Mr.B. Anil Babu,,,BREAK,,,,BREAK,,
+Wednesday,54,Mr.B. Anil Babu,,,BREAK,,OS (Sec 2A21) [lecture],,BREAK,OS (Sec 2A7) [lecture],
+Thursday,54,Mr.B. Anil Babu,,OS (Sec 2A7) [lecture],BREAK,,,OS (Sec 2A21) [lecture],BREAK,,
+Friday,54,Mr.B. Anil Babu,OS (Sec 2A21) [lab],OS (Sec 2A21) [lab],BREAK,,,,BREAK,,
+Saturday,54,Mr.B. Anil Babu,,OS (Sec 2A21) [lecture],BREAK,,,,BREAK,OS (Sec 2A7) [lecture],
+SUMMARY,54,Mr.B. Anil Babu,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,58,Mr. P. Venkata Rajulu,,,BREAK,,,,BREAK,,OS (Sec 2A8) [lecture]
+Tuesday,58,Mr. P. Venkata Rajulu,OS (Sec 2A8) [lab],OS (Sec 2A8) [lab],BREAK,,,,BREAK,,
+Wednesday,58,Mr. P. Venkata Rajulu,,,BREAK,OS (Sec 2A20) [lecture],,,BREAK,,
+Thursday,58,Mr. P. Venkata Rajulu,OS (Sec 2A20) [lecture],,BREAK,OS (Sec 2A8) [lecture],,,BREAK,,
+Friday,58,Mr. P. Venkata Rajulu,,,BREAK,,OS (Sec 2A8) [lecture],,BREAK,OS (Sec 2A20) [lab],OS (Sec 2A20) [lab]
+Saturday,58,Mr. P. Venkata Rajulu,,,BREAK,,,,BREAK,,OS (Sec 2A20) [lecture]
+SUMMARY,58,Mr. P. Venkata Rajulu,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,6,Dr. D. Yakobu,,,BREAK,,,DAA (Sec 2A2) [lecture],BREAK,,
+Tuesday,6,Dr. D. Yakobu,,,BREAK,DAA (Sec 2A13) [lecture],,,BREAK,,
+Wednesday,6,Dr. D. Yakobu,DAA (Sec 2A2) [lab],DAA (Sec 2A2) [lab],BREAK,,DAA (Sec 2A13) [lab],DAA (Sec 2A13) [lab],BREAK,,
+Thursday,6,Dr. D. Yakobu,,DAA (Sec 2A13) [lecture],BREAK,,,DAA (Sec 2A2) [lecture],BREAK,,
+Friday,6,Dr. D. Yakobu,DAA (Sec 2A13) [lecture],,BREAK,,,DAA (Sec 2A2) [lecture],BREAK,,
+Saturday,6,Dr. D. Yakobu,,,BREAK,,,DAA (Sec 2A13) [lecture],BREAK,,DAA (Sec 2A2) [lecture]
+SUMMARY,6,Dr. D. Yakobu,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,60,Mr. Y. Rama Mohan,,,BREAK,FSD (Sec 2A12) [lab],FSD (Sec 2A12) [lab],,BREAK,,
+Tuesday,60,Mr. Y. Rama Mohan,,,BREAK,,,,BREAK,,
+Wednesday,60,Mr. Y. Rama Mohan,,,BREAK,FSD (Sec 2A14) [tutorial],FSD (Sec 2A14) [tutorial],,BREAK,,
+Thursday,60,Mr. Y. Rama Mohan,,,BREAK,,,,BREAK,,
+Friday,60,Mr. Y. Rama Mohan,,,BREAK,,FSD (Sec 2A12) [tutorial],FSD (Sec 2A12) [tutorial],BREAK,FSD (Sec 2A14) [lab],FSD (Sec 2A14) [lab]
+Saturday,60,Mr. Y. Rama Mohan,,,BREAK,,,,BREAK,,
+SUMMARY,60,Mr. Y. Rama Mohan,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,65,Ms.R. Lalitha,,OS (Sec 2A19) [lecture],BREAK,,,,BREAK,,OS (Sec 2A9) [lecture]
+Tuesday,65,Ms.R. Lalitha,OS (Sec 2A9) [lab],OS (Sec 2A9) [lab],BREAK,,,,BREAK,OS (Sec 2A19) [lecture],
+Wednesday,65,Ms.R. Lalitha,,,BREAK,OS (Sec 2A9) [lecture],,,BREAK,OS (Sec 2A19) [lab],OS (Sec 2A19) [lab]
+Thursday,65,Ms.R. Lalitha,OS (Sec 2A19) [lecture],,BREAK,,,,BREAK,,
+Friday,65,Ms.R. Lalitha,,,BREAK,,,,BREAK,,
+Saturday,65,Ms.R. Lalitha,,,BREAK,,,OS (Sec 2A9) [lecture],BREAK,,
+SUMMARY,65,Ms.R. Lalitha,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,71,Mr. Chavali Amaresh,,,BREAK,,,,BREAK,,
+Tuesday,71,Mr. Chavali Amaresh,,,BREAK,,,,BREAK,OS (Sec 2A18) [lecture],
+Wednesday,71,Mr. Chavali Amaresh,,,BREAK,,,,BREAK,FSD (Sec 2A13) [lab],FSD (Sec 2A13) [lab]
+Thursday,71,Mr. Chavali Amaresh,OS (Sec 2A18) [lab],OS (Sec 2A18) [lab],BREAK,,,,BREAK,,
+Friday,71,Mr. Chavali Amaresh,,,BREAK,OS (Sec 2A18) [lecture],,,BREAK,FSD (Sec 2A13) [tutorial],FSD (Sec 2A13) [tutorial]
+Saturday,71,Mr. Chavali Amaresh,,,BREAK,,,,BREAK,OS (Sec 2A18) [lecture],
+SUMMARY,71,Mr. Chavali Amaresh,,,,,,,,,Total Hours/Week: 9
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,75,Mr.D.Senthil,,,BREAK,,,,BREAK,,
+Tuesday,75,Mr.D.Senthil,,,BREAK,,FSD (Sec 2A1) [lab],FSD (Sec 2A1) [lab],BREAK,,
+Wednesday,75,Mr.D.Senthil,,,BREAK,,,,BREAK,,
+Thursday,75,Mr.D.Senthil,,,BREAK,,,,BREAK,,
+Friday,75,Mr.D.Senthil,,,BREAK,,FSD (Sec 2A1) [tutorial],FSD (Sec 2A1) [tutorial],BREAK,,
+Saturday,75,Mr.D.Senthil,,,BREAK,,,,BREAK,,
+SUMMARY,75,Mr.D.Senthil,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,,
+Tuesday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,,
+Wednesday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,,
+Thursday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,FSD (Sec 2A2) [lab],FSD (Sec 2A2) [lab]
+Friday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,FSD (Sec 2A2) [tutorial],FSD (Sec 2A2) [tutorial]
+Saturday,76,Ms. P. Anusha,,,BREAK,,,,BREAK,,
+SUMMARY,76,Ms. P. Anusha,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,,
+Tuesday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,FSD (Sec 2A3) [tutorial],FSD (Sec 2A3) [tutorial]
+Wednesday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,,
+Thursday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,FSD (Sec 2A3) [lab],FSD (Sec 2A3) [lab]
+Friday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,,
+Saturday,79,Mrs.N.Mounika,,,BREAK,,,,BREAK,,
+SUMMARY,79,Mrs.N.Mounika,,,,,,,,,Total Hours/Week: 4
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,8,Dr. B. Suvarna,,,BREAK,,,,BREAK,,DAA (Sec 2A3) [lecture]
+Tuesday,8,Dr. B. Suvarna,,,BREAK,DAA (Sec 2A3) [lab],DAA (Sec 2A3) [lab],,BREAK,,
+Wednesday,8,Dr. B. Suvarna,,,BREAK,,,,BREAK,,
+Thursday,8,Dr. B. Suvarna,DAA (Sec 2A3) [lecture],,BREAK,,,,BREAK,,
+Friday,8,Dr. B. Suvarna,,,BREAK,DAA (Sec 2A3) [lecture],,,BREAK,,
+Saturday,8,Dr. B. Suvarna,,,BREAK,,,,BREAK,,DAA (Sec 2A3) [lecture]
+SUMMARY,8,Dr. B. Suvarna,,,,,,,,,Total Hours/Week: 6
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,80,Ms.Y. Sai Eswari,DAA (Sec 2A11) [lecture],,BREAK,,DAA (Sec 2A19) [lecture],,BREAK,,
+Tuesday,80,Ms.Y. Sai Eswari,,,BREAK,DAA (Sec 2A19) [lecture],,,BREAK,,
+Wednesday,80,Ms.Y. Sai Eswari,DAA (Sec 2A19) [lecture],,BREAK,,,,BREAK,DAA (Sec 2A11) [lab],DAA (Sec 2A11) [lab]
+Thursday,80,Ms.Y. Sai Eswari,,DAA (Sec 2A11) [lecture],BREAK,,DAA (Sec 2A19) [lab],DAA (Sec 2A19) [lab],BREAK,,
+Friday,80,Ms.Y. Sai Eswari,,,BREAK,,,DAA (Sec 2A19) [lecture],BREAK,DAA (Sec 2A11) [lecture],
+Saturday,80,Ms.Y. Sai Eswari,,,BREAK,,,,BREAK,,DAA (Sec 2A11) [lecture]
+SUMMARY,80,Ms.Y. Sai Eswari,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,82,Ms. D. Tipura,,DW (Sec 2A11) [lecture],BREAK,,,,BREAK,,
+Tuesday,82,Ms. D. Tipura,,,BREAK,,,,BREAK,DW (Sec 2A8) [lecture],
+Wednesday,82,Ms. D. Tipura,,,BREAK,DW (Sec 2A11) [lecture],,,BREAK,,
+Thursday,82,Ms. D. Tipura,,,BREAK,,DW (Sec 2A8) [lab],DW (Sec 2A8) [lab],BREAK,,
+Friday,82,Ms. D. Tipura,,,BREAK,DW (Sec 2A11) [lab],DW (Sec 2A11) [lab],,BREAK,DW (Sec 2A8) [lecture],
+Saturday,82,Ms. D. Tipura,DW (Sec 2A11) [tutorial],DW (Sec 2A11) [tutorial],BREAK,,,,BREAK,DW (Sec 2A8) [tutorial],DW (Sec 2A8) [tutorial]
+SUMMARY,82,Ms. D. Tipura,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,84,Ms. K. Swathi,,,BREAK,OS (Sec 2A11) [lecture],,,BREAK,,
+Tuesday,84,Ms. K. Swathi,,,BREAK,,,,BREAK,OS (Sec 2A10) [lecture],
+Wednesday,84,Ms. K. Swathi,,OS (Sec 2A11) [lecture],BREAK,,,OS (Sec 2A10) [lecture],BREAK,,
+Thursday,84,Ms. K. Swathi,OS (Sec 2A10) [lecture],,BREAK,,,,BREAK,,
+Friday,84,Ms. K. Swathi,OS (Sec 2A11) [lab],OS (Sec 2A11) [lab],BREAK,,,,BREAK,OS (Sec 2A10) [lab],OS (Sec 2A10) [lab]
+Saturday,84,Ms. K. Swathi,,,BREAK,,,,BREAK,OS (Sec 2A11) [lecture],
+SUMMARY,84,Ms. K. Swathi,,,,,,,,,Total Hours/Week: 10
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,86,Mr. Dulla Srinivas,,,BREAK,,,,BREAK,FSD (Sec 2A15) [lab],FSD (Sec 2A15) [lab]
+Tuesday,86,Mr. Dulla Srinivas,,,BREAK,,FSD (Sec 2A4) [tutorial],FSD (Sec 2A4) [tutorial],BREAK,,
+Wednesday,86,Mr. Dulla Srinivas,,,BREAK,,FSD (Sec 2A4) [lab],FSD (Sec 2A4) [lab],BREAK,,
+Thursday,86,Mr. Dulla Srinivas,,,BREAK,,,,BREAK,,
+Friday,86,Mr. Dulla Srinivas,,,BREAK,,,,BREAK,,
+Saturday,86,Mr. Dulla Srinivas,,,BREAK,,,,BREAK,FSD (Sec 2A15) [tutorial],FSD (Sec 2A15) [tutorial]
+SUMMARY,86,Mr. Dulla Srinivas,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,87,Ms. Bhimavarapu Jyothika,,,BREAK,,,UI/UX (Sec 2A12) [lecture],BREAK,,
+Tuesday,87,Ms. Bhimavarapu Jyothika,,,BREAK,,,,BREAK,,UI/UX (Sec 2A16) [lecture]
+Wednesday,87,Ms. Bhimavarapu Jyothika,,,BREAK,,,,BREAK,UI/UX (Sec 2A12) [lab],UI/UX (Sec 2A12) [lab]
+Thursday,87,Ms. Bhimavarapu Jyothika,,,BREAK,,,,BREAK,UI/UX (Sec 2A16) [tutorial],UI/UX (Sec 2A16) [tutorial]
+Friday,87,Ms. Bhimavarapu Jyothika,UI/UX (Sec 2A16) [lecture],,BREAK,,,,BREAK,,UI/UX (Sec 2A12) [lecture]
+Saturday,87,Ms. Bhimavarapu Jyothika,UI/UX (Sec 2A12) [tutorial],UI/UX (Sec 2A12) [tutorial],BREAK,UI/UX (Sec 2A16) [lab],UI/UX (Sec 2A16) [lab],,BREAK,,
+SUMMARY,87,Ms. Bhimavarapu Jyothika,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,91,Mr. Munipalli Veerendra,,,BREAK,,,,BREAK,,
+Tuesday,91,Mr. Munipalli Veerendra,,,BREAK,,,,BREAK,UI/UX (Sec 2A13) [lab],UI/UX (Sec 2A13) [lab]
+Wednesday,91,Mr. Munipalli Veerendra,,,BREAK,UI/UX (Sec 2A13) [lecture],,,BREAK,UI/UX (Sec 2A17) [lab],UI/UX (Sec 2A17) [lab]
+Thursday,91,Mr. Munipalli Veerendra,,,BREAK,UI/UX (Sec 2A17) [lecture],,,BREAK,UI/UX (Sec 2A13) [tutorial],UI/UX (Sec 2A13) [tutorial]
+Friday,91,Mr. Munipalli Veerendra,UI/UX (Sec 2A17) [tutorial],UI/UX (Sec 2A17) [tutorial],BREAK,,,,BREAK,,
+Saturday,91,Mr. Munipalli Veerendra,,,BREAK,UI/UX (Sec 2A13) [lecture],,,BREAK,UI/UX (Sec 2A17) [lecture],
+SUMMARY,91,Mr. Munipalli Veerendra,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,92,Ms. Varagani Tejaswi,,,BREAK,,,,BREAK,FSD (Sec 2A5) [lab],FSD (Sec 2A5) [lab]
+Tuesday,92,Ms. Varagani Tejaswi,,,BREAK,FSD (Sec 2A16) [lab],FSD (Sec 2A16) [lab],,BREAK,,
+Wednesday,92,Ms. Varagani Tejaswi,,,BREAK,,,,BREAK,FSD (Sec 2A5) [tutorial],FSD (Sec 2A5) [tutorial]
+Thursday,92,Ms. Varagani Tejaswi,,,BREAK,,,,BREAK,,
+Friday,92,Ms. Varagani Tejaswi,,,BREAK,,,,BREAK,FSD (Sec 2A16) [tutorial],FSD (Sec 2A16) [tutorial]
+Saturday,92,Ms. Varagani Tejaswi,,,BREAK,,,,BREAK,,
+SUMMARY,92,Ms. Varagani Tejaswi,,,,,,,,,Total Hours/Week: 8
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,93,Ms. Shaik Kareena Yashmin,,,BREAK,,,UI/UX (Sec 2A14) [lecture],BREAK,,
+Tuesday,93,Ms. Shaik Kareena Yashmin,,,BREAK,,,UI/UX (Sec 2A18) [lecture],BREAK,,
+Wednesday,93,Ms. Shaik Kareena Yashmin,,,BREAK,UI/UX (Sec 2A18) [lecture],,,BREAK,,
+Thursday,93,Ms. Shaik Kareena Yashmin,UI/UX (Sec 2A14) [tutorial],UI/UX (Sec 2A14) [tutorial],BREAK,,,,BREAK,UI/UX (Sec 2A18) [lab],UI/UX (Sec 2A18) [lab]
+Friday,93,Ms. Shaik Kareena Yashmin,UI/UX (Sec 2A18) [tutorial],UI/UX (Sec 2A18) [tutorial],BREAK,,UI/UX (Sec 2A14) [lab],UI/UX (Sec 2A14) [lab],BREAK,,
+Saturday,93,Ms. Shaik Kareena Yashmin,,,BREAK,,,,BREAK,UI/UX (Sec 2A14) [lecture],
+SUMMARY,93,Ms. Shaik Kareena Yashmin,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,94,Ms. Vyshnavi Kagga,,,BREAK,UI/UX (Sec 2A15) [lab],UI/UX (Sec 2A15) [lab],,BREAK,UI/UX (Sec 2A20) [tutorial],UI/UX (Sec 2A20) [tutorial]
+Tuesday,94,Ms. Vyshnavi Kagga,,,BREAK,,,,BREAK,UI/UX (Sec 2A15) [tutorial],UI/UX (Sec 2A15) [tutorial]
+Wednesday,94,Ms. Vyshnavi Kagga,,,BREAK,,,,BREAK,,
+Thursday,94,Ms. Vyshnavi Kagga,,,BREAK,,UI/UX (Sec 2A20) [lab],UI/UX (Sec 2A20) [lab],BREAK,,
+Friday,94,Ms. Vyshnavi Kagga,,,BREAK,UI/UX (Sec 2A20) [lecture],,,BREAK,UI/UX (Sec 2A15) [lecture],
+Saturday,94,Ms. Vyshnavi Kagga,UI/UX (Sec 2A15) [lecture],,BREAK,,,,BREAK,UI/UX (Sec 2A20) [lecture],
+SUMMARY,94,Ms. Vyshnavi Kagga,,,,,,,,,Total Hours/Week: 12
+,,,,,,,,,,,
+,,,,,,,,,,,
+Monday,95,Ms. Shaik Nazeema,,,BREAK,,,,BREAK,FSD (Sec 2A17) [tutorial],FSD (Sec 2A17) [tutorial]
+Tuesday,95,Ms. Shaik Nazeema,,,BREAK,,,,BREAK,,
+Wednesday,95,Ms. Shaik Nazeema,,,BREAK,,,,BREAK,,
+Thursday,95,Ms. Shaik Nazeema,,,BREAK,,FSD (Sec 2A17) [lab],FSD (Sec 2A17) [lab],BREAK,,
+Friday,95,Ms. Shaik Nazeema,,,BREAK,FSD (Sec 2A6) [tutorial],FSD (Sec 2A6) [tutorial],,BREAK,,
+Saturday,95,Ms. Shaik Nazeema,,,BREAK,FSD (Sec 2A6) [lab],FSD (Sec 2A6) [lab],,BREAK,,
+SUMMARY,95,Ms. Shaik Nazeema,,,,,,,,,Total Hours/Week: 8

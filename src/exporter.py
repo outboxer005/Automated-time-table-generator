@@ -281,6 +281,143 @@ def build_faculty_assignment_structure(result: SolveResult, problem: ProblemData
     return pd.DataFrame(rows)
 
 
+def build_timetable_explanation_context(
+    result: SolveResult,
+    problem: ProblemData,
+    faculty_assignments_df: pd.DataFrame = None,
+) -> Dict[str, object]:
+    """Build a compact factual summary that a local LLM can explain to the user."""
+    req_map = problem.section_course_requirements_map()
+    course_by_id = problem.course_by_id()
+    faculty_by_id = {f.faculty_id: f for f in problem.faculty}
+
+    actual_counts: Dict[Tuple[str, str], Dict[str, int]] = defaultdict(lambda: {"L": 0, "T": 0, "P": 0})
+    faculty_hours: Dict[str, int] = defaultdict(int)
+    roomless_entries: List[Dict[str, str]] = []
+
+    for section_id, schedule in result.schedule_by_section.items():
+        for timeslot_id, (course_id, faculty_id, room_id, kind) in schedule.items():
+            key = (section_id, course_id)
+            if kind == "lecture":
+                actual_counts[key]["L"] += 1
+            elif kind == "tutorial":
+                actual_counts[key]["T"] += 1
+            elif kind == "lab":
+                actual_counts[key]["P"] += 1
+
+            if faculty_id:
+                faculty_hours[faculty_id] += 1
+
+            if not room_id:
+                roomless_entries.append(
+                    {
+                        "section": section_id,
+                        "course": course_id,
+                        "faculty": faculty_id or "",
+                        "kind": kind,
+                        "timeslot": str(timeslot_id),
+                    }
+                )
+
+    section_rows: List[Dict[str, object]] = []
+    section_totals: Dict[str, Dict[str, int]] = defaultdict(lambda: {"expected": 0, "actual": 0})
+    mismatched_rows = 0
+
+    for (section_id, course_id), expected in req_map.items():
+        actual = actual_counts.get((section_id, course_id), {"L": 0, "T": 0, "P": 0})
+        expected_p = expected.weekly_lab_sessions * 2
+        expected_total = expected.weekly_lectures + expected.weekly_tutorials + expected_p
+        actual_total = actual["L"] + actual["T"] + actual["P"]
+        is_match = (
+            actual["L"] == expected.weekly_lectures
+            and actual["T"] == expected.weekly_tutorials
+            and actual["P"] == expected_p
+        )
+
+        if not is_match:
+            mismatched_rows += 1
+
+        section_rows.append(
+            {
+                "section_id": section_id,
+                "course_id": course_id,
+                "expected_L": expected.weekly_lectures,
+                "expected_T": expected.weekly_tutorials,
+                "expected_P": expected_p,
+                "actual_L": actual["L"],
+                "actual_T": actual["T"],
+                "actual_P": actual["P"],
+                "expected_total": expected_total,
+                "actual_total": actual_total,
+                "match": is_match,
+            }
+        )
+        section_totals[section_id]["expected"] += expected_total
+        section_totals[section_id]["actual"] += actual_total
+
+    faculty_rows: List[Dict[str, object]] = []
+    overloads: List[Dict[str, object]] = []
+    for faculty_id, total_hours in sorted(faculty_hours.items()):
+        faculty = faculty_by_id.get(faculty_id)
+        max_hours = faculty.max_hours_per_week if faculty else None
+        excess = total_hours - max_hours if max_hours is not None else 0
+        if max_hours is not None and total_hours > max_hours:
+            overloads.append(
+                {
+                    "faculty_id": faculty_id,
+                    "faculty_name": faculty.faculty_name if faculty else "",
+                    "assigned_hours": total_hours,
+                    "max_hours": max_hours,
+                    "excess": excess,
+                }
+            )
+        faculty_rows.append(
+            {
+                "faculty_id": faculty_id,
+                "faculty_name": faculty.faculty_name if faculty else "",
+                "assigned_hours": total_hours,
+                "max_hours": max_hours,
+                "excess": excess if max_hours is not None else None,
+            }
+        )
+
+    verification_summary = None
+    if faculty_assignments_df is not None and len(faculty_assignments_df) > 0:
+        verification_summary = {
+            "rows": int(len(faculty_assignments_df)),
+            "matches": int((faculty_assignments_df["Match"] == "✓").sum()) if "Match" in faculty_assignments_df.columns else None,
+            "mismatches": int((faculty_assignments_df["Match"] == "✗").sum()) if "Match" in faculty_assignments_df.columns else None,
+        }
+
+    return {
+        "status": result.status,
+        "objective_value": result.objective_value,
+        "section_count": len(problem.sections),
+        "faculty_count": len(problem.faculty),
+        "course_count": len(problem.courses),
+        "timeslot_count": len(result.timeslots),
+        "section_totals": [
+            {
+                "section_id": section_id,
+                "expected_hours": totals["expected"],
+                "actual_hours": totals["actual"],
+                "match": totals["expected"] == totals["actual"],
+            }
+            for section_id, totals in sorted(section_totals.items())
+        ],
+        "section_course_rows": section_rows,
+        "mismatched_section_course_rows": mismatched_rows,
+        "faculty_loads": faculty_rows,
+        "faculty_overloads": overloads,
+        "roomless_entries": roomless_entries[:20],
+        "roomless_entry_count": len(roomless_entries),
+        "verification_summary": verification_summary,
+        "has_rooms": bool(problem.rooms),
+        "has_section_day_periods": bool(problem.section_day_periods),
+        "course_names": {course.course_id: course.course_name for course in problem.courses},
+    }
+
+
 def create_timestamped_output_dir(base_dir: str = "outputs") -> str:
     """Create a timestamped output directory and return its path."""
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")

@@ -1,0 +1,8 @@
+Day,P1,P2,P3,P4,P5,P6,P7,P8,P9
+Monday,,,BREAK,,,,BREAK,,
+Tuesday,COA (118) [lab] @N319,COA (118) [lab] @N319,BREAK,FSD (75) [tutorial] @N301,FSD (75) [tutorial] @N301,OS (11) [lecture] @N301,BREAK,DAA (3) [lab] @N302,DAA (3) [lab] @N302
+Wednesday,DW (26) [lab] @N412,DW (26) [lab] @N412,BREAK,OS (11) [lecture] @N301,DAA (3) [lecture] @N301,P&S (108) [lecture] @N301,BREAK,FP (132) [lab] @N319,FP (132) [lab] @N319
+Thursday,P&S (108) [lecture] @N301,COA (118) [lecture] @N301,BREAK,FSD (75) [lab] @N418,FSD (75) [lab] @N418,DW (26) [lecture] @N301,BREAK,OS (11) [lecture] @N301,DAA (3) [lecture] @N301
+Friday,OS (11) [lab] @N318,OS (11) [lab] @N318,BREAK,COA (118) [lecture] @N301,DW (26) [lecture] @N301,DAA (3) [lecture] @N301,BREAK,P&S (108) [lab] @N318,P&S (108) [lab] @N318
+Saturday,DAA (3) [lecture] @N301,COA (118) [lecture] @N301,BREAK,P&S (108) [lecture] @N301,UHV (139) [lab] @N409,UHV (139) [lab] @N409,BREAK,DW (26) [tutorial] @N301,DW (26) [tutorial] @N301
+SUMMARY,,,,,,,,,Total Hours/Week: 35
