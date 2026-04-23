@@ -1,5 +1,6 @@
 from __future__ import annotations
 import csv
+import hmac
 import html
 import io
 import os
@@ -11,9 +12,21 @@ import pandas as pd
 import streamlit as st
 
 # Page name constants
+_PAGE_LOGIN = "login"
 _PAGE_LANDING = "landing"
 _PAGE_GENERATOR = "generator"
 _PAGE_HISTORY = "history"
+
+# Credentials are read from environment variables.
+# Defaults are provided only as a convenience for local development and
+# a warning is shown when they are in use.
+_DEFAULT_USERNAME = "admin"
+_DEFAULT_PASSWORD = "admin"
+_APP_USERNAME = os.environ.get("TIMETABLE_USERNAME", _DEFAULT_USERNAME)
+_APP_PASSWORD = os.environ.get("TIMETABLE_PASSWORD", _DEFAULT_PASSWORD)
+_USING_DEFAULT_CREDENTIALS = (
+    _APP_USERNAME == _DEFAULT_USERNAME and _APP_PASSWORD == _DEFAULT_PASSWORD
+)
 
 # Outputs directory constant
 _OUTPUTS_DIR = "outputs"
@@ -158,12 +171,50 @@ st.set_page_config(
 # Initialize session state
 if 'current_page' not in st.session_state:
     st.session_state.current_page = _PAGE_LANDING
+if 'authenticated' not in st.session_state:
+    st.session_state.authenticated = False
 if 'last_result' not in st.session_state:
     st.session_state.last_result = None
 if 'last_problem' not in st.session_state:
     st.session_state.last_problem = None
 if 'section_assignments' not in st.session_state:
     st.session_state.section_assignments = None
+
+
+def show_login_page():
+    """Display the login page."""
+    st.markdown("<div style='height:8vh'></div>", unsafe_allow_html=True)
+    _, mid, _ = st.columns([1, 2, 1])
+    with mid:
+        st.markdown(
+            "<h2 style='text-align:center;'>🔐 Login</h2>",
+            unsafe_allow_html=True,
+        )
+        if _USING_DEFAULT_CREDENTIALS:
+            st.warning(
+                "⚠️ Default credentials (admin / admin) are in use. "
+                "Set the **TIMETABLE_USERNAME** and **TIMETABLE_PASSWORD** "
+                "environment variables to use custom credentials.",
+                icon="⚠️",
+            )
+        st.markdown("<div style='height:1vh'></div>", unsafe_allow_html=True)
+        with st.form("login_form"):
+            username = st.text_input("Username")
+            password = st.text_input("Password", type="password")
+            submitted = st.form_submit_button("Login", use_container_width=True, type="primary")
+
+        if submitted:
+            if not username or not password:
+                st.error("Username and password are required.")
+            else:
+                username_ok = hmac.compare_digest(username.encode(), _APP_USERNAME.encode())
+                password_ok = hmac.compare_digest(password.encode(), _APP_PASSWORD.encode())
+                if username_ok and password_ok:
+                    st.session_state.authenticated = True
+                    st.session_state.current_page = _PAGE_LANDING
+                    st.rerun()
+                else:
+                    st.error("Invalid username or password. Please try again.")
 
 
 def show_landing_page():
@@ -235,6 +286,14 @@ def show_landing_page():
         with btn_container[2]:
             if st.button("⏱ History", use_container_width=True, type="secondary"):
                 st.session_state.current_page = _PAGE_HISTORY
+                st.rerun()
+
+        st.markdown("<div style='height:2vh'></div>", unsafe_allow_html=True)
+        logout_container = st.columns([1, 3, 3, 1])
+        with logout_container[2]:
+            if st.button("🚪 Logout", use_container_width=True):
+                st.session_state.authenticated = False
+                st.session_state.current_page = _PAGE_LOGIN
                 st.rerun()
 
 
@@ -749,7 +808,9 @@ def show_generator_page():
 
 
 # Main application router
-if st.session_state.current_page == _PAGE_LANDING:
+if not st.session_state.authenticated:
+    show_login_page()
+elif st.session_state.current_page == _PAGE_LANDING:
     show_landing_page()
 elif st.session_state.current_page == _PAGE_GENERATOR:
     show_generator_page()
